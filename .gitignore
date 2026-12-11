@@ -1,0 +1,23 @@
+# Entorno: cada persona lo recrea con «uv sync»
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Datos: los datos del COE NO se suben al repositorio
+datos/crudos/*
+datos/procesados/*
+!datos/crudos/.gitkeep
+!datos/procesados/.gitkeep
+
+# Material de práctica del curso: los datos se vuelven a generar con generar_datos.py
+practica/**/datos/
+practica/**/*.zip
+
+# Power BI: el .pbix guarda una copia de los datos; se sube la plantilla .pbit
+tablero/*.pbix
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+.env
