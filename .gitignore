@@ -21,3 +21,8 @@ tablero/*.pbix
 .DS_Store
 Thumbs.db
 .env
+
+# Carpeta de práctica que cada alumno baja del aula (no va al repo)
+practica/practica_semana_1/
+# Versiones resueltas del docente (no se publican)
+*_RESUELTO.ipynb
