@@ -1,0 +1,1363 @@
+id_reclamo,fecha,cod_cliente,zona,motivo
+R-00001,2026-01-01,C0641,Callao,Cobro errado
+R-00002,2026-01-01,C0631,Callao,Pedido incompleto
+R-00003,2026-01-01,C0580,callao,Entrega tardía
+R-00004,2026-01-01,C0127,Lima Norte,Cobro errado
+R-00005,2026-01-01,C0496,Lima Sur,Producto dañado
+R-00006,2026-01-02,C0548,Callao,Entrega tardía
+R-00007,2026-01-02,C0635,Callao,Pedido incompleto
+R-00008,2026-01-02,C0593,Callao,Pedido incompleto
+R-00009,2026-01-02,C0258,Lima Centro,Producto dañado
+R-00010,2026-01-02,C0343,lima centro,Cobro errado
+R-00011,2026-01-02,C0272,lima centro,Producto dañado
+R-00012,2026-01-02,C0201,lima este,Entrega tardía
+R-00013,2026-01-02,C0079,LIMA NORTE,Entrega tardía
+R-00014,2026-01-02,C0514,Lima Sur,Pedido incompleto
+R-00014,2026-01-02,C0514,Lima Sur,Pedido incompleto
+R-00015,2026-01-03,C0649,CALLAO,Pedido incompleto
+R-00016,2026-01-03,C0370,Lima Centro,Producto dañado
+R-00017,2026-01-03,C0213,Lima Este,Entrega tardía
+R-00018,2026-01-03,C0063,Lima Norte,Pedido incompleto
+R-00019,2026-01-03,C0117,Lima Norte,Cobro errado
+R-00020,2026-01-03,C0462,LIMA SUR,Entrega tardía
+R-00021,2026-01-04,C0643,Callao,Entrega tardía
+R-00022,2026-01-04,C0049, Lima Norte ,Pedido incompleto
+R-00023,2026-01-05,C0389,Lima Sur,Pedido incompleto
+R-00024,2026-01-05,C0422,Lima Sur,Producto dañado
+R-00025,2026-01-06,C0223,Lima Este,Producto dañado
+R-00026,2026-01-06,C0384,Lima Sur,Entrega tardía
+R-00027,2026-01-07,C0007,Lima Norte,Pedido incompleto
+R-00028,2026-01-07,C0487,LIMA SUR,Entrega tardía
+R-00029,2026-01-07,C0412, Lima Sur ,Producto dañado
+R-00030,2026-01-08,C0233,lima este,Producto dañado
+R-00031,2026-01-08,C0208,Lima Este,Producto dañado
+R-00032,2026-01-08,C0145,LIMA ESTE,Cobro errado
+R-00033,2026-01-08,C0193,LIMA ESTE,Pedido incompleto
+R-00034,2026-01-08,C0494,Lima Sur,Producto dañado
+R-00035,2026-01-09,C0203,Lima Este,Producto dañado
+R-00035,2026-01-09,C0203,Lima Este,Producto dañado
+R-00036,2026-01-09,C0039,Lima Norte,Entrega tardía
+R-00037,2026-01-09,C0091,Lima Norte,Pedido incompleto
+R-00038,2026-01-09,C0460, Lima Sur ,Pedido incompleto
+R-00039,2026-01-10,C0601,Callao,Cobro errado
+R-00040,2026-01-10,C0432,Lima Sur,Pedido incompleto
+R-00041,2026-01-11,C0279,Lima Centro,Cobro errado
+R-00042,2026-01-11,C0109, Lima Norte ,Entrega tardía
+R-00043,2026-01-11,C0049, Lima Norte ,Pedido incompleto
+R-00044,2026-01-11,C0004,LIMA NORTE,Pedido incompleto
+R-00045,2026-01-11,C0079,Lima Norte,Pedido incompleto
+R-00046,2026-01-12,C0598,Callao,Entrega tardía
+R-00047,2026-01-12,C0565,Callao,Cobro errado
+R-00048,2026-01-12,C0357,Lima Centro,Cobro errado
+R-00049,2026-01-12,C0241,Lima Este,Pedido incompleto
+R-00050,2026-01-12,C0107,Lima Norte,Cobro errado
+R-00051,2026-01-12,C0026,lima norte,Pedido incompleto
+R-00052,2026-01-12,C0434,Lima Sur,Cobro errado
+R-00052,2026-01-12,C0434,Lima Sur,Cobro errado
+R-00053,2026-01-12,C0382,LIMA SUR,Producto dañado
+R-00054,2026-01-13,C0557,Callao,Entrega tardía
+R-00055,2026-01-13,C0270,Lima Centro,Producto dañado
+R-00056,2026-01-13,C0361,Lima Centro,Entrega tardía
+R-00057,2026-01-13,C0292, Lima Centro ,Entrega tardía
+R-00058,2026-01-13,C0216,LIMA ESTE,Cobro errado
+R-00059,2026-01-13,C0055,Lima Norte,Pedido incompleto
+R-00060,2026-01-14,C0549,Callao,Pedido incompleto
+R-00061,2026-01-14,C0324,Lima Centro,Pedido incompleto
+R-00062,2026-01-14,C0256,Lima Centro,Producto dañado
+R-00063,2026-01-14,C0335,LIMA CENTRO,Entrega tardía
+R-00064,2026-01-14,C0224,Lima Este,Cobro errado
+R-00065,2026-01-14,C0220,Lima Este,Cobro errado
+R-00066,2026-01-14,C0057,Lima Norte,Pedido incompleto
+R-00067,2026-01-14,C0078,LIMA NORTE,Cobro errado
+R-00068,2026-01-14,C0473, Lima Sur ,Entrega tardía
+R-00069,2026-01-15,C0620,Callao,Cobro errado
+R-00070,2026-01-15,C0575,Callao,Producto dañado
+R-00071,2026-01-15,C0408,Lima Sur,Producto dañado
+R-00072,2026-01-15,C0466,Lima Sur,Entrega tardía
+R-00073,2026-01-16,C0280,Lima Centro,Cobro errado
+R-00074,2026-01-16,C0212,LIMA ESTE,Cobro errado
+R-00075,2026-01-16,C0063,Lima Norte,Producto dañado
+R-00076,2026-01-16,C0485, Lima Sur ,Producto dañado
+R-00077,2026-01-17,C0291,Lima Centro,Pedido incompleto
+R-00078,2026-01-17,C0192,lima este,Entrega tardía
+R-00079,2026-01-17,C0208,Lima Este,Entrega tardía
+R-00080,2026-01-17,C0081,Lima Norte,Pedido incompleto
+R-00081,2026-01-17,C0385,Lima Sur,Entrega tardía
+R-00082,2026-01-17,C0379,Lima Sur,Pedido incompleto
+R-00083,2026-01-18,C0635,Callao,Entrega tardía
+R-00084,2026-01-18,C0345,Lima Centro,Cobro errado
+R-00085,2026-01-18,C0361,Lima Centro,Entrega tardía
+R-00086,2026-01-18,C0235,lima este,Pedido incompleto
+R-00087,2026-01-18,C0009,Lima Norte,Entrega tardía
+R-00088,2026-01-19,C0095, Lima Norte ,Entrega tardía
+R-00089,2026-01-20,C0596,Callao,Entrega tardía
+R-00090,2026-01-20,C0633,CALLAO,Producto dañado
+R-00091,2026-01-20,C0622,Callao,Producto dañado
+R-00092,2026-01-20,C0079,Lima Norte,Producto dañado
+R-00093,2026-01-20,C0433,LIMA SUR,Entrega tardía
+R-00094,2026-01-21,C0166, Lima Este ,Cobro errado
+R-00095,2026-01-21,C0177, Lima Este ,Cobro errado
+R-00096,2026-01-21,C0012,Lima Norte,Entrega tardía
+R-00097,2026-01-21,C0119,LIMA NORTE,Cobro errado
+R-00098,2026-01-21,C0480,LIMA SUR,Cobro errado
+R-00099,2026-01-21,C0495,Lima Sur,Entrega tardía
+R-00100,2026-01-21,C0506,Lima Sur,Pedido incompleto
+R-00101,2026-01-22,C0594,Callao,Producto dañado
+R-00102,2026-01-22,C0659,Callao,Producto dañado
+R-00103,2026-01-22,C0027,LIMA NORTE,Pedido incompleto
+R-00104,2026-01-23,C0263, Lima Centro ,Entrega tardía
+R-00105,2026-01-24,C0635,CALLAO,Cobro errado
+R-00106,2026-01-24,C0283,Lima Centro,Producto dañado
+R-00107,2026-01-24,C0145,Lima Este,Producto dañado
+R-00108,2026-01-24,C0226,Lima Este,Entrega tardía
+R-00109,2026-01-24,C0218,Lima Este,Entrega tardía
+R-00109,2026-01-24,C0218,Lima Este,Entrega tardía
+R-00110,2026-01-24,C0444,lima sur,Producto dañado
+R-00111,2026-01-25,C0278,Lima Centro,Pedido incompleto
+R-00112,2026-01-25,C0211,Lima Este,Entrega tardía
+R-00113,2026-01-25,C0060,lima norte,Entrega tardía
+R-00114,2026-01-26,C0619, Callao ,Pedido incompleto
+R-00115,2026-01-26,C0358,LIMA CENTRO,Producto dañado
+R-00116,2026-01-26,C0321,Lima Centro,Entrega tardía
+R-00117,2026-01-26,C0425,lima sur,Pedido incompleto
+R-00118,2026-01-27,C0650,callao,Cobro errado
+R-00119,2026-01-27,C0056,LIMA NORTE,Producto dañado
+R-00120,2026-01-28,C0143,Lima Este,Pedido incompleto
+R-00121,2026-01-28,C0458, Lima Sur ,Pedido incompleto
+R-00122,2026-01-29,C0662, Callao ,Producto dañado
+R-00123,2026-01-29,C0547,Callao,Entrega tardía
+R-00124,2026-01-29,C0457,lima sur,Entrega tardía
+R-00125,2026-01-30,C0169,lima este,Entrega tardía
+R-00126,2026-01-30,C0098, Lima Norte ,Producto dañado
+R-00127,2026-01-31,C0603,Callao,Entrega tardía
+R-00128,2026-01-31,C0213,Lima Este,Pedido incompleto
+R-00129,2026-01-31,C0074,LIMA NORTE,Cobro errado
+R-00130,2026-01-31,C0018, Lima Norte ,Pedido incompleto
+R-00131,2026-01-31,C0489,LIMA SUR,Entrega tardía
+R-00132,2026-02-01,C0309,Lima Centro,Entrega tardía
+R-00133,2026-02-01,C0203,Lima Este,Producto dañado
+R-00134,2026-02-01,C0432,Lima Sur,Producto dañado
+R-00135,2026-02-02,C0278,Lima Centro,Producto dañado
+R-00136,2026-02-02,C0134,Lima Este,Producto dañado
+R-00137,2026-02-03,C0326,LIMA CENTRO,Pedido incompleto
+R-00138,2026-02-03,C0449,lima sur,Pedido incompleto
+R-00139,2026-02-04,C0254,Lima Centro,Cobro errado
+R-00140,2026-02-04,C0204,lima este,Cobro errado
+R-00141,2026-02-04,C0389,LIMA SUR,Pedido incompleto
+R-00142,2026-02-04,C0529,Lima Sur,Entrega tardía
+R-00143,2026-02-04,C0438,Lima Sur,Producto dañado
+R-00144,2026-02-05,C0589,callao,Producto dañado
+R-00145,2026-02-05,C0351,Lima Centro,Pedido incompleto
+R-00146,2026-02-05,C0156,lima este,Entrega tardía
+R-00147,2026-02-06,C0006,lima norte,Producto dañado
+R-00148,2026-02-06,C0094,LIMA NORTE,Entrega tardía
+R-00149,2026-02-07,C0574, Callao ,Entrega tardía
+R-00150,2026-02-07,C0159,Lima Este,Entrega tardía
+R-00151,2026-02-07,C0148,lima este,Producto dañado
+R-00152,2026-02-07,C0129,Lima Este,Pedido incompleto
+R-00152,2026-02-07,C0129,Lima Este,Pedido incompleto
+R-00153,2026-02-07,C0035,Lima Norte,Entrega tardía
+R-00154,2026-02-07,C0107,LIMA NORTE,Entrega tardía
+R-00155,2026-02-07,C0388,lima sur,Entrega tardía
+R-00156,2026-02-07,C0452,Lima Sur,Producto dañado
+R-00157,2026-02-08,C0127,Lima Norte,Entrega tardía
+R-00158,2026-02-08,C0054,Lima Norte,Producto dañado
+R-00159,2026-02-08,C0505,Lima Sur,Cobro errado
+R-00160,2026-02-09,C0651,Callao,Cobro errado
+R-00161,2026-02-09,C0575,Callao,Pedido incompleto
+R-00162,2026-02-09,C0320,LIMA CENTRO,Entrega tardía
+R-00163,2026-02-09,C0287,Lima Centro,Entrega tardía
+R-00164,2026-02-09,C0250,lima este,Producto dañado
+R-00165,2026-02-09,C0149,Lima Este,Producto dañado
+R-00166,2026-02-10,C0553,callao,Entrega tardía
+R-00167,2026-02-10,C0640,Callao,Cobro errado
+R-00168,2026-02-10,C0656,Callao,Pedido incompleto
+R-00169,2026-02-10,C0282,lima centro,Cobro errado
+R-00170,2026-02-10,C0310,Lima Centro,Entrega tardía
+R-00171,2026-02-10,C0514,Lima Sur,Cobro errado
+R-00172,2026-02-11,C0630,CALLAO,Cobro errado
+R-00173,2026-02-11,C0611,CALLAO,Pedido incompleto
+R-00174,2026-02-11,C0181,Lima Este,Entrega tardía
+R-00175,2026-02-12,C0165,lima este,Entrega tardía
+R-00176,2026-02-12,C0489,Lima Sur,Entrega tardía
+R-00177,2026-02-12,C0480,lima sur,Producto dañado
+R-00178,2026-02-12,C0471,Lima Sur,Entrega tardía
+R-00179,2026-02-13,C0306,Lima Centro,Pedido incompleto
+R-00180,2026-02-13,C0217,Lima Este,Cobro errado
+R-00181,2026-02-13,C0116, Lima Norte ,Pedido incompleto
+R-00182,2026-02-13,C0483,Lima Sur,Producto dañado
+R-00183,2026-02-14,C0357,Lima Centro,Pedido incompleto
+R-00184,2026-02-14,C0342,Lima Centro,Pedido incompleto
+R-00185,2026-02-14,C0161,Lima Este,Entrega tardía
+R-00186,2026-02-14,C0106,Lima Norte,Pedido incompleto
+R-00187,2026-02-14,C0401,Lima Sur,Cobro errado
+R-00187,2026-02-14,C0401,Lima Sur,Cobro errado
+R-00188,2026-02-15,C0660,Callao,Pedido incompleto
+R-00189,2026-02-15,C0301,Lima Centro,Entrega tardía
+R-00190,2026-02-15,C0128,Lima Norte,Pedido incompleto
+R-00191,2026-02-16,C0627,callao,Pedido incompleto
+R-00192,2026-02-16,C0593,callao,Producto dañado
+R-00193,2026-02-16,C0280, Lima Centro ,Pedido incompleto
+R-00194,2026-02-16,C0102, Lima Norte ,Pedido incompleto
+R-00195,2026-02-16,C0418,Lima Sur,Producto dañado
+R-00196,2026-02-17,C0655, Callao ,Entrega tardía
+R-00197,2026-02-17,C0626,Callao,Entrega tardía
+R-00198,2026-02-17,C0335,Lima Centro,Entrega tardía
+R-00199,2026-02-17,C0285,Lima Centro,Pedido incompleto
+R-00200,2026-02-17,C0249,Lima Este,Pedido incompleto
+R-00201,2026-02-17,C0501, Lima Sur ,Producto dañado
+R-00202,2026-02-17,C0400,Lima Sur,Entrega tardía
+R-00203,2026-02-18,C0572,CALLAO,Pedido incompleto
+R-00204,2026-02-18,C0165,Lima Este,Pedido incompleto
+R-00205,2026-02-18,C0236,Lima Este,Producto dañado
+R-00205,2026-02-18,C0236,Lima Este,Producto dañado
+R-00206,2026-02-18,C0130,Lima Este,Producto dañado
+R-00207,2026-02-18,C0048,Lima Norte,Producto dañado
+R-00208,2026-02-18,C0509,LIMA SUR,Producto dañado
+R-00209,2026-02-19,C0262,Lima Centro,Pedido incompleto
+R-00210,2026-02-19,C0257,Lima Centro,Producto dañado
+R-00211,2026-02-19,C0294,LIMA CENTRO,Producto dañado
+R-00212,2026-02-19,C0196,Lima Este,Producto dañado
+R-00213,2026-02-19,C0115,Lima Norte,Cobro errado
+R-00214,2026-02-20,C0609,Callao,Producto dañado
+R-00215,2026-02-20,C0433,LIMA SUR,Producto dañado
+R-00216,2026-02-20,C0429,Lima Sur,Entrega tardía
+R-00217,2026-02-21,C0312,LIMA CENTRO,Cobro errado
+R-00218,2026-02-21,C0427, Lima Sur ,Pedido incompleto
+R-00219,2026-02-22,C0184,Lima Este,Pedido incompleto
+R-00220,2026-02-22,C0138,LIMA ESTE,Cobro errado
+R-00221,2026-02-22,C0114,Lima Norte,Producto dañado
+R-00222,2026-02-23,C0584,Callao,Entrega tardía
+R-00223,2026-02-23,C0654, Callao ,Producto dañado
+R-00224,2026-02-23,C0630,Callao,Pedido incompleto
+R-00225,2026-02-23,C0329,Lima Centro,Entrega tardía
+R-00226,2026-02-23,C0462,LIMA SUR,Producto dañado
+R-00227,2026-02-24,C0578,Callao,Cobro errado
+R-00228,2026-02-24,C0361,Lima Centro,Pedido incompleto
+R-00229,2026-02-24,C0182,Lima Este,Pedido incompleto
+R-00230,2026-02-24,C0079, Lima Norte ,Producto dañado
+R-00231,2026-02-25,C0288,LIMA CENTRO,Entrega tardía
+R-00232,2026-02-25,C0323,Lima Centro,Producto dañado
+R-00233,2026-02-25,C0032, Lima Norte ,Entrega tardía
+R-00234,2026-02-26,C0628,Callao,Pedido incompleto
+R-00235,2026-02-26,C0263,Lima Centro,Cobro errado
+R-00236,2026-02-26,C0346,Lima Centro,Pedido incompleto
+R-00237,2026-02-26,C0232,lima este,Entrega tardía
+R-00238,2026-02-26,C0057, Lima Norte ,Producto dañado
+R-00239,2026-02-27,C0642,Callao,Entrega tardía
+R-00240,2026-02-27,C0279,LIMA CENTRO,Producto dañado
+R-00241,2026-02-27,C0338,Lima Centro,Cobro errado
+R-00242,2026-02-27,C0304,Lima Centro,Pedido incompleto
+R-00243,2026-02-27,C0156,Lima Este,Entrega tardía
+R-00244,2026-02-27,C0066,lima norte,Pedido incompleto
+R-00245,2026-02-27,C0468,lima sur,Pedido incompleto
+R-00246,2026-02-27,C0379,LIMA SUR,Pedido incompleto
+R-00247,2026-03-01,C0070,Lima Norte,Entrega tardía
+R-00248,2026-03-01,C0398,Lima Sur,Producto dañado
+R-00249,2026-03-02,C0578,Callao,Pedido incompleto
+R-00250,2026-03-03,C0320,Lima Centro,Pedido incompleto
+R-00251,2026-03-03,C0292,Lima Centro,Cobro errado
+R-00252,2026-03-03,C0335,Lima Centro,Pedido incompleto
+R-00253,2026-03-03,C0386,Lima Sur,Producto dañado
+R-00254,2026-03-03,C0458,Lima Sur,Producto dañado
+R-00255,2026-03-04,C0600,Callao,Cobro errado
+R-00256,2026-03-04,C0447, Lima Sur ,Producto dañado
+R-00257,2026-03-05,C0065,Lima Norte,Entrega tardía
+R-00258,2026-03-06,C0138,Lima Este,Producto dañado
+R-00259,2026-03-07,C0265,LIMA CENTRO,Producto dañado
+R-00260,2026-03-07,C0302,Lima Centro,Pedido incompleto
+R-00261,2026-03-07,C0004,Lima Norte,Entrega tardía
+R-00262,2026-03-07,C0063,lima norte,Producto dañado
+R-00263,2026-03-07,C0382,lima sur,Pedido incompleto
+R-00263,2026-03-07,C0382,lima sur,Pedido incompleto
+R-00264,2026-03-07,C0457,lima sur,Pedido incompleto
+R-00265,2026-03-07,C0506,Lima Sur,Producto dañado
+R-00266,2026-03-07,C0520, Lima Sur ,Pedido incompleto
+R-00267,2026-03-09,C0191,LIMA ESTE,Entrega tardía
+R-00268,2026-03-09,C0403,LIMA SUR,Producto dañado
+R-00269,2026-03-10,C0499,Lima Sur,Cobro errado
+R-00270,2026-03-11,C0311,Lima Centro,Cobro errado
+R-00271,2026-03-11,C0193,Lima Este,Entrega tardía
+R-00272,2026-03-11,C0208,LIMA ESTE,Pedido incompleto
+R-00273,2026-03-11,C0211, Lima Este ,Pedido incompleto
+R-00274,2026-03-12,C0251,Lima Este,Producto dañado
+R-00275,2026-03-12,C0141,Lima Este,Pedido incompleto
+R-00276,2026-03-13,C0355,Lima Centro,Cobro errado
+R-00276,2026-03-13,C0355,Lima Centro,Cobro errado
+R-00277,2026-03-13,C0143,Lima Este,Pedido incompleto
+R-00278,2026-03-13,C0147,Lima Este,Entrega tardía
+R-00279,2026-03-13,C0412, Lima Sur ,Producto dañado
+R-00280,2026-03-14,C0279,LIMA CENTRO,Cobro errado
+R-00281,2026-03-14,C0316,Lima Centro,Producto dañado
+R-00281,2026-03-14,C0316,Lima Centro,Producto dañado
+R-00282,2026-03-14,C0361,Lima Centro,Pedido incompleto
+R-00283,2026-03-14,C0314,Lima Centro,Producto dañado
+R-00284,2026-03-15,C0592,Callao,Entrega tardía
+R-00284,2026-03-15,C0592,Callao,Entrega tardía
+R-00285,2026-03-15,C0552,CALLAO,Pedido incompleto
+R-00286,2026-03-15,C0439,Lima Sur,Producto dañado
+R-00287,2026-03-16,C0613,callao,Producto dañado
+R-00288,2026-03-16,C0436,Lima Sur,Pedido incompleto
+R-00289,2026-03-17,C0652,CALLAO,Entrega tardía
+R-00290,2026-03-17,C0412,Lima Sur,Producto dañado
+R-00291,2026-03-18,C0577,CALLAO,Producto dañado
+R-00292,2026-03-18,C0272,lima centro,Producto dañado
+R-00293,2026-03-18,C0215,lima este,Producto dañado
+R-00294,2026-03-18,C0151,Lima Este,Producto dañado
+R-00295,2026-03-18,C0078,Lima Norte,Pedido incompleto
+R-00296,2026-03-18,C0044,Lima Norte,Entrega tardía
+R-00297,2026-03-19,C0340,Lima Centro,Producto dañado
+R-00298,2026-03-19,C0177,Lima Este,Producto dañado
+R-00299,2026-03-20,C0662,Callao,Entrega tardía
+R-00300,2026-03-20,C0108,Lima Norte,Producto dañado
+R-00301,2026-03-21,C0293,Lima Centro,Pedido incompleto
+R-00302,2026-03-22,C0581, Callao ,Cobro errado
+R-00303,2026-03-22,C0078,Lima Norte,Pedido incompleto
+R-00304,2026-03-23,C0585,Callao,Pedido incompleto
+R-00305,2026-03-23,C0005,lima norte,Pedido incompleto
+R-00306,2026-03-23,C0010,LIMA NORTE,Pedido incompleto
+R-00307,2026-03-23,C0445,Lima Sur,Producto dañado
+R-00308,2026-03-24,C0541,Callao,Cobro errado
+R-00309,2026-03-24,C0362,Lima Centro,Entrega tardía
+R-00310,2026-03-24,C0263,Lima Centro,Cobro errado
+R-00311,2026-03-24,C0203,lima este,Entrega tardía
+R-00312,2026-03-25,C0622,Callao,Cobro errado
+R-00313,2026-03-25,C0290,Lima Centro,Entrega tardía
+R-00314,2026-03-25,C0301,lima centro,Producto dañado
+R-00315,2026-03-25,C0142,Lima Este,Entrega tardía
+R-00316,2026-03-25,C0034,Lima Norte,Producto dañado
+R-00317,2026-03-25,C0084,Lima Norte,Entrega tardía
+R-00318,2026-03-26,C0271,lima centro,Pedido incompleto
+R-00319,2026-03-26,C0150,Lima Este,Producto dañado
+R-00320,2026-03-27,C0325,Lima Centro,Producto dañado
+R-00321,2026-03-27,C0337,lima centro,Producto dañado
+R-00322,2026-03-27,C0044,Lima Norte,Producto dañado
+R-00323,2026-03-27,C0068,lima norte,Producto dañado
+R-00324,2026-03-28,C0312,Lima Centro,Entrega tardía
+R-00325,2026-03-28,C0278,Lima Centro,Pedido incompleto
+R-00326,2026-03-29,C0547, Callao ,Entrega tardía
+R-00327,2026-03-29,C0557,Callao,Pedido incompleto
+R-00328,2026-03-29,C0264,Lima Centro,Cobro errado
+R-00329,2026-03-30,C0638,Callao,Producto dañado
+R-00330,2026-03-30,C0573,CALLAO,Pedido incompleto
+R-00331,2026-03-30,C0176,Lima Este,Cobro errado
+R-00332,2026-03-30,C0505,Lima Sur,Entrega tardía
+R-00333,2026-03-30,C0413, Lima Sur ,Producto dañado
+R-00334,2026-03-30,C0426,Lima Sur,Producto dañado
+R-00335,2026-03-31,C0618,Callao,Cobro errado
+R-00336,2026-03-31,C0415,Lima Sur,Pedido incompleto
+R-00337,2026-04-01,C0658,Callao,Pedido incompleto
+R-00338,2026-04-01,C0547,Callao,Entrega tardía
+R-00339,2026-04-01,C0488,Lima Sur,Pedido incompleto
+R-00340,2026-04-01,C0423,Lima Sur,Producto dañado
+R-00341,2026-04-01,C0452,Lima Sur,Entrega tardía
+R-00342,2026-04-02,C0551,Callao,Entrega tardía
+R-00343,2026-04-02,C0377,LIMA CENTRO,Producto dañado
+R-00344,2026-04-02,C0275,LIMA CENTRO,Pedido incompleto
+R-00345,2026-04-02,C0061,Lima Norte,Entrega tardía
+R-00346,2026-04-02,C0470,Lima Sur,Pedido incompleto
+R-00347,2026-04-02,C0468, Lima Sur ,Producto dañado
+R-00348,2026-04-03,C0643,Callao,Producto dañado
+R-00349,2026-04-03,C0197,LIMA ESTE,Pedido incompleto
+R-00350,2026-04-03,C0079, Lima Norte ,Producto dañado
+R-00351,2026-04-04,C0557,callao,Entrega tardía
+R-00352,2026-04-04,C0549,callao,Entrega tardía
+R-00353,2026-04-04,C0653,callao,Entrega tardía
+R-00354,2026-04-04,C0570, Callao ,Entrega tardía
+R-00355,2026-04-04,C0332,Lima Centro,Producto dañado
+R-00356,2026-04-04,C0223,Lima Este,Pedido incompleto
+R-00357,2026-04-04,C0074,Lima Norte,Cobro errado
+R-00358,2026-04-04,C0001,Lima Norte,Pedido incompleto
+R-00359,2026-04-05,C0131, Lima Este ,Entrega tardía
+R-00360,2026-04-05,C0523, Lima Sur ,Entrega tardía
+R-00361,2026-04-05,C0471,lima sur,Producto dañado
+R-00362,2026-04-06,C0147,Lima Este,Entrega tardía
+R-00363,2026-04-06,C0140, Lima Este ,Entrega tardía
+R-00364,2026-04-06,C0520,LIMA SUR,Entrega tardía
+R-00365,2026-04-07,C0568,Callao,Cobro errado
+R-00366,2026-04-07,C0227,Lima Este,Entrega tardía
+R-00367,2026-04-07,C0004, Lima Norte ,Cobro errado
+R-00368,2026-04-08,C0316, Lima Centro ,Cobro errado
+R-00369,2026-04-08,C0266,lima centro,Producto dañado
+R-00370,2026-04-08,C0354,LIMA CENTRO,Producto dañado
+R-00371,2026-04-08,C0174,Lima Este,Cobro errado
+R-00372,2026-04-08,C0133,Lima Este,Entrega tardía
+R-00373,2026-04-08,C0085,Lima Norte,Producto dañado
+R-00374,2026-04-09,C0661,CALLAO,Cobro errado
+R-00375,2026-04-09,C0556,callao,Entrega tardía
+R-00376,2026-04-09,C0319,Lima Centro,Producto dañado
+R-00377,2026-04-09,C0227,lima este,Entrega tardía
+R-00378,2026-04-09,C0031,Lima Norte,Entrega tardía
+R-00379,2026-04-09,C0119, Lima Norte ,Cobro errado
+R-00380,2026-04-10,C0652,callao,Pedido incompleto
+R-00380,2026-04-10,C0652,callao,Pedido incompleto
+R-00381,2026-04-10,C0609,Callao,Pedido incompleto
+R-00382,2026-04-10,C0004, Lima Norte ,Producto dañado
+R-00383,2026-04-10,C0060,LIMA NORTE,Pedido incompleto
+R-00384,2026-04-10,C0404,Lima Sur,Producto dañado
+R-00385,2026-04-11,C0077,Lima Norte,Producto dañado
+R-00386,2026-04-11,C0083,lima norte,Pedido incompleto
+R-00387,2026-04-12,C0548,CALLAO,Producto dañado
+R-00388,2026-04-12,C0656,callao,Producto dañado
+R-00389,2026-04-12,C0347,Lima Centro,Entrega tardía
+R-00390,2026-04-12,C0405,Lima Sur,Producto dañado
+R-00391,2026-04-13,C0174,LIMA ESTE,Entrega tardía
+R-00392,2026-04-13,C0194,Lima Este,Producto dañado
+R-00393,2026-04-13,C0227,Lima Este,Cobro errado
+R-00394,2026-04-13,C0384,Lima Sur,Pedido incompleto
+R-00395,2026-04-13,C0418,Lima Sur,Pedido incompleto
+R-00396,2026-04-13,C0429,Lima Sur,Producto dañado
+R-00397,2026-04-13,C0475, Lima Sur ,Cobro errado
+R-00398,2026-04-14,C0609,Callao,Entrega tardía
+R-00399,2026-04-14,C0319,LIMA CENTRO,Producto dañado
+R-00400,2026-04-14,C0209,Lima Este,Cobro errado
+R-00401,2026-04-15,C0222,Lima Este,Producto dañado
+R-00402,2026-04-15,C0011,Lima Norte,Pedido incompleto
+R-00403,2026-04-15,C0492,Lima Sur,Producto dañado
+R-00404,2026-04-15,C0444, Lima Sur ,Producto dañado
+R-00405,2026-04-16,C0647,Callao,Entrega tardía
+R-00406,2026-04-16,C0159,Lima Este,Pedido incompleto
+R-00407,2026-04-16,C0064,Lima Norte,Pedido incompleto
+R-00408,2026-04-16,C0046,Lima Norte,Pedido incompleto
+R-00409,2026-04-16,C0391,Lima Sur,Producto dañado
+R-00410,2026-04-16,C0437,Lima Sur,Cobro errado
+R-00411,2026-04-16,C0507,Lima Sur,Producto dañado
+R-00412,2026-04-17,C0350,lima centro,Entrega tardía
+R-00413,2026-04-17,C0273,lima centro,Pedido incompleto
+R-00414,2026-04-17,C0088,Lima Norte,Entrega tardía
+R-00415,2026-04-17,C0004,Lima Norte,Cobro errado
+R-00416,2026-04-17,C0032,Lima Norte,Pedido incompleto
+R-00417,2026-04-17,C0066,LIMA NORTE,Entrega tardía
+R-00418,2026-04-17,C0412,Lima Sur,Producto dañado
+R-00419,2026-04-17,C0392,Lima Sur,Producto dañado
+R-00420,2026-04-18,C0239,LIMA ESTE,Pedido incompleto
+R-00421,2026-04-18,C0240,lima este,Entrega tardía
+R-00422,2026-04-18,C0123,Lima Norte,Pedido incompleto
+R-00423,2026-04-18,C0502,Lima Sur,Cobro errado
+R-00424,2026-04-19,C0369,Lima Centro,Producto dañado
+R-00425,2026-04-19,C0338,Lima Centro,Pedido incompleto
+R-00426,2026-04-19,C0282,Lima Centro,Producto dañado
+R-00427,2026-04-19,C0154,LIMA ESTE,Entrega tardía
+R-00428,2026-04-19,C0457, Lima Sur ,Producto dañado
+R-00429,2026-04-20,C0164,Lima Este,Pedido incompleto
+R-00430,2026-04-20,C0105,Lima Norte,Pedido incompleto
+R-00431,2026-04-20,C0535,LIMA SUR,Pedido incompleto
+R-00432,2026-04-21,C0642,Callao,Pedido incompleto
+R-00433,2026-04-21,C0352,Lima Centro,Producto dañado
+R-00434,2026-04-21,C0038,Lima Norte,Producto dañado
+R-00435,2026-04-21,C0514,lima sur,Pedido incompleto
+R-00436,2026-04-22,C0231,LIMA ESTE,Producto dañado
+R-00437,2026-04-23,C0628,Callao,Pedido incompleto
+R-00438,2026-04-23,C0260,Lima Centro,Cobro errado
+R-00439,2026-04-23,C0325,Lima Centro,Pedido incompleto
+R-00440,2026-04-23,C0526,LIMA SUR,Cobro errado
+R-00441,2026-04-24,C0294,LIMA CENTRO,Pedido incompleto
+R-00442,2026-04-24,C0272,Lima Centro,Producto dañado
+R-00443,2026-04-24,C0288,LIMA CENTRO,Producto dañado
+R-00444,2026-04-24,C0184,Lima Este,Producto dañado
+R-00445,2026-04-24,C0196,Lima Este,Cobro errado
+R-00446,2026-04-24,C0420,Lima Sur,Pedido incompleto
+R-00447,2026-04-25,C0623,Callao,Pedido incompleto
+R-00448,2026-04-25,C0057,LIMA NORTE,Producto dañado
+R-00449,2026-04-25,C0449, Lima Sur ,Pedido incompleto
+R-00450,2026-04-26,C0408, Lima Sur ,Producto dañado
+R-00451,2026-04-26,C0499,Lima Sur,Producto dañado
+R-00452,2026-04-27,C0579,Callao,Producto dañado
+R-00453,2026-04-27,C0444,Lima Sur,Producto dañado
+R-00454,2026-04-28,C0614,Callao,Entrega tardía
+R-00455,2026-04-28,C0522,Lima Sur,Entrega tardía
+R-00456,2026-04-28,C0438,Lima Sur,Pedido incompleto
+R-00457,2026-04-29,C0470,Lima Sur,Cobro errado
+R-00458,2026-04-30,C0460,lima sur,Entrega tardía
+R-00459,2026-04-30,C0480,lima sur,Pedido incompleto
+R-00460,2026-05-01,C0285, Lima Centro ,Producto dañado
+R-00461,2026-05-01,C0154,Lima Este,Pedido incompleto
+R-00462,2026-05-02,C0541, Callao ,Entrega tardía
+R-00463,2026-05-02,C0580,callao,Entrega tardía
+R-00463,2026-05-02,C0580,callao,Entrega tardía
+R-00464,2026-05-02,C0189,Lima Este,Pedido incompleto
+R-00465,2026-05-02,C0117,Lima Norte,Producto dañado
+R-00466,2026-05-03,C0654,Callao,Producto dañado
+R-00467,2026-05-03,C0562,Callao,Pedido incompleto
+R-00468,2026-05-03,C0304,Lima Centro,Entrega tardía
+R-00468,2026-05-03,C0304,Lima Centro,Entrega tardía
+R-00469,2026-05-03,C0299,Lima Centro,Producto dañado
+R-00470,2026-05-03,C0146,Lima Este,Entrega tardía
+R-00471,2026-05-03,C0416,Lima Sur,Pedido incompleto
+R-00472,2026-05-04,C0652,Callao,Cobro errado
+R-00473,2026-05-04,C0359,Lima Centro,Entrega tardía
+R-00474,2026-05-04,C0114,Lima Norte,Entrega tardía
+R-00475,2026-05-04,C0452,Lima Sur,Producto dañado
+R-00476,2026-05-05,C0591,Callao,Pedido incompleto
+R-00477,2026-05-05,C0302,LIMA CENTRO,Pedido incompleto
+R-00478,2026-05-05,C0337,Lima Centro,Producto dañado
+R-00479,2026-05-05,C0320,Lima Centro,Producto dañado
+R-00479,2026-05-05,C0320,Lima Centro,Producto dañado
+R-00480,2026-05-05,C0057,Lima Norte,Cobro errado
+R-00481,2026-05-05,C0394,Lima Sur,Entrega tardía
+R-00482,2026-05-05,C0421,lima sur,Entrega tardía
+R-00483,2026-05-06,C0152,Lima Este,Pedido incompleto
+R-00484,2026-05-07,C0661,CALLAO,Producto dañado
+R-00485,2026-05-07,C0240,Lima Este,Pedido incompleto
+R-00486,2026-05-07,C0247,Lima Este,Producto dañado
+R-00487,2026-05-08,C0250,LIMA ESTE,Cobro errado
+R-00488,2026-05-09,C0644,Callao,Pedido incompleto
+R-00489,2026-05-09,C0171, Lima Este ,Cobro errado
+R-00490,2026-05-09,C0236,lima este,Cobro errado
+R-00491,2026-05-09,C0122,lima norte,Cobro errado
+R-00492,2026-05-10,C0319,LIMA CENTRO,Pedido incompleto
+R-00493,2026-05-10,C0356,Lima Centro,Producto dañado
+R-00494,2026-05-11,C0591,Callao,Entrega tardía
+R-00495,2026-05-11,C0334,Lima Centro,Producto dañado
+R-00496,2026-05-11,C0275,Lima Centro,Cobro errado
+R-00497,2026-05-11,C0499,Lima Sur,Entrega tardía
+R-00498,2026-05-12,C0153,Lima Este,Entrega tardía
+R-00499,2026-05-13,C0563,Callao,Pedido incompleto
+R-00500,2026-05-13,C0649,CALLAO,Entrega tardía
+R-00501,2026-05-13,C0377,Lima Centro,Producto dañado
+R-00501,2026-05-13,C0377,Lima Centro,Producto dañado
+R-00502,2026-05-13,C0305,Lima Centro,Pedido incompleto
+R-00503,2026-05-13,C0240,LIMA ESTE,Producto dañado
+R-00504,2026-05-13,C0061,Lima Norte,Entrega tardía
+R-00505,2026-05-13,C0049,lima norte,Producto dañado
+R-00506,2026-05-13,C0028,lima norte,Pedido incompleto
+R-00507,2026-05-13,C0019,Lima Norte,Cobro errado
+R-00508,2026-05-13,C0464,Lima Sur,Entrega tardía
+R-00508,2026-05-13,C0464,Lima Sur,Entrega tardía
+R-00509,2026-05-14,C0657,Callao,Producto dañado
+R-00510,2026-05-14,C0641, Callao ,Producto dañado
+R-00510,2026-05-14,C0641, Callao ,Producto dañado
+R-00511,2026-05-14,C0197, Lima Este ,Producto dañado
+R-00512,2026-05-14,C0066,Lima Norte,Cobro errado
+R-00512,2026-05-14,C0066,Lima Norte,Cobro errado
+R-00513,2026-05-14,C0459,Lima Sur,Entrega tardía
+R-00514,2026-05-15,C0638,CALLAO,Entrega tardía
+R-00515,2026-05-15,C0587,CALLAO,Pedido incompleto
+R-00516,2026-05-15,C0566,Callao,Producto dañado
+R-00517,2026-05-15,C0263,Lima Centro,Producto dañado
+R-00518,2026-05-15,C0259,Lima Centro,Pedido incompleto
+R-00519,2026-05-15,C0508, Lima Sur ,Entrega tardía
+R-00520,2026-05-16,C0001,Lima Norte,Pedido incompleto
+R-00521,2026-05-16,C0018,Lima Norte,Entrega tardía
+R-00522,2026-05-16,C0080,Lima Norte,Producto dañado
+R-00523,2026-05-17,C0637,Callao,Cobro errado
+R-00523,2026-05-17,C0637,Callao,Cobro errado
+R-00524,2026-05-17,C0561,Callao,Entrega tardía
+R-00525,2026-05-17,C0610,CALLAO,Cobro errado
+R-00526,2026-05-17,C0277,Lima Centro,Pedido incompleto
+R-00527,2026-05-17,C0261, Lima Centro ,Producto dañado
+R-00528,2026-05-17,C0232,Lima Este,Pedido incompleto
+R-00529,2026-05-17,C0039, Lima Norte ,Cobro errado
+R-00530,2026-05-17,C0519,LIMA SUR,Pedido incompleto
+R-00531,2026-05-17,C0529,lima sur,Cobro errado
+R-00532,2026-05-19,C0013,Lima Norte,Entrega tardía
+R-00533,2026-05-19,C0026,Lima Norte,Entrega tardía
+R-00534,2026-05-19,C0431,lima sur,Producto dañado
+R-00535,2026-05-20,C0353,Lima Centro,Producto dañado
+R-00536,2026-05-21,C0165,Lima Este,Pedido incompleto
+R-00537,2026-05-21,C0073,lima norte,Producto dañado
+R-00538,2026-05-22,C0393,LIMA SUR,Entrega tardía
+R-00539,2026-05-23,C0145,Lima Este,Pedido incompleto
+R-00540,2026-05-23,C0085,Lima Norte,Pedido incompleto
+R-00541,2026-05-23,C0466,LIMA SUR,Pedido incompleto
+R-00542,2026-05-23,C0518,Lima Sur,Entrega tardía
+R-00543,2026-05-24,C0345,Lima Centro,Pedido incompleto
+R-00544,2026-05-24,C0084,lima norte,Pedido incompleto
+R-00545,2026-05-24,C0121,Lima Norte,Producto dañado
+R-00546,2026-05-24,C0069,Lima Norte,Entrega tardía
+R-00547,2026-05-25,C0641,Callao,Pedido incompleto
+R-00547,2026-05-25,C0641,Callao,Pedido incompleto
+R-00548,2026-05-25,C0026,lima norte,Entrega tardía
+R-00549,2026-05-25,C0467,Lima Sur,Producto dañado
+R-00550,2026-05-26,C0372,lima centro,Pedido incompleto
+R-00551,2026-05-26,C0253, Lima Este ,Producto dañado
+R-00552,2026-05-26,C0232,Lima Este,Cobro errado
+R-00553,2026-05-27,C0580,Callao,Pedido incompleto
+R-00554,2026-05-27,C0644,Callao,Pedido incompleto
+R-00555,2026-05-27,C0243,Lima Este,Pedido incompleto
+R-00556,2026-05-28,C0106,Lima Norte,Pedido incompleto
+R-00557,2026-05-29,C0652,Callao,Cobro errado
+R-00558,2026-05-29,C0559,Callao,Entrega tardía
+R-00559,2026-05-29,C0170,Lima Este,Entrega tardía
+R-00559,2026-05-29,C0170,Lima Este,Entrega tardía
+R-00560,2026-05-29,C0180,LIMA ESTE,Cobro errado
+R-00561,2026-05-29,C0222,Lima Este,Entrega tardía
+R-00562,2026-05-29,C0223,Lima Este,Pedido incompleto
+R-00563,2026-05-29,C0086,Lima Norte,Cobro errado
+R-00564,2026-05-30,C0004,Lima Norte,Entrega tardía
+R-00565,2026-05-30,C0092,Lima Norte,Entrega tardía
+R-00566,2026-05-30,C0039,LIMA NORTE,Cobro errado
+R-00567,2026-05-30,C0016,Lima Norte,Entrega tardía
+R-00568,2026-05-31,C0271,Lima Centro,Pedido incompleto
+R-00569,2026-05-31,C0199, Lima Este ,Producto dañado
+R-00570,2026-05-31,C0087,Lima Norte,Pedido incompleto
+R-00571,2026-06-01,C0616,Callao,Pedido incompleto
+R-00572,2026-06-01,C0177,lima este,Entrega tardía
+R-00572,2026-06-01,C0177,lima este,Entrega tardía
+R-00573,2026-06-01,C0202,Lima Este,Pedido incompleto
+R-00574,2026-06-01,C0138,Lima Este,Cobro errado
+R-00575,2026-06-01,C0078,lima norte,Cobro errado
+R-00576,2026-06-01,C0025,LIMA NORTE,Entrega tardía
+R-00577,2026-06-01,C0436,LIMA SUR,Entrega tardía
+R-00578,2026-06-02,C0377,LIMA CENTRO,Cobro errado
+R-00579,2026-06-02,C0104,Lima Norte,Entrega tardía
+R-00579,2026-06-02,C0104,Lima Norte,Entrega tardía
+R-00580,2026-06-03,C0570,callao,Producto dañado
+R-00581,2026-06-03,C0653,Callao,Cobro errado
+R-00582,2026-06-03,C0287, Lima Centro ,Entrega tardía
+R-00583,2026-06-03,C0231,Lima Este,Pedido incompleto
+R-00584,2026-06-03,C0177,Lima Este,Pedido incompleto
+R-00585,2026-06-03,C0399,Lima Sur,Producto dañado
+R-00586,2026-06-04,C0588,CALLAO,Producto dañado
+R-00587,2026-06-04,C0155,lima este,Producto dañado
+R-00588,2026-06-04,C0149,Lima Este,Pedido incompleto
+R-00589,2026-06-04,C0005,Lima Norte,Producto dañado
+R-00590,2026-06-04,C0063,Lima Norte,Producto dañado
+R-00591,2026-06-04,C0531,lima sur,Cobro errado
+R-00592,2026-06-05,C0592,callao,Pedido incompleto
+R-00593,2026-06-05,C0653,Callao,Pedido incompleto
+R-00594,2026-06-05,C0488,Lima Sur,Entrega tardía
+R-00595,2026-06-06,C0199,LIMA ESTE,Producto dañado
+R-00596,2026-06-06,C0389,LIMA SUR,Pedido incompleto
+R-00597,2026-06-06,C0445,Lima Sur,Cobro errado
+R-00598,2026-06-07,C0349,Lima Centro,Producto dañado
+R-00599,2026-06-07,C0146,Lima Este,Entrega tardía
+R-00600,2026-06-07,C0022,Lima Norte,Pedido incompleto
+R-00601,2026-06-07,C0402,Lima Sur,Producto dañado
+R-00602,2026-06-07,C0456, Lima Sur ,Cobro errado
+R-00603,2026-06-08,C0283,Lima Centro,Pedido incompleto
+R-00604,2026-06-08,C0204,lima este,Entrega tardía
+R-00605,2026-06-08,C0208, Lima Este ,Pedido incompleto
+R-00606,2026-06-09,C0324,Lima Centro,Pedido incompleto
+R-00607,2026-06-09,C0172,Lima Este,Pedido incompleto
+R-00608,2026-06-11,C0658,CALLAO,Entrega tardía
+R-00609,2026-06-11,C0572,Callao,Cobro errado
+R-00610,2026-06-11,C0214,LIMA ESTE,Entrega tardía
+R-00611,2026-06-11,C0014,LIMA NORTE,Entrega tardía
+R-00612,2026-06-12,C0619, Callao ,Producto dañado
+R-00613,2026-06-12,C0555,Callao,Producto dañado
+R-00614,2026-06-12,C0238,lima este,Entrega tardía
+R-00615,2026-06-12,C0186,LIMA ESTE,Cobro errado
+R-00616,2026-06-12,C0391,Lima Sur,Producto dañado
+R-00617,2026-06-12,C0444,Lima Sur,Entrega tardía
+R-00618,2026-06-13,C0276,LIMA CENTRO,Entrega tardía
+R-00619,2026-06-13,C0237,Lima Este,Entrega tardía
+R-00620,2026-06-13,C0423,Lima Sur,Cobro errado
+R-00621,2026-06-14,C0312, Lima Centro ,Cobro errado
+R-00622,2026-06-14,C0025,LIMA NORTE,Producto dañado
+R-00623,2026-06-14,C0043,Lima Norte,Pedido incompleto
+R-00624,2026-06-14,C0521,Lima Sur,Pedido incompleto
+R-00625,2026-06-15,C0626,Callao,Entrega tardía
+R-00626,2026-06-15,C0603,Callao,Cobro errado
+R-00627,2026-06-15,C0101,Lima Norte,Producto dañado
+R-00628,2026-06-16,C0600, Callao ,Pedido incompleto
+R-00629,2026-06-16,C0279, Lima Centro ,Pedido incompleto
+R-00630,2026-06-16,C0145, Lima Este ,Producto dañado
+R-00631,2026-06-16,C0244,Lima Este,Cobro errado
+R-00632,2026-06-16,C0098,LIMA NORTE,Pedido incompleto
+R-00633,2026-06-16,C0116,Lima Norte,Producto dañado
+R-00634,2026-06-16,C0099,Lima Norte,Entrega tardía
+R-00635,2026-06-17,C0545, Callao ,Entrega tardía
+R-00636,2026-06-17,C0601,Callao,Pedido incompleto
+R-00637,2026-06-17,C0166,Lima Este,Producto dañado
+R-00638,2026-06-17,C0184,Lima Este,Producto dañado
+R-00639,2026-06-17,C0097,Lima Norte,Pedido incompleto
+R-00639,2026-06-17,C0097,Lima Norte,Pedido incompleto
+R-00640,2026-06-17,C0477, Lima Sur ,Entrega tardía
+R-00641,2026-06-18,C0476,LIMA SUR,Entrega tardía
+R-00642,2026-06-19,C0370,Lima Centro,Entrega tardía
+R-00643,2026-06-19,C0294,Lima Centro,Producto dañado
+R-00644,2026-06-19,C0181,LIMA ESTE,Producto dañado
+R-00645,2026-06-19,C0094,Lima Norte,Producto dañado
+R-00646,2026-06-19,C0089,LIMA NORTE,Pedido incompleto
+R-00647,2026-06-19,C0071,Lima Norte,Producto dañado
+R-00648,2026-06-20,C0175,Lima Este,Producto dañado
+R-00649,2026-06-21,C0138,LIMA ESTE,Producto dañado
+R-00650,2026-06-21,C0134, Lima Este ,Pedido incompleto
+R-00651,2026-06-21,C0034,Lima Norte,Producto dañado
+R-00652,2026-06-21,C0036,Lima Norte,Entrega tardía
+R-00653,2026-06-22,C0662,Callao,Producto dañado
+R-00654,2026-06-22,C0638,Callao,Pedido incompleto
+R-00655,2026-06-22,C0327,Lima Centro,Producto dañado
+R-00656,2026-06-22,C0177,LIMA ESTE,Entrega tardía
+R-00657,2026-06-22,C0107,Lima Norte,Pedido incompleto
+R-00658,2026-06-22,C0083,Lima Norte,Producto dañado
+R-00659,2026-06-22,C0059,lima norte,Producto dañado
+R-00660,2026-06-23,C0155,Lima Este,Producto dañado
+R-00661,2026-06-23,C0484, Lima Sur ,Pedido incompleto
+R-00662,2026-06-24,C0241,Lima Este,Entrega tardía
+R-00663,2026-06-25,C0219,LIMA ESTE,Pedido incompleto
+R-00663,2026-06-25,C0219,LIMA ESTE,Pedido incompleto
+R-00664,2026-06-25,C0476,Lima Sur,Producto dañado
+R-00665,2026-06-26,C0134,LIMA ESTE,Cobro errado
+R-00666,2026-06-26,C0047, Lima Norte ,Producto dañado
+R-00667,2026-06-26,C0028,LIMA NORTE,Producto dañado
+R-00668,2026-06-26,C0112,Lima Norte,Producto dañado
+R-00669,2026-06-26,C0020,lima norte,Pedido incompleto
+R-00670,2026-06-27,C0162,lima este,Pedido incompleto
+R-00671,2026-06-27,C0253,Lima Este,Cobro errado
+R-00672,2026-06-27,C0038,Lima Norte,Pedido incompleto
+R-00673,2026-06-27,C0408,LIMA SUR,Entrega tardía
+R-00674,2026-06-28,C0564,Callao,Pedido incompleto
+R-00674,2026-06-28,C0564,Callao,Pedido incompleto
+R-00675,2026-06-28,C0309, Lima Centro ,Cobro errado
+R-00676,2026-06-28,C0145,LIMA ESTE,Pedido incompleto
+R-00677,2026-06-29,C0564,Callao,Cobro errado
+R-00678,2026-06-29,C0209,Lima Este,Cobro errado
+R-00679,2026-06-29,C0006,Lima Norte,Producto dañado
+R-00680,2026-06-29,C0038,Lima Norte,Pedido incompleto
+R-00681,2026-06-29,C0072, Lima Norte ,Pedido incompleto
+R-00682,2026-06-29,C0402,Lima Sur,Producto dañado
+R-00683,2026-06-29,C0455,Lima Sur,Producto dañado
+R-00684,2026-06-30,C0113,Lima Norte,Pedido incompleto
+R-00685,2026-06-30,C0382,Lima Sur,Entrega tardía
+R-00686,2026-07-01,C0525,Lima Sur,Entrega tardía
+R-00687,2026-07-01,C0509,Lima Sur,Entrega tardía
+R-00688,2026-07-01,C0390,Lima Sur,Entrega tardía
+R-00689,2026-07-01,C0413,Lima Sur,Pedido incompleto
+R-00690,2026-07-01,C0451,LIMA SUR,Entrega tardía
+R-00691,2026-07-01,C0389,Lima Sur,Entrega tardía
+R-00692,2026-07-02,C0013,Lima Norte,Entrega tardía
+R-00693,2026-07-03,C0644,CALLAO,Entrega tardía
+R-00694,2026-07-03,C0631,Callao,Cobro errado
+R-00695,2026-07-03,C0323,Lima Centro,Entrega tardía
+R-00696,2026-07-03,C0377, Lima Centro ,Entrega tardía
+R-00697,2026-07-03,C0231,Lima Este,Entrega tardía
+R-00698,2026-07-03,C0234,Lima Este,Pedido incompleto
+R-00699,2026-07-03,C0151,LIMA ESTE,Pedido incompleto
+R-00700,2026-07-03,C0536,Lima Sur,Pedido incompleto
+R-00701,2026-07-03,C0379,LIMA SUR,Entrega tardía
+R-00702,2026-07-03,C0516,Lima Sur,Entrega tardía
+R-00703,2026-07-04,C0658,CALLAO,Producto dañado
+R-00704,2026-07-04,C0551,callao,Pedido incompleto
+R-00705,2026-07-04,C0265, Lima Centro ,Entrega tardía
+R-00706,2026-07-04,C0233,Lima Este,Producto dañado
+R-00707,2026-07-04,C0448,Lima Sur,Entrega tardía
+R-00708,2026-07-04,C0520,Lima Sur,Entrega tardía
+R-00709,2026-07-05,C0656,Callao,Producto dañado
+R-00710,2026-07-05,C0304,Lima Centro,Pedido incompleto
+R-00711,2026-07-05,C0158,Lima Este,Producto dañado
+R-00712,2026-07-05,C0453,Lima Sur,Entrega tardía
+R-00713,2026-07-06,C0567,Callao,Entrega tardía
+R-00714,2026-07-06,C0596,Callao,Entrega tardía
+R-00715,2026-07-06,C0040,Lima Norte,Entrega tardía
+R-00716,2026-07-06,C0445,Lima Sur,Entrega tardía
+R-00717,2026-07-06,C0505,Lima Sur,Entrega tardía
+R-00718,2026-07-06,C0432,Lima Sur,Entrega tardía
+R-00719,2026-07-07,C0550,Callao,Producto dañado
+R-00720,2026-07-07,C0163,LIMA ESTE,Pedido incompleto
+R-00721,2026-07-07,C0159, Lima Este ,Pedido incompleto
+R-00722,2026-07-07,C0483,Lima Sur,Entrega tardía
+R-00723,2026-07-07,C0480, Lima Sur ,Cobro errado
+R-00724,2026-07-08,C0564, Callao ,Pedido incompleto
+R-00725,2026-07-08,C0208,Lima Este,Pedido incompleto
+R-00726,2026-07-08,C0010,Lima Norte,Entrega tardía
+R-00727,2026-07-08,C0457, Lima Sur ,Entrega tardía
+R-00728,2026-07-08,C0505,lima sur,Entrega tardía
+R-00729,2026-07-09,C0627, Callao ,Producto dañado
+R-00730,2026-07-09,C0307,Lima Centro,Producto dañado
+R-00731,2026-07-09,C0054,Lima Norte,Producto dañado
+R-00732,2026-07-09,C0524,Lima Sur,Pedido incompleto
+R-00733,2026-07-09,C0403,Lima Sur,Pedido incompleto
+R-00734,2026-07-10,C0555,CALLAO,Entrega tardía
+R-00735,2026-07-10,C0297,LIMA CENTRO,Entrega tardía
+R-00736,2026-07-10,C0124,Lima Norte,Pedido incompleto
+R-00737,2026-07-10,C0414,lima sur,Entrega tardía
+R-00738,2026-07-10,C0437,Lima Sur,Entrega tardía
+R-00739,2026-07-11,C0548,Callao,Cobro errado
+R-00740,2026-07-11,C0611,callao,Cobro errado
+R-00741,2026-07-11,C0660,CALLAO,Producto dañado
+R-00742,2026-07-11,C0244,Lima Este,Pedido incompleto
+R-00743,2026-07-11,C0158,Lima Este,Producto dañado
+R-00744,2026-07-11,C0022,Lima Norte,Producto dañado
+R-00745,2026-07-12,C0361,lima centro,Pedido incompleto
+R-00746,2026-07-12,C0480,Lima Sur,Entrega tardía
+R-00747,2026-07-12,C0490,Lima Sur,Cobro errado
+R-00748,2026-07-13,C0135,lima este,Pedido incompleto
+R-00749,2026-07-13,C0192,LIMA ESTE,Cobro errado
+R-00750,2026-07-13,C0074,Lima Norte,Producto dañado
+R-00751,2026-07-14,C0582,callao,Pedido incompleto
+R-00752,2026-07-14,C0272,Lima Centro,Producto dañado
+R-00753,2026-07-14,C0320,lima centro,Cobro errado
+R-00754,2026-07-14,C0081,lima norte,Pedido incompleto
+R-00755,2026-07-14,C0128,Lima Norte,Producto dañado
+R-00756,2026-07-14,C0424,LIMA SUR,Cobro errado
+R-00757,2026-07-15,C0346,LIMA CENTRO,Producto dañado
+R-00758,2026-07-15,C0288,lima centro,Producto dañado
+R-00759,2026-07-15,C0447, Lima Sur ,Cobro errado
+R-00759,2026-07-15,C0447, Lima Sur ,Cobro errado
+R-00760,2026-07-15,C0509,lima sur,Entrega tardía
+R-00761,2026-07-16,C0245,lima este,Entrega tardía
+R-00761,2026-07-16,C0245,lima este,Entrega tardía
+R-00762,2026-07-16,C0091,Lima Norte,Pedido incompleto
+R-00763,2026-07-16,C0525,LIMA SUR,Entrega tardía
+R-00764,2026-07-17,C0650,Callao,Pedido incompleto
+R-00765,2026-07-17,C0239,lima este,Pedido incompleto
+R-00766,2026-07-17,C0164,Lima Este,Producto dañado
+R-00767,2026-07-17,C0413,Lima Sur,Cobro errado
+R-00768,2026-07-17,C0504,lima sur,Entrega tardía
+R-00769,2026-07-17,C0498,Lima Sur,Pedido incompleto
+R-00770,2026-07-17,C0391,Lima Sur,Entrega tardía
+R-00771,2026-07-17,C0481,Lima Sur,Entrega tardía
+R-00772,2026-07-18,C0623, Callao ,Entrega tardía
+R-00773,2026-07-18,C0165,lima este,Entrega tardía
+R-00774,2026-07-18,C0514,Lima Sur,Entrega tardía
+R-00775,2026-07-18,C0434,Lima Sur,Entrega tardía
+R-00776,2026-07-18,C0441,Lima Sur,Entrega tardía
+R-00777,2026-07-19,C0609,callao,Entrega tardía
+R-00778,2026-07-19,C0612,Callao,Producto dañado
+R-00779,2026-07-19,C0407,LIMA SUR,Cobro errado
+R-00780,2026-07-19,C0520,lima sur,Entrega tardía
+R-00781,2026-07-19,C0468, Lima Sur ,Entrega tardía
+R-00782,2026-07-19,C0388,Lima Sur,Pedido incompleto
+R-00783,2026-07-20,C0636,callao,Cobro errado
+R-00784,2026-07-20,C0021,LIMA NORTE,Entrega tardía
+R-00785,2026-07-20,C0501,Lima Sur,Entrega tardía
+R-00786,2026-07-21,C0085,lima norte,Producto dañado
+R-00787,2026-07-21,C0525,Lima Sur,Pedido incompleto
+R-00788,2026-07-21,C0535,Lima Sur,Cobro errado
+R-00789,2026-07-22,C0525,Lima Sur,Entrega tardía
+R-00790,2026-07-22,C0389, Lima Sur ,Pedido incompleto
+R-00791,2026-07-22,C0521,LIMA SUR,Pedido incompleto
+R-00792,2026-07-22,C0506,Lima Sur,Entrega tardía
+R-00793,2026-07-23,C0265,Lima Centro,Entrega tardía
+R-00794,2026-07-23,C0283,Lima Centro,Pedido incompleto
+R-00795,2026-07-23,C0232,LIMA ESTE,Producto dañado
+R-00796,2026-07-23,C0513,Lima Sur,Pedido incompleto
+R-00797,2026-07-23,C0531,Lima Sur,Entrega tardía
+R-00798,2026-07-23,C0477,Lima Sur,Entrega tardía
+R-00799,2026-07-24,C0344,Lima Centro,Entrega tardía
+R-00800,2026-07-24,C0261,LIMA CENTRO,Pedido incompleto
+R-00801,2026-07-24,C0036,lima norte,Producto dañado
+R-00802,2026-07-24,C0484,Lima Sur,Entrega tardía
+R-00803,2026-07-24,C0415,LIMA SUR,Entrega tardía
+R-00804,2026-07-25,C0195,Lima Este,Producto dañado
+R-00805,2026-07-25,C0405,LIMA SUR,Pedido incompleto
+R-00806,2026-07-26,C0317,Lima Centro,Cobro errado
+R-00807,2026-07-26,C0314,Lima Centro,Cobro errado
+R-00808,2026-07-26,C0267,lima centro,Pedido incompleto
+R-00809,2026-07-26,C0079,Lima Norte,Producto dañado
+R-00810,2026-07-26,C0528, Lima Sur ,Entrega tardía
+R-00811,2026-07-26,C0445,Lima Sur,Cobro errado
+R-00812,2026-07-26,C0531,Lima Sur,Producto dañado
+R-00813,2026-07-27,C0028,Lima Norte,Producto dañado
+R-00814,2026-07-27,C0449,lima sur,Entrega tardía
+R-00815,2026-07-28,C0208,LIMA ESTE,Pedido incompleto
+R-00816,2026-07-28,C0215,LIMA ESTE,Producto dañado
+R-00817,2026-07-28,C0147,LIMA ESTE,Entrega tardía
+R-00818,2026-07-28,C0100,Lima Norte,Pedido incompleto
+R-00819,2026-07-28,C0471,Lima Sur,Entrega tardía
+R-00820,2026-07-28,C0423,LIMA SUR,Entrega tardía
+R-00821,2026-07-28,C0429,LIMA SUR,Pedido incompleto
+R-00822,2026-07-28,C0469,Lima Sur,Entrega tardía
+R-00823,2026-07-28,C0531,Lima Sur,Entrega tardía
+R-00824,2026-07-29,C0113,Lima Norte,Producto dañado
+R-00825,2026-07-29,C0488,Lima Sur,Entrega tardía
+R-00826,2026-07-29,C0462,LIMA SUR,Cobro errado
+R-00827,2026-07-30,C0617,Callao,Entrega tardía
+R-00828,2026-07-30,C0339,Lima Centro,Entrega tardía
+R-00829,2026-07-30,C0431,lima sur,Entrega tardía
+R-00830,2026-07-30,C0398,Lima Sur,Pedido incompleto
+R-00831,2026-07-30,C0475,Lima Sur,Entrega tardía
+R-00832,2026-07-30,C0509, Lima Sur ,Producto dañado
+R-00833,2026-07-31,C0599,Callao,Cobro errado
+R-00834,2026-07-31,C0642,Callao,Entrega tardía
+R-00835,2026-07-31,C0051,Lima Norte,Entrega tardía
+R-00836,2026-07-31,C0452,Lima Sur,Entrega tardía
+R-00837,2026-08-01,C0319,LIMA CENTRO,Producto dañado
+R-00838,2026-08-01,C0135,Lima Este,Pedido incompleto
+R-00839,2026-08-01,C0419, Lima Sur ,Entrega tardía
+R-00840,2026-08-02,C0601,Callao,Entrega tardía
+R-00841,2026-08-02,C0391,Lima Sur,Entrega tardía
+R-00842,2026-08-02,C0474, Lima Sur ,Pedido incompleto
+R-00843,2026-08-02,C0396,Lima Sur,Entrega tardía
+R-00844,2026-08-03,C0647,CALLAO,Entrega tardía
+R-00845,2026-08-03,C0592,CALLAO,Pedido incompleto
+R-00846,2026-08-03,C0155,Lima Este,Pedido incompleto
+R-00847,2026-08-03,C0078,Lima Norte,Cobro errado
+R-00848,2026-08-03,C0528,Lima Sur,Pedido incompleto
+R-00849,2026-08-03,C0469,Lima Sur,Entrega tardía
+R-00850,2026-08-03,C0409,LIMA SUR,Pedido incompleto
+R-00851,2026-08-03,C0497,Lima Sur,Producto dañado
+R-00852,2026-08-04,C0249,Lima Este,Producto dañado
+R-00853,2026-08-04,C0503,Lima Sur,Cobro errado
+R-00854,2026-08-04,C0454,Lima Sur,Producto dañado
+R-00855,2026-08-04,C0426,LIMA SUR,Pedido incompleto
+R-00856,2026-08-04,C0510,LIMA SUR,Pedido incompleto
+R-00857,2026-08-04,C0385,LIMA SUR,Producto dañado
+R-00858,2026-08-04,C0472,Lima Sur,Producto dañado
+R-00859,2026-08-05,C0281,Lima Centro,Pedido incompleto
+R-00860,2026-08-05,C0205,Lima Este,Producto dañado
+R-00861,2026-08-05,C0125,Lima Norte,Producto dañado
+R-00862,2026-08-05,C0413,Lima Sur,Entrega tardía
+R-00863,2026-08-05,C0528,LIMA SUR,Pedido incompleto
+R-00864,2026-08-06,C0616,Callao,Pedido incompleto
+R-00865,2026-08-06,C0230,Lima Este,Producto dañado
+R-00866,2026-08-06,C0001,Lima Norte,Entrega tardía
+R-00867,2026-08-06,C0106,Lima Norte,Entrega tardía
+R-00868,2026-08-06,C0441,Lima Sur,Producto dañado
+R-00869,2026-08-06,C0495,LIMA SUR,Entrega tardía
+R-00870,2026-08-06,C0496,Lima Sur,Entrega tardía
+R-00871,2026-08-07,C0369,Lima Centro,Pedido incompleto
+R-00872,2026-08-07,C0007,Lima Norte,Pedido incompleto
+R-00873,2026-08-07,C0501,Lima Sur,Entrega tardía
+R-00873,2026-08-07,C0501,Lima Sur,Entrega tardía
+R-00874,2026-08-08,C0201,Lima Este,Producto dañado
+R-00875,2026-08-08,C0172,lima este,Pedido incompleto
+R-00876,2026-08-08,C0511,Lima Sur,Cobro errado
+R-00877,2026-08-09,C0658,callao,Entrega tardía
+R-00878,2026-08-09,C0362,Lima Centro,Producto dañado
+R-00879,2026-08-09,C0165,Lima Este,Entrega tardía
+R-00880,2026-08-09,C0175,Lima Este,Pedido incompleto
+R-00881,2026-08-09,C0442,Lima Sur,Entrega tardía
+R-00882,2026-08-09,C0413, Lima Sur ,Entrega tardía
+R-00883,2026-08-10,C0647,Callao,Pedido incompleto
+R-00884,2026-08-10,C0305,Lima Centro,Pedido incompleto
+R-00885,2026-08-10,C0256,Lima Centro,Entrega tardía
+R-00886,2026-08-10,C0320,Lima Centro,Cobro errado
+R-00887,2026-08-10,C0204,Lima Este,Cobro errado
+R-00888,2026-08-10,C0008,Lima Norte,Producto dañado
+R-00889,2026-08-10,C0105,lima norte,Pedido incompleto
+R-00890,2026-08-10,C0425,Lima Sur,Pedido incompleto
+R-00891,2026-08-11,C0582,Callao,Cobro errado
+R-00892,2026-08-11,C0661,Callao,Cobro errado
+R-00893,2026-08-11,C0180,Lima Este,Pedido incompleto
+R-00894,2026-08-11,C0193,Lima Este,Producto dañado
+R-00895,2026-08-11,C0085,LIMA NORTE,Pedido incompleto
+R-00896,2026-08-11,C0380,lima sur,Pedido incompleto
+R-00896,2026-08-11,C0380,lima sur,Pedido incompleto
+R-00897,2026-08-12,C0556,Callao,Pedido incompleto
+R-00898,2026-08-12,C0157,LIMA ESTE,Producto dañado
+R-00899,2026-08-12,C0127,Lima Norte,Cobro errado
+R-00900,2026-08-13,C0456,Lima Sur,Pedido incompleto
+R-00901,2026-08-14,C0619,Callao,Cobro errado
+R-00902,2026-08-14,C0524, Lima Sur ,Entrega tardía
+R-00903,2026-08-15,C0223,Lima Este,Pedido incompleto
+R-00904,2026-08-15,C0167,Lima Este,Cobro errado
+R-00905,2026-08-15,C0159,Lima Este,Entrega tardía
+R-00906,2026-08-15,C0109,Lima Norte,Producto dañado
+R-00907,2026-08-15,C0462,Lima Sur,Entrega tardía
+R-00908,2026-08-16,C0659,Callao,Producto dañado
+R-00909,2026-08-16,C0103,Lima Norte,Cobro errado
+R-00910,2026-08-16,C0531,Lima Sur,Entrega tardía
+R-00911,2026-08-16,C0405,Lima Sur,Entrega tardía
+R-00912,2026-08-16,C0469,Lima Sur,Entrega tardía
+R-00913,2026-08-17,C0555,callao,Producto dañado
+R-00914,2026-08-17,C0115,Lima Norte,Producto dañado
+R-00915,2026-08-17,C0114,Lima Norte,Pedido incompleto
+R-00916,2026-08-17,C0455,LIMA SUR,Pedido incompleto
+R-00916,2026-08-17,C0455,LIMA SUR,Pedido incompleto
+R-00917,2026-08-18,C0289,Lima Centro,Cobro errado
+R-00918,2026-08-18,C0355,Lima Centro,Producto dañado
+R-00919,2026-08-18,C0184,Lima Este,Producto dañado
+R-00920,2026-08-18,C0192,lima este,Pedido incompleto
+R-00921,2026-08-18,C0080,lima norte,Pedido incompleto
+R-00922,2026-08-18,C0010,lima norte,Pedido incompleto
+R-00923,2026-08-18,C0494,Lima Sur,Entrega tardía
+R-00924,2026-08-18,C0430,LIMA SUR,Entrega tardía
+R-00925,2026-08-18,C0475, Lima Sur ,Cobro errado
+R-00926,2026-08-19,C0287,LIMA CENTRO,Producto dañado
+R-00927,2026-08-19,C0473,LIMA SUR,Cobro errado
+R-00928,2026-08-19,C0532,Lima Sur,Entrega tardía
+R-00929,2026-08-19,C0500,Lima Sur,Entrega tardía
+R-00930,2026-08-20,C0355,Lima Centro,Entrega tardía
+R-00931,2026-08-20,C0504, Lima Sur ,Pedido incompleto
+R-00932,2026-08-20,C0479,LIMA SUR,Pedido incompleto
+R-00933,2026-08-21,C0627,Callao,Producto dañado
+R-00934,2026-08-21,C0367,LIMA CENTRO,Producto dañado
+R-00935,2026-08-21,C0213,lima este,Pedido incompleto
+R-00936,2026-08-21,C0213,Lima Este,Cobro errado
+R-00937,2026-08-21,C0099,lima norte,Entrega tardía
+R-00938,2026-08-21,C0455,Lima Sur,Pedido incompleto
+R-00939,2026-08-22,C0660,callao,Entrega tardía
+R-00940,2026-08-22,C0359,Lima Centro,Entrega tardía
+R-00941,2026-08-22,C0184,Lima Este,Producto dañado
+R-00942,2026-08-22,C0047,LIMA NORTE,Pedido incompleto
+R-00943,2026-08-22,C0434,Lima Sur,Pedido incompleto
+R-00944,2026-08-22,C0419,Lima Sur,Entrega tardía
+R-00945,2026-08-22,C0386, Lima Sur ,Pedido incompleto
+R-00946,2026-08-23,C0268, Lima Centro ,Producto dañado
+R-00947,2026-08-23,C0291,Lima Centro,Entrega tardía
+R-00948,2026-08-23,C0158,LIMA ESTE,Pedido incompleto
+R-00949,2026-08-23,C0161,Lima Este,Pedido incompleto
+R-00950,2026-08-23,C0380,LIMA SUR,Entrega tardía
+R-00951,2026-08-24,C0144,Lima Este,Pedido incompleto
+R-00952,2026-08-24,C0471,Lima Sur,Entrega tardía
+R-00953,2026-08-24,C0380,Lima Sur,Pedido incompleto
+R-00954,2026-08-24,C0401,LIMA SUR,Pedido incompleto
+R-00955,2026-08-24,C0489,Lima Sur,Entrega tardía
+R-00956,2026-08-25,C0575,CALLAO,Producto dañado
+R-00957,2026-08-25,C0659,Callao,Entrega tardía
+R-00958,2026-08-25,C0615,Callao,Cobro errado
+R-00959,2026-08-25,C0262,LIMA CENTRO,Entrega tardía
+R-00960,2026-08-25,C0164,Lima Este,Entrega tardía
+R-00961,2026-08-25,C0402,lima sur,Entrega tardía
+R-00962,2026-08-25,C0506,Lima Sur,Entrega tardía
+R-00963,2026-08-25,C0477,Lima Sur,Entrega tardía
+R-00964,2026-08-25,C0530, Lima Sur ,Entrega tardía
+R-00965,2026-08-26,C0074, Lima Norte ,Producto dañado
+R-00965,2026-08-26,C0074, Lima Norte ,Producto dañado
+R-00966,2026-08-26,C0383,Lima Sur,Producto dañado
+R-00967,2026-08-26,C0474,Lima Sur,Entrega tardía
+R-00968,2026-08-26,C0403, Lima Sur ,Entrega tardía
+R-00969,2026-08-26,C0466, Lima Sur ,Pedido incompleto
+R-00970,2026-08-27,C0216,Lima Este,Cobro errado
+R-00971,2026-08-27,C0170,Lima Este,Cobro errado
+R-00972,2026-08-27,C0417,Lima Sur,Producto dañado
+R-00973,2026-08-28,C0635, Callao ,Entrega tardía
+R-00974,2026-08-28,C0147,Lima Este,Pedido incompleto
+R-00975,2026-08-28,C0197,LIMA ESTE,Entrega tardía
+R-00976,2026-08-28,C0517,Lima Sur,Entrega tardía
+R-00977,2026-08-28,C0435,Lima Sur,Producto dañado
+R-00978,2026-08-28,C0453,lima sur,Entrega tardía
+R-00979,2026-08-28,C0496, Lima Sur ,Entrega tardía
+R-00980,2026-08-28,C0437,Lima Sur,Entrega tardía
+R-00981,2026-08-29,C0189,Lima Este,Pedido incompleto
+R-00982,2026-08-30,C0601,Callao,Cobro errado
+R-00983,2026-08-30,C0363,Lima Centro,Cobro errado
+R-00984,2026-08-30,C0424,Lima Sur,Entrega tardía
+R-00985,2026-08-30,C0529, Lima Sur ,Entrega tardía
+R-00986,2026-08-30,C0379,Lima Sur,Entrega tardía
+R-00987,2026-08-31,C0627, Callao ,Pedido incompleto
+R-00988,2026-08-31,C0099,LIMA NORTE,Producto dañado
+R-00989,2026-08-31,C0517,Lima Sur,Entrega tardía
+R-00990,2026-08-31,C0470,Lima Sur,Entrega tardía
+R-00991,2026-08-31,C0406,Lima Sur,Pedido incompleto
+R-00992,2026-08-31,C0537,Lima Sur,Pedido incompleto
+R-00993,2026-08-31,C0431,Lima Sur,Entrega tardía
+R-00994,2026-09-01,C0382,Lima Sur,Cobro errado
+R-00995,2026-09-01,C0436,LIMA SUR,Pedido incompleto
+R-00996,2026-09-02,C0625,Callao,Producto dañado
+R-00997,2026-09-02,C0572,Callao,Cobro errado
+R-00998,2026-09-02,C0597,Callao,Entrega tardía
+R-00999,2026-09-02,C0260,Lima Centro,Producto dañado
+R-01000,2026-09-02,C0072,Lima Norte,Producto dañado
+R-01001,2026-09-02,C0440,LIMA SUR,Entrega tardía
+R-01002,2026-09-02,C0433,Lima Sur,Entrega tardía
+R-01003,2026-09-03,C0312,lima centro,Entrega tardía
+R-01004,2026-09-03,C0247,LIMA ESTE,Cobro errado
+R-01005,2026-09-04,C0079,Lima Norte,Entrega tardía
+R-01006,2026-09-04,C0042,LIMA NORTE,Pedido incompleto
+R-01007,2026-09-05,C0301,lima centro,Cobro errado
+R-01008,2026-09-05,C0224,Lima Este,Pedido incompleto
+R-01009,2026-09-06,C0569,Callao,Cobro errado
+R-01010,2026-09-06,C0588,Callao,Pedido incompleto
+R-01011,2026-09-06,C0572,Callao,Producto dañado
+R-01012,2026-09-06,C0657,Callao,Pedido incompleto
+R-01013,2026-09-06,C0258, Lima Centro ,Pedido incompleto
+R-01014,2026-09-06,C0092,LIMA NORTE,Cobro errado
+R-01015,2026-09-06,C0450,Lima Sur,Entrega tardía
+R-01016,2026-09-06,C0448,lima sur,Entrega tardía
+R-01016,2026-09-06,C0448,lima sur,Entrega tardía
+R-01017,2026-09-06,C0413,LIMA SUR,Entrega tardía
+R-01018,2026-09-07,C0614,Callao,Cobro errado
+R-01019,2026-09-07,C0196,LIMA ESTE,Entrega tardía
+R-01020,2026-09-07,C0243,lima este,Entrega tardía
+R-01021,2026-09-07,C0188,Lima Este,Producto dañado
+R-01022,2026-09-07,C0531, Lima Sur ,Entrega tardía
+R-01023,2026-09-07,C0507,lima sur,Cobro errado
+R-01024,2026-09-07,C0520,lima sur,Entrega tardía
+R-01025,2026-09-07,C0495, Lima Sur ,Entrega tardía
+R-01026,2026-09-07,C0426,lima sur,Cobro errado
+R-01027,2026-09-07,C0430,LIMA SUR,Producto dañado
+R-01028,2026-09-08,C0521,LIMA SUR,Entrega tardía
+R-01029,2026-09-08,C0527,Lima Sur,Entrega tardía
+R-01030,2026-09-09,C0560,CALLAO,Cobro errado
+R-01031,2026-09-09,C0023,Lima Norte,Producto dañado
+R-01032,2026-09-09,C0402,Lima Sur,Entrega tardía
+R-01033,2026-09-09,C0488,Lima Sur,Entrega tardía
+R-01034,2026-09-09,C0518,Lima Sur,Entrega tardía
+R-01035,2026-09-09,C0439,LIMA SUR,Pedido incompleto
+R-01036,2026-09-10,C0375,Lima Centro,Producto dañado
+R-01037,2026-09-10,C0112,Lima Norte,Producto dañado
+R-01038,2026-09-10,C0098,Lima Norte,Entrega tardía
+R-01039,2026-09-10,C0524,Lima Sur,Entrega tardía
+R-01040,2026-09-11,C0570,Callao,Pedido incompleto
+R-01041,2026-09-11,C0559, Callao ,Producto dañado
+R-01042,2026-09-11,C0352,Lima Centro,Pedido incompleto
+R-01043,2026-09-11,C0122, Lima Norte ,Cobro errado
+R-01044,2026-09-11,C0513,Lima Sur,Entrega tardía
+R-01045,2026-09-11,C0519,Lima Sur,Entrega tardía
+R-01046,2026-09-11,C0482,Lima Sur,Entrega tardía
+R-01047,2026-09-12,C0262, Lima Centro ,Entrega tardía
+R-01047,2026-09-12,C0262, Lima Centro ,Entrega tardía
+R-01048,2026-09-12,C0186,Lima Este,Entrega tardía
+R-01049,2026-09-12,C0074,LIMA NORTE,Entrega tardía
+R-01050,2026-09-12,C0059,Lima Norte,Entrega tardía
+R-01051,2026-09-12,C0412,Lima Sur,Entrega tardía
+R-01052,2026-09-12,C0381,lima sur,Entrega tardía
+R-01053,2026-09-12,C0500,LIMA SUR,Cobro errado
+R-01054,2026-09-12,C0463,lima sur,Entrega tardía
+R-01055,2026-09-13,C0372,lima centro,Producto dañado
+R-01056,2026-09-13,C0443,lima sur,Cobro errado
+R-01057,2026-09-13,C0411,LIMA SUR,Pedido incompleto
+R-01058,2026-09-14,C0563, Callao ,Producto dañado
+R-01059,2026-09-14,C0600,Callao,Pedido incompleto
+R-01060,2026-09-14,C0258,Lima Centro,Pedido incompleto
+R-01061,2026-09-14,C0217,lima este,Entrega tardía
+R-01062,2026-09-14,C0481,Lima Sur,Pedido incompleto
+R-01063,2026-09-14,C0383,Lima Sur,Entrega tardía
+R-01064,2026-09-14,C0460,Lima Sur,Pedido incompleto
+R-01065,2026-09-14,C0380,Lima Sur,Cobro errado
+R-01066,2026-09-14,C0413,Lima Sur,Pedido incompleto
+R-01067,2026-09-15,C0568,CALLAO,Cobro errado
+R-01068,2026-09-15,C0091, Lima Norte ,Producto dañado
+R-01069,2026-09-15,C0527,Lima Sur,Entrega tardía
+R-01070,2026-09-15,C0469,Lima Sur,Entrega tardía
+R-01071,2026-09-15,C0520,Lima Sur,Pedido incompleto
+R-01072,2026-09-15,C0456,Lima Sur,Pedido incompleto
+R-01073,2026-09-16,C0242,Lima Este,Producto dañado
+R-01074,2026-09-16,C0243,LIMA ESTE,Entrega tardía
+R-01075,2026-09-16,C0180,lima este,Producto dañado
+R-01076,2026-09-16,C0112,Lima Norte,Producto dañado
+R-01077,2026-09-16,C0016,Lima Norte,Entrega tardía
+R-01078,2026-09-16,C0506,Lima Sur,Entrega tardía
+R-01079,2026-09-16,C0472,lima sur,Entrega tardía
+R-01080,2026-09-16,C0457,LIMA SUR,Entrega tardía
+R-01081,2026-09-16,C0531,LIMA SUR,Cobro errado
+R-01082,2026-09-16,C0415, Lima Sur ,Entrega tardía
+R-01083,2026-09-16,C0500,Lima Sur,Pedido incompleto
+R-01084,2026-09-17,C0579,callao,Producto dañado
+R-01085,2026-09-17,C0336, Lima Centro ,Entrega tardía
+R-01086,2026-09-17,C0271,LIMA CENTRO,Pedido incompleto
+R-01087,2026-09-17,C0055,Lima Norte,Cobro errado
+R-01088,2026-09-18,C0133,Lima Este,Pedido incompleto
+R-01089,2026-09-18,C0238,LIMA ESTE,Producto dañado
+R-01090,2026-09-18,C0181,LIMA ESTE,Producto dañado
+R-01091,2026-09-18,C0225,Lima Este,Producto dañado
+R-01092,2026-09-18,C0515,Lima Sur,Pedido incompleto
+R-01093,2026-09-18,C0396,lima sur,Producto dañado
+R-01094,2026-09-18,C0391,Lima Sur,Entrega tardía
+R-01095,2026-09-18,C0409,LIMA SUR,Pedido incompleto
+R-01096,2026-09-18,C0396,Lima Sur,Pedido incompleto
+R-01097,2026-09-19,C0417,Lima Sur,Entrega tardía
+R-01098,2026-09-19,C0441,Lima Sur,Entrega tardía
+R-01099,2026-09-19,C0493, Lima Sur ,Pedido incompleto
+R-01100,2026-09-20,C0330,Lima Centro,Pedido incompleto
+R-01101,2026-09-20,C0446, Lima Sur ,Producto dañado
+R-01102,2026-09-21,C0231,Lima Este,Producto dañado
+R-01103,2026-09-21,C0128,Lima Norte,Pedido incompleto
+R-01104,2026-09-21,C0097,Lima Norte,Producto dañado
+R-01105,2026-09-21,C0430,Lima Sur,Entrega tardía
+R-01106,2026-09-22,C0629,CALLAO,Pedido incompleto
+R-01107,2026-09-22,C0631,Callao,Pedido incompleto
+R-01108,2026-09-22,C0214, Lima Este ,Entrega tardía
+R-01109,2026-09-22,C0389,LIMA SUR,Pedido incompleto
+R-01110,2026-09-23,C0557,Callao,Producto dañado
+R-01111,2026-09-23,C0586,Callao,Cobro errado
+R-01112,2026-09-23,C0339,Lima Centro,Pedido incompleto
+R-01113,2026-09-23,C0353,LIMA CENTRO,Entrega tardía
+R-01114,2026-09-23,C0445,Lima Sur,Pedido incompleto
+R-01115,2026-09-23,C0443,Lima Sur,Entrega tardía
+R-01116,2026-09-23,C0398,Lima Sur,Entrega tardía
+R-01117,2026-09-23,C0485,LIMA SUR,Producto dañado
+R-01118,2026-09-23,C0426,Lima Sur,Entrega tardía
+R-01119,2026-09-24,C0315, Lima Centro ,Entrega tardía
+R-01120,2026-09-24,C0458,Lima Sur,Pedido incompleto
+R-01121,2026-09-24,C0396,Lima Sur,Entrega tardía
+R-01122,2026-09-24,C0387,LIMA SUR,Entrega tardía
+R-01123,2026-09-24,C0537,LIMA SUR,Entrega tardía
+R-01124,2026-09-24,C0447,lima sur,Entrega tardía
+R-01125,2026-09-24,C0449,Lima Sur,Pedido incompleto
+R-01126,2026-09-25,C0590,Callao,Producto dañado
+R-01127,2026-09-25,C0643,Callao,Entrega tardía
+R-01128,2026-09-25,C0309,Lima Centro,Cobro errado
+R-01129,2026-09-25,C0079,Lima Norte,Entrega tardía
+R-01130,2026-09-25,C0108,Lima Norte,Pedido incompleto
+R-01131,2026-09-25,C0026,Lima Norte,Cobro errado
+R-01132,2026-09-25,C0463,Lima Sur,Entrega tardía
+R-01133,2026-09-25,C0478,Lima Sur,Pedido incompleto
+R-01134,2026-09-25,C0483,Lima Sur,Pedido incompleto
+R-01135,2026-09-25,C0482,Lima Sur,Entrega tardía
+R-01136,2026-09-25,C0435,Lima Sur,Entrega tardía
+R-01137,2026-09-26,C0641,Callao,Pedido incompleto
+R-01138,2026-09-26,C0559,Callao,Pedido incompleto
+R-01139,2026-09-26,C0284,LIMA CENTRO,Pedido incompleto
+R-01140,2026-09-26,C0141,Lima Este,Cobro errado
+R-01141,2026-09-26,C0386,Lima Sur,Entrega tardía
+R-01142,2026-09-26,C0512, Lima Sur ,Producto dañado
+R-01143,2026-09-27,C0123,Lima Norte,Entrega tardía
+R-01144,2026-09-27,C0378,LIMA SUR,Pedido incompleto
+R-01145,2026-09-27,C0425,Lima Sur,Entrega tardía
+R-01146,2026-09-28,C0598, Callao ,Cobro errado
+R-01147,2026-09-28,C0500,Lima Sur,Entrega tardía
+R-01148,2026-09-28,C0491,Lima Sur,Entrega tardía
+R-01149,2026-09-28,C0518,Lima Sur,Pedido incompleto
+R-01150,2026-09-29,C0629,Callao,Entrega tardía
+R-01151,2026-09-29,C0585,CALLAO,Pedido incompleto
+R-01152,2026-09-29,C0255,Lima Centro,Pedido incompleto
+R-01153,2026-09-29,C0047,Lima Norte,Pedido incompleto
+R-01154,2026-09-29,C0379, Lima Sur ,Pedido incompleto
+R-01155,2026-09-30,C0552,CALLAO,Producto dañado
+R-01156,2026-10-01,C0316,Lima Centro,Pedido incompleto
+R-01157,2026-10-01,C0193,Lima Este,Producto dañado
+R-01158,2026-10-01,C0037,Lima Norte,Producto dañado
+R-01159,2026-10-01,C0395,Lima Sur,Entrega tardía
+R-01160,2026-10-02,C0592,Callao,Entrega tardía
+R-01161,2026-10-02,C0376,Lima Centro,Producto dañado
+R-01162,2026-10-02,C0323,LIMA CENTRO,Pedido incompleto
+R-01163,2026-10-02,C0328,Lima Centro,Entrega tardía
+R-01164,2026-10-02,C0346,lima centro,Entrega tardía
+R-01165,2026-10-02,C0507,LIMA SUR,Entrega tardía
+R-01166,2026-10-02,C0459,Lima Sur,Producto dañado
+R-01167,2026-10-02,C0394, Lima Sur ,Entrega tardía
+R-01168,2026-10-03,C0210,Lima Este,Pedido incompleto
+R-01169,2026-10-03,C0423,LIMA SUR,Entrega tardía
+R-01170,2026-10-03,C0467,lima sur,Entrega tardía
+R-01171,2026-10-03,C0497,Lima Sur,Entrega tardía
+R-01172,2026-10-03,C0438,Lima Sur,Entrega tardía
+R-01173,2026-10-03,C0473,Lima Sur,Entrega tardía
+R-01174,2026-10-04,C0653,Callao,Producto dañado
+R-01175,2026-10-04,C0326,lima centro,Pedido incompleto
+R-01176,2026-10-04,C0048,Lima Norte,Pedido incompleto
+R-01177,2026-10-04,C0428,Lima Sur,Entrega tardía
+R-01178,2026-10-04,C0418,Lima Sur,Entrega tardía
+R-01179,2026-10-04,C0485,Lima Sur,Pedido incompleto
+R-01180,2026-10-04,C0449,lima sur,Cobro errado
+R-01181,2026-10-04,C0416, Lima Sur ,Cobro errado
+R-01182,2026-10-05,C0583,Callao,Producto dañado
+R-01183,2026-10-05,C0590,Callao,Producto dañado
+R-01184,2026-10-05,C0156,lima este,Pedido incompleto
+R-01185,2026-10-05,C0209,LIMA ESTE,Pedido incompleto
+R-01186,2026-10-05,C0431,Lima Sur,Entrega tardía
+R-01187,2026-10-06,C0635,callao,Producto dañado
+R-01188,2026-10-06,C0569,Callao,Pedido incompleto
+R-01189,2026-10-06,C0227,Lima Este,Pedido incompleto
+R-01190,2026-10-06,C0010,lima norte,Cobro errado
+R-01191,2026-10-06,C0523, Lima Sur ,Entrega tardía
+R-01192,2026-10-06,C0384,lima sur,Entrega tardía
+R-01193,2026-10-07,C0153,LIMA ESTE,Cobro errado
+R-01194,2026-10-07,C0051,LIMA NORTE,Producto dañado
+R-01195,2026-10-07,C0063,Lima Norte,Producto dañado
+R-01196,2026-10-07,C0440,Lima Sur,Entrega tardía
+R-01197,2026-10-07,C0484,Lima Sur,Entrega tardía
+R-01198,2026-10-07,C0487,Lima Sur,Entrega tardía
+R-01199,2026-10-08,C0106,Lima Norte,Producto dañado
+R-01200,2026-10-08,C0058, Lima Norte ,Cobro errado
+R-01201,2026-10-09,C0596, Callao ,Pedido incompleto
+R-01202,2026-10-09,C0610,Callao,Producto dañado
+R-01203,2026-10-09,C0341,Lima Centro,Pedido incompleto
+R-01204,2026-10-09,C0512,LIMA SUR,Cobro errado
+R-01205,2026-10-10,C0368,Lima Centro,Producto dañado
+R-01206,2026-10-10,C0198,Lima Este,Producto dañado
+R-01206,2026-10-10,C0198,Lima Este,Producto dañado
+R-01207,2026-10-10,C0040,lima norte,Producto dañado
+R-01208,2026-10-10,C0537,LIMA SUR,Entrega tardía
+R-01209,2026-10-10,C0389,Lima Sur,Cobro errado
+R-01210,2026-10-11,C0214,Lima Este,Cobro errado
+R-01211,2026-10-11,C0094, Lima Norte ,Pedido incompleto
+R-01212,2026-10-11,C0416,Lima Sur,Entrega tardía
+R-01213,2026-10-11,C0475,Lima Sur,Entrega tardía
+R-01214,2026-10-12,C0597,CALLAO,Cobro errado
+R-01215,2026-10-12,C0660, Callao ,Cobro errado
+R-01216,2026-10-12,C0228, Lima Este ,Pedido incompleto
+R-01217,2026-10-12,C0209,lima este,Pedido incompleto
+R-01218,2026-10-12,C0071,Lima Norte,Cobro errado
+R-01219,2026-10-12,C0414,Lima Sur,Pedido incompleto
+R-01220,2026-10-12,C0409,LIMA SUR,Producto dañado
+R-01221,2026-10-13,C0142, Lima Este ,Pedido incompleto
+R-01222,2026-10-13,C0141,Lima Este,Entrega tardía
+R-01223,2026-10-13,C0510,Lima Sur,Entrega tardía
+R-01224,2026-10-14,C0265,Lima Centro,Pedido incompleto
+R-01225,2026-10-14,C0217,lima este,Pedido incompleto
+R-01226,2026-10-14,C0208,Lima Este,Entrega tardía
+R-01227,2026-10-14,C0534,lima sur,Producto dañado
+R-01228,2026-10-14,C0451,Lima Sur,Pedido incompleto
+R-01229,2026-10-14,C0505, Lima Sur ,Entrega tardía
+R-01230,2026-10-14,C0499,Lima Sur,Producto dañado
+R-01231,2026-10-15,C0355,lima centro,Producto dañado
+R-01232,2026-10-15,C0135,Lima Este,Producto dañado
+R-01233,2026-10-15,C0074,Lima Norte,Pedido incompleto
+R-01234,2026-10-15,C0408, Lima Sur ,Entrega tardía
+R-01235,2026-10-15,C0514,lima sur,Pedido incompleto
+R-01236,2026-10-15,C0418,Lima Sur,Entrega tardía
+R-01237,2026-10-15,C0487,Lima Sur,Entrega tardía
+R-01238,2026-10-15,C0497,Lima Sur,Entrega tardía
+R-01239,2026-10-16,C0102,LIMA NORTE,Entrega tardía
+R-01240,2026-10-16,C0427,Lima Sur,Entrega tardía
+R-01241,2026-10-16,C0466,Lima Sur,Entrega tardía
+R-01242,2026-10-16,C0436,Lima Sur,Producto dañado
+R-01243,2026-10-16,C0514,lima sur,Entrega tardía
+R-01244,2026-10-16,C0415,Lima Sur,Pedido incompleto
+R-01245,2026-10-17,C0283,Lima Centro,Entrega tardía
+R-01246,2026-10-17,C0367,LIMA CENTRO,Producto dañado
+R-01247,2026-10-17,C0210, Lima Este ,Producto dañado
+R-01248,2026-10-17,C0534, Lima Sur ,Pedido incompleto
+R-01249,2026-10-17,C0443,LIMA SUR,Entrega tardía
+R-01250,2026-10-17,C0532, Lima Sur ,Cobro errado
+R-01251,2026-10-17,C0492,LIMA SUR,Entrega tardía
+R-01252,2026-10-17,C0465,Lima Sur,Entrega tardía
+R-01253,2026-10-18,C0346,Lima Centro,Pedido incompleto
+R-01253,2026-10-18,C0346,Lima Centro,Pedido incompleto
+R-01254,2026-10-18,C0166,Lima Este,Entrega tardía
+R-01255,2026-10-18,C0093,Lima Norte,Pedido incompleto
+R-01256,2026-10-18,C0070,LIMA NORTE,Entrega tardía
+R-01257,2026-10-18,C0397,LIMA SUR,Entrega tardía
+R-01258,2026-10-18,C0484,Lima Sur,Producto dañado
+R-01259,2026-10-19,C0265, Lima Centro ,Producto dañado
+R-01260,2026-10-19,C0283,Lima Centro,Pedido incompleto
+R-01261,2026-10-19,C0181,Lima Este,Pedido incompleto
+R-01262,2026-10-19,C0477, Lima Sur ,Entrega tardía
+R-01263,2026-10-19,C0385,Lima Sur,Producto dañado
+R-01264,2026-10-20,C0582,Callao,Pedido incompleto
+R-01265,2026-10-20,C0506,Lima Sur,Entrega tardía
+R-01266,2026-10-20,C0424,Lima Sur,Pedido incompleto
+R-01267,2026-10-21,C0104,Lima Norte,Pedido incompleto
+R-01268,2026-10-21,C0015,Lima Norte,Pedido incompleto
+R-01269,2026-10-21,C0481,Lima Sur,Entrega tardía
+R-01270,2026-10-21,C0445,Lima Sur,Pedido incompleto
+R-01271,2026-10-22,C0541, Callao ,Pedido incompleto
+R-01272,2026-10-22,C0010,Lima Norte,Pedido incompleto
+R-01273,2026-10-22,C0534,LIMA SUR,Pedido incompleto
+R-01274,2026-10-22,C0436,Lima Sur,Entrega tardía
+R-01275,2026-10-23,C0650,Callao,Pedido incompleto
+R-01276,2026-10-23,C0169, Lima Este ,Producto dañado
+R-01277,2026-10-23,C0053, Lima Norte ,Entrega tardía
+R-01278,2026-10-23,C0405,Lima Sur,Pedido incompleto
+R-01279,2026-10-24,C0648,Callao,Producto dañado
+R-01280,2026-10-24,C0230,Lima Este,Producto dañado
+R-01281,2026-10-24,C0050,LIMA NORTE,Cobro errado
+R-01282,2026-10-24,C0021,lima norte,Entrega tardía
+R-01283,2026-10-24,C0507,Lima Sur,Entrega tardía
+R-01284,2026-10-24,C0394,LIMA SUR,Producto dañado
+R-01285,2026-10-24,C0466,LIMA SUR,Producto dañado
+R-01286,2026-10-25,C0579,callao,Producto dañado
+R-01287,2026-10-25,C0276,lima centro,Cobro errado
+R-01288,2026-10-25,C0317,Lima Centro,Entrega tardía
+R-01289,2026-10-25,C0478,Lima Sur,Entrega tardía
+R-01290,2026-10-26,C0642,callao,Producto dañado
+R-01291,2026-10-26,C0233,Lima Este,Cobro errado
+R-01292,2026-10-26,C0194,Lima Este,Producto dañado
+R-01293,2026-10-26,C0092,LIMA NORTE,Entrega tardía
+R-01294,2026-10-26,C0493,Lima Sur,Pedido incompleto
+R-01295,2026-10-26,C0436,Lima Sur,Pedido incompleto
+R-01296,2026-10-26,C0467,Lima Sur,Producto dañado
+R-01297,2026-10-26,C0445,Lima Sur,Producto dañado
+R-01298,2026-10-26,C0533, Lima Sur ,Entrega tardía
+R-01299,2026-10-26,C0502,Lima Sur,Entrega tardía
+R-01300,2026-10-27,C0659,Callao,Cobro errado
+R-01301,2026-10-27,C0637,Callao,Pedido incompleto
+R-01302,2026-10-27,C0155,Lima Este,Pedido incompleto
+R-01303,2026-10-27,C0234,lima este,Pedido incompleto
+R-01304,2026-10-27,C0506,Lima Sur,Entrega tardía
+R-01305,2026-10-27,C0422,lima sur,Pedido incompleto
+R-01306,2026-10-28,C0502,Lima Sur,Cobro errado
+R-01307,2026-10-29,C0637, Callao ,Producto dañado
+R-01308,2026-10-29,C0143,lima este,Entrega tardía
+R-01309,2026-10-29,C0419,Lima Sur,Entrega tardía
+R-01310,2026-10-29,C0436,Lima Sur,Entrega tardía
+R-01311,2026-10-29,C0506,LIMA SUR,Entrega tardía
+R-01312,2026-10-30,C0627,Callao,Entrega tardía
+R-01313,2026-10-30,C0569,Callao,Cobro errado
+R-01314,2026-10-30,C0209,lima este,Pedido incompleto
+R-01315,2026-10-30,C0237,lima este,Entrega tardía
+R-01316,2026-10-30,C0030,Lima Norte,Entrega tardía
+R-01317,2026-10-30,C0075,Lima Norte,Pedido incompleto
+R-01318,2026-10-30,C0478,Lima Sur,Entrega tardía
+R-01319,2026-10-30,C0532,Lima Sur,Entrega tardía
+R-01320,2026-10-30,C0381,lima sur,Entrega tardía
+R-01321,2026-10-31,C0573,CALLAO,Entrega tardía
+R-01322,2026-10-31,C0551,Callao,Cobro errado
+R-01322,2026-10-31,C0551,Callao,Cobro errado
+R-01323,2026-10-31,C0003,Lima Norte,Pedido incompleto
+R-01324,2026-10-31,C0453,Lima Sur,Entrega tardía
