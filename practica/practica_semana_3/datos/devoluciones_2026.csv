@@ -1,0 +1,2074 @@
+id_devolucion,fecha,zona,cod_ruta,motivo,monto
+R00001,2026-01-01, Callao  ,CA-2,Pedido equivocado,75.41
+R00002,2026-01-01,Lima Centro,LC-1,Cliente ausente,216.88
+R00003,2026-01-01,lima norte,LN-1,Cliente ausente,168.82
+R00004,2026-01-01,Lima Norte,LN-1,Cliente ausente,S/ 163.67
+R00005,2026-01-01,Lima Norte,LN-3,Cliente ausente,S/ 559.72
+R00006,2026-01-01,Lima Norte,LN-3,Entrega tardía,604.71
+R00007,2026-01-01,Lima Norte,LN-3,Producto dañado,S/ 48.92
+R00008,2026-01-01,Lima Sur,LS-2,Pedido equivocado,202.07
+R00009,2026-01-02,Callao,CA-1,Producto dañado,S/ 127.83
+R00010,2026-01-02,Lima Centro,LC-1,Producto dañado,164.81
+R00011,2026-01-02,Lima Centro,LC-2,Producto dañado,106.84
+R00012,2026-01-02,Lima Centro,LC-3,Entrega tardía,217.69
+R00013,2026-01-02,Lima Este,LE-3,Producto dañado,S/ 241.16
+R00014,2026-01-03,Callao,CA-2,Producto dañado,125.36
+R00015,2026-01-03,Lima Centro,LC-1,Pedido equivocado,S/ 84.13
+R00016,2026-01-03,Lima Centro,LC-3,Entrega tardía,281.02
+R00017,2026-01-03,LIMA ESTE,LE-1,Entrega tardía,284.72
+R00018,2026-01-03,Lima Este,LE-1,Pedido equivocado,188.25
+R00019,2026-01-03,lima este,LE-1,Producto dañado,S/ 327.04
+R00020,2026-01-03,Lima Este,LE-2,Pedido equivocado,S/ 163.69
+R00021,2026-01-03,Lima Norte,LN-3,Cliente ausente,471.44
+R00022,2026-01-03, Lima Sur  ,LS-1,Cliente ausente,86.74
+R00023,2026-01-03,LIMA SUR,LS-3,Producto dañado,457.69
+R00024,2026-01-03,lima sur,LS-3,Cliente ausente,S/ 126.29
+R00025,2026-01-04,Callao,CA-2,Producto dañado,341.88
+R00026,2026-01-04,CALLAO,CA-2,Producto dañado,230.46
+R00027,2026-01-04,Lima Centro,LC-2,Producto dañado,41.19
+R00028,2026-01-04,Lima Este,LE-2,Entrega tardía,769.67
+R00029,2026-01-04,Lima Este,LE-3,Pedido equivocado,217.76
+R00030,2026-01-04,lima norte,LN-3,Cliente ausente,540.61
+R00031,2026-01-04,LIMA SUR,LS-3,Cliente ausente,S/ 585.44
+R00032,2026-01-05,Callao,CA-2,Pedido equivocado,107.87
+R00033,2026-01-05,Lima Este,LE-3,Producto dañado,271.82
+R00034,2026-01-05,Lima Norte,LN-1,Producto dañado,63.09
+R00035,2026-01-05,Lima Norte,LN-3,Cliente ausente,109.18
+R00036,2026-01-05,Lima Sur,LS-3,Producto dañado,S/ 425.14
+R00037,2026-01-06,Callao,CA-2,Producto dañado,193.98
+R00038,2026-01-06, Callao  ,CA-3,Cliente ausente,379.57
+R00039,2026-01-06,Lima Centro,LC-1,Cliente ausente,137.68
+R00040,2026-01-06, Lima Este  ,LE-3,Pedido equivocado,S/ 140.37
+R00041,2026-01-06,Lima Norte,LN-2,Producto dañado,225.95
+R00042,2026-01-06,Lima Sur,LS-1,Entrega tardía,S/ 88.37
+R00043,2026-01-06,Lima Sur,LS-1,Pedido equivocado,453.48
+R00044,2026-01-06,Lima Sur,LS-2,Cliente ausente,167.00
+R00045,2026-01-06,Lima Sur,LS-3,Entrega tardía,261.38
+R00046,2026-01-07,Callao,CA-2,Cliente ausente,S/ 105.97
+R00047,2026-01-07, Callao  ,CA-3,Pedido equivocado,129.26
+R00048,2026-01-07,Lima Centro,LC-2,Cliente ausente,314.82
+R00049,2026-01-07,lima este,LE-1,Cliente ausente,S/ 157.34
+R00050,2026-01-07, Lima Norte  ,LN-1,Cliente ausente,91.58
+R00051,2026-01-07,Lima Norte,LN-1,Cliente ausente,364.07
+R00052,2026-01-07,LIMA SUR,LS-2,Cliente ausente,S/ 338.38
+R00053,2026-01-07,lima sur,LS-2,Producto dañado,495.12
+R00054,2026-01-07,Lima Sur,LS-2,Pedido equivocado,218.72
+R00055,2026-01-08, Lima Centro  ,LC-1,Producto dañado,154.77
+R00056,2026-01-08,Lima Sur,LS-3,Pedido equivocado,331.91
+R00057,2026-01-09,Callao,CA-1,Cliente ausente,S/ 84.83
+R00058,2026-01-09, Callao  ,CA-1,Entrega tardía,232.00
+R00059,2026-01-09,Lima Centro,LC-2,Entrega tardía,151.70
+R00060,2026-01-09,Lima Centro,LC-2,Pedido equivocado,282.98
+R00061,2026-01-09,LIMA ESTE,LE-1,Entrega tardía,291.30
+R00062,2026-01-09,Lima Este,LE-2,Cliente ausente,S/ 196.91
+R00063,2026-01-09,Lima Norte,LN-1,Pedido equivocado,S/ 17.67
+R00064,2026-01-09,LIMA NORTE,LN-2,Cliente ausente,273.15
+R00065,2026-01-09,Lima Norte,LN-3,Pedido equivocado,253.05
+R00066,2026-01-10,Lima Centro,LC-1,Entrega tardía,54.72
+R00067,2026-01-10,Lima Centro,LC-2,Producto dañado,155.36
+R00068,2026-01-10,LIMA NORTE,LN-1,Producto dañado,S/ 160.43
+R00069,2026-01-10,Lima Sur,LS-1,Pedido equivocado,S/ 227.52
+R00070,2026-01-10,lima sur,LS-2,Cliente ausente,247.31
+R00070,2026-01-10,lima sur,LS-2,Cliente ausente,247.31
+R00071,2026-01-10,lima sur,LS-3,Producto dañado,S/ 250.57
+R00072,2026-01-11,Callao,CA-2,Entrega tardía,S/ 275.52
+R00073,2026-01-11,callao,CA-2,Pedido equivocado,194.73
+R00074,2026-01-11,callao,CA-3,Pedido equivocado,157.99
+R00075,2026-01-11, Callao  ,CA-3,Pedido equivocado,S/ 632.10
+R00076,2026-01-11,Lima Este,LE-1,Entrega tardía,368.84
+R00077,2026-01-11,Lima Norte,LN-1,Entrega tardía,555.33
+R00078,2026-01-11,Lima Norte,LN-2,Cliente ausente,50.65
+R00079,2026-01-11,Lima Sur,LS-2,Pedido equivocado,160.70
+R00080,2026-01-12,Callao,CA-1,Producto dañado,72.52
+R00081,2026-01-12,Callao,CA-2,Entrega tardía,259.01
+R00082,2026-01-12,Callao,CA-2,Cliente ausente,S/ 141.03
+R00083,2026-01-12, Lima Centro  ,LC-3,Cliente ausente,495.44
+R00084,2026-01-12,LIMA ESTE,LE-2,Cliente ausente,239.39
+R00085,2026-01-12,lima norte,LN-1,Producto dañado,399.03
+R00086,2026-01-12,Lima Norte,LN-2,Producto dañado,S/ 128.78
+R00087,2026-01-13,Lima Centro,LC-1,Entrega tardía,S/ 109.19
+R00088,2026-01-13,Lima Centro,LC-2,Pedido equivocado,249.23
+R00089,2026-01-13,Lima Norte,LN-2,Entrega tardía,S/ 253.43
+R00090,2026-01-13,Lima Norte,LN-3,Pedido equivocado,236.73
+R00091,2026-01-13,Lima Norte,LN-3,Pedido equivocado,91.68
+R00092,2026-01-13,Lima Norte,LN-3,Pedido equivocado,81.07
+R00093,2026-01-13,Lima Sur,LS-1,Cliente ausente,182.83
+R00094,2026-01-13,Lima Sur,LS-2,Pedido equivocado,116.73
+R00095,2026-01-13,Lima Sur,LS-3,Cliente ausente,343.92
+R00096,2026-01-14,Callao,CA-3,Producto dañado,233.04
+R00097,2026-01-14,Lima Centro,LC-1,Cliente ausente,225.71
+R00098,2026-01-14,Lima Centro,LC-1,Pedido equivocado,62.75
+R00099,2026-01-14,lima este,LE-1,Pedido equivocado,S/ 305.42
+R00100,2026-01-14,Lima Este,LE-1,Pedido equivocado,391.41
+R00101,2026-01-14,lima norte,LN-1,Producto dañado,S/ 73.34
+R00102,2026-01-14,lima sur,LS-2,Pedido equivocado,S/ 88.44
+R00103,2026-01-14,LIMA SUR,LS-2,Pedido equivocado,131.60
+R00104,2026-01-15,CALLAO,CA-1,Entrega tardía,119.24
+R00105,2026-01-15,Callao,CA-1,Producto dañado,252.09
+R00106,2026-01-15,Callao,CA-3,Cliente ausente,584.75
+R00107,2026-01-15,Callao,CA-3,Producto dañado,S/ 195.85
+R00108,2026-01-15, Lima Este  ,LE-3,Producto dañado,175.61
+R00109,2026-01-15,LIMA NORTE,LN-3,Producto dañado,267.54
+R00110,2026-01-15,Lima Sur,LS-1,Producto dañado,212.91
+R00111,2026-01-15,Lima Sur,LS-3,Producto dañado,92.72
+R00112,2026-01-16,Callao,CA-2,Pedido equivocado,S/ 111.94
+R00113,2026-01-16,Lima Centro,LC-1,Cliente ausente,285.82
+R00114,2026-01-16,Lima Centro,LC-3,Entrega tardía,228.46
+R00115,2026-01-16,Lima Este,LE-3,Producto dañado,411.00
+R00116,2026-01-16,Lima Este,LE-3,Producto dañado,223.07
+R00117,2026-01-16,LIMA NORTE,LN-1,Producto dañado,252.09
+R00118,2026-01-16,LIMA NORTE,LN-2,Cliente ausente,S/ 71.50
+R00119,2026-01-16,Lima Sur,LS-1,Pedido equivocado,261.22
+R00120,2026-01-16,Lima Sur,LS-2,Producto dañado,84.80
+R00121,2026-01-17,Lima Centro,LC-2,Cliente ausente,S/ 68.62
+R00122,2026-01-17,Lima Centro,LC-2,Producto dañado,151.84
+R00123,2026-01-17,Lima Centro,LC-3,Producto dañado,187.26
+R00124,2026-01-17,Lima Este,LE-3,Cliente ausente,S/ 194.97
+R00125,2026-01-17,lima norte,LN-2,Producto dañado,128.21
+R00126,2026-01-17,Lima Norte,LN-2,Pedido equivocado,261.79
+R00127,2026-01-17,Lima Sur,LS-1,Producto dañado,300.34
+R00128,2026-01-18,LIMA CENTRO,LC-3,Entrega tardía,141.34
+R00129,2026-01-18,Lima Este,LE-1,Entrega tardía,S/ 432.01
+R00130,2026-01-18,LIMA NORTE,LN-3,Entrega tardía,225.19
+R00131,2026-01-19,Callao,CA-2,Entrega tardía,343.92
+R00132,2026-01-19,LIMA ESTE,LE-3,Pedido equivocado,S/ 225.37
+R00133,2026-01-19,Lima Este,LE-3,Producto dañado,S/ 89.36
+R00134,2026-01-19,Lima Norte,LN-1,Cliente ausente,S/ 221.11
+R00135,2026-01-20,Callao,CA-2,Cliente ausente,S/ 136.38
+R00136,2026-01-20,Lima Centro,LC-1,Pedido equivocado,220.04
+R00137,2026-01-20,Lima Norte,LN-1,Producto dañado,67.07
+R00138,2026-01-20,Lima Norte,LN-3,Producto dañado,383.51
+R00139,2026-01-20,Lima Sur,LS-3,Pedido equivocado,S/ 213.45
+R00140,2026-01-21,Callao,CA-1,Producto dañado,203.70
+R00141,2026-01-21, Lima Centro  ,LC-1,Cliente ausente,265.92
+R00142,2026-01-21,Lima Este,LE-2,Producto dañado,110.15
+R00143,2026-01-21,Lima Este,LE-3,Producto dañado,S/ 260.31
+R00144,2026-01-21,Lima Este,LE-3,Cliente ausente,199.40
+R00145,2026-01-21,LIMA NORTE,LN-1,Cliente ausente,74.60
+R00145,2026-01-21,LIMA NORTE,LN-1,Cliente ausente,74.60
+R00146,2026-01-21,Lima Sur,LS-1,Cliente ausente,S/ 275.64
+R00147,2026-01-21,Lima Sur,LS-3,Producto dañado,132.86
+R00148,2026-01-22,Callao,CA-2,Producto dañado,403.01
+R00149,2026-01-22,Lima Centro,LC-1,Pedido equivocado,121.60
+R00150,2026-01-22,lima centro,LC-3,Producto dañado,263.03
+R00151,2026-01-22,lima este,LE-1,Entrega tardía,S/ 313.57
+R00152,2026-01-22,Lima Este,LE-2,Cliente ausente,229.86
+R00152,2026-01-22,Lima Este,LE-2,Cliente ausente,229.86
+R00153,2026-01-22,Lima Este,LE-2,Producto dañado,183.36
+R00154,2026-01-22,lima norte,LN-1,Entrega tardía,S/ 166.11
+R00155,2026-01-22,Lima Norte,LN-3,Entrega tardía,S/ 205.03
+R00156,2026-01-22,Lima Norte,LN-3,Pedido equivocado,49.61
+R00157,2026-01-23,Callao,CA-1,Cliente ausente,275.20
+R00158,2026-01-23, Callao  ,CA-1,Entrega tardía,163.10
+R00159,2026-01-23,callao,CA-2,Pedido equivocado,S/ 105.25
+R00160,2026-01-23,Lima Norte,LN-2,Entrega tardía,S/ 132.18
+R00160,2026-01-23,Lima Norte,LN-2,Entrega tardía,S/ 132.18
+R00161,2026-01-23,Lima Sur,LS-1,Producto dañado,148.35
+R00162,2026-01-23,Lima Sur,LS-1,Entrega tardía,156.81
+R00162,2026-01-23,Lima Sur,LS-1,Entrega tardía,156.81
+R00163,2026-01-24,CALLAO,CA-3,Producto dañado,S/ 193.48
+R00164,2026-01-24,Callao,CA-3,Cliente ausente,56.92
+R00165,2026-01-24,Lima Centro,LC-1,Pedido equivocado,160.60
+R00166,2026-01-24,Lima Este,LE-3,Cliente ausente,130.79
+R00167,2026-01-24,Lima Norte,LN-2,Entrega tardía,302.93
+R00168,2026-01-24,Lima Sur,LS-1,Pedido equivocado,S/ 58.77
+R00169,2026-01-24,Lima Sur,LS-2,Cliente ausente,S/ 124.07
+R00170,2026-01-25,CALLAO,CA-1,Producto dañado,142.99
+R00171,2026-01-25, Lima Este  ,LE-1,Pedido equivocado,68.65
+R00172,2026-01-25,Lima Norte,LN-1,Producto dañado,153.45
+R00173,2026-01-25,Lima Sur,LS-3,Entrega tardía,S/ 71.92
+R00174,2026-01-25,Lima Sur,LS-3,Cliente ausente,188.22
+R00175,2026-01-26,callao,CA-1,Pedido equivocado,144.35
+R00176,2026-01-26,Lima Centro,LC-2,Pedido equivocado,S/ 131.83
+R00177,2026-01-26,LIMA NORTE,LN-2,Producto dañado,127.86
+R00178,2026-01-26,Lima Sur,LS-1,Producto dañado,177.52
+R00179,2026-01-26,Lima Sur,LS-2,Producto dañado,45.44
+R00180,2026-01-26,Lima Sur,LS-3,Producto dañado,323.01
+R00181,2026-01-26,lima sur,LS-3,Cliente ausente,111.60
+R00182,2026-01-27,Callao,CA-2,Producto dañado,137.39
+R00183,2026-01-27,Callao,CA-3,Cliente ausente,205.00
+R00184,2026-01-27,Lima Centro,LC-3,Producto dañado,71.04
+R00185,2026-01-27,Lima Este,LE-1,Pedido equivocado,99.94
+R00186,2026-01-27,Lima Norte,LN-2,Cliente ausente,S/ 279.08
+R00187,2026-01-27, Lima Norte  ,LN-3,Producto dañado,403.14
+R00188,2026-01-28,CALLAO,CA-1,Pedido equivocado,207.20
+R00189,2026-01-28,CALLAO,CA-1,Producto dañado,S/ 171.92
+R00190,2026-01-28,Callao,CA-3,Producto dañado,486.31
+R00191,2026-01-28,Lima Centro,LC-2,Producto dañado,107.05
+R00192,2026-01-28,Lima Norte,LN-2,Entrega tardía,66.97
+R00193,2026-01-28,Lima Sur,LS-1,Pedido equivocado,126.08
+R00194,2026-02-01, Callao  ,CA-3,Producto dañado,386.99
+R00195,2026-02-01,LIMA CENTRO,LC-1,Producto dañado,353.27
+R00196,2026-02-01,Lima Este,LE-1,Pedido equivocado,S/ 379.30
+R00197,2026-02-01, Lima Este  ,LE-2,Entrega tardía,95.94
+R00198,2026-02-01,Lima Este,LE-3,Pedido equivocado,255.14
+R00199,2026-02-01,Lima Norte,LN-3,Producto dañado,322.51
+R00200,2026-02-01,lima norte,LN-3,Producto dañado,617.37
+R00201,2026-02-01,Lima Sur,LS-1,Producto dañado,130.69
+R00202,2026-02-02,Callao,CA-2,Producto dañado,289.70
+R00203,2026-02-02,callao,CA-2,Producto dañado,205.85
+R00204,2026-02-02,CALLAO,CA-2,Cliente ausente,188.18
+R00205,2026-02-02,Lima Centro,LC-2,Pedido equivocado,142.57
+R00206,2026-02-02,LIMA ESTE,LE-1,Cliente ausente,S/ 341.81
+R00207,2026-02-02,Lima Este,LE-3,Producto dañado,176.61
+R00208,2026-02-02,Lima Norte,LN-3,Pedido equivocado,198.69
+R00209,2026-02-03,LIMA CENTRO,LC-2,Producto dañado,224.89
+R00210,2026-02-03,Lima Norte,LN-2,Producto dañado,68.59
+R00211,2026-02-03,Lima Sur,LS-2,Entrega tardía,157.65
+R00212,2026-02-03,Lima Sur,LS-2,Cliente ausente,S/ 66.93
+R00213,2026-02-04,CALLAO,CA-2,Producto dañado,198.88
+R00214,2026-02-04, Lima Centro  ,LC-2,Pedido equivocado,110.78
+R00215,2026-02-04,Lima Centro,LC-2,Entrega tardía,735.21
+R00216,2026-02-04,Lima Este,LE-1,Producto dañado,222.85
+R00217,2026-02-04,lima norte,LN-1,Producto dañado,98.41
+R00218,2026-02-04,lima sur,LS-1,Producto dañado,S/ 332.39
+R00219,2026-02-05,Callao,CA-1,Producto dañado,S/ 156.27
+R00220,2026-02-05,Callao,CA-1,Producto dañado,194.37
+R00221,2026-02-05,callao,CA-1,Entrega tardía,S/ 209.14
+R00222,2026-02-05,Lima Centro,LC-1,Producto dañado,248.17
+R00223,2026-02-05,Lima Este,LE-3,Pedido equivocado,S/ 217.62
+R00224,2026-02-05,LIMA NORTE,LN-1,Entrega tardía,207.13
+R00225,2026-02-05,Lima Sur,LS-2,Pedido equivocado,293.67
+R00226,2026-02-05,Lima Sur,LS-3,Pedido equivocado,111.30
+R00227,2026-02-05,Lima Sur,LS-3,Producto dañado,209.34
+R00228,2026-02-06,Callao,CA-1,Producto dañado,194.21
+R00229,2026-02-06, Callao  ,CA-3,Producto dañado,420.24
+R00230,2026-02-06,Lima Este,LE-2,Entrega tardía,S/ 111.53
+R00231,2026-02-06,lima norte,LN-1,Producto dañado,252.30
+R00232,2026-02-06,lima norte,LN-1,Pedido equivocado,221.53
+R00233,2026-02-06,Lima Norte,LN-1,Cliente ausente,215.72
+R00234,2026-02-07,lima centro,LC-1,Producto dañado,S/ 263.75
+R00235,2026-02-07,Lima Centro,LC-1,Producto dañado,S/ 220.38
+R00236,2026-02-07, Lima Centro  ,LC-3,Producto dañado,S/ 312.88
+R00237,2026-02-07,LIMA NORTE,LN-1,Cliente ausente,310.09
+R00238,2026-02-07,Lima Sur,LS-1,Pedido equivocado,S/ 60.23
+R00239,2026-02-08,Callao,CA-3,Entrega tardía,136.49
+R00240,2026-02-08,Callao,CA-3,Entrega tardía,517.91
+R00241,2026-02-08,Lima Centro,LC-3,Cliente ausente,132.53
+R00242,2026-02-08,LIMA NORTE,LN-1,Pedido equivocado,343.96
+R00243,2026-02-08,LIMA NORTE,LN-3,Pedido equivocado,237.85
+R00244,2026-02-08,lima sur,LS-1,Cliente ausente,S/ 113.56
+R00245,2026-02-09,Callao,CA-3,Cliente ausente,S/ 489.22
+R00246,2026-02-09,lima centro,LC-3,Entrega tardía,243.04
+R00247,2026-02-09,LIMA NORTE,LN-3,Entrega tardía,212.46
+R00248,2026-02-09,Lima Sur,LS-1,Producto dañado,S/ 226.37
+R00249,2026-02-09,Lima Sur,LS-1,Entrega tardía,212.59
+R00250,2026-02-10,CALLAO,CA-1,Producto dañado,243.72
+R00251,2026-02-10,Callao,CA-1,Entrega tardía,493.77
+R00252,2026-02-10,callao,CA-2,Producto dañado,276.55
+R00253,2026-02-10,Callao,CA-3,Pedido equivocado,311.95
+R00254,2026-02-10,Lima Centro,LC-1,Cliente ausente,119.48
+R00255,2026-02-10, Lima Centro  ,LC-3,Entrega tardía,99.73
+R00256,2026-02-10, Lima Este  ,LE-2,Pedido equivocado,96.62
+R00257,2026-02-10,Lima Este,LE-3,Producto dañado,88.36
+R00258,2026-02-10,Lima Norte,LN-2,Pedido equivocado,S/ 142.60
+R00259,2026-02-10,Lima Norte,LN-2,Producto dañado,236.32
+R00260,2026-02-10,Lima Norte,LN-2,Producto dañado,S/ 210.90
+R00261,2026-02-10, Lima Norte  ,LN-3,Entrega tardía,200.15
+R00262,2026-02-10,Lima Sur,LS-1,Producto dañado,S/ 44.19
+R00263,2026-02-10, Lima Sur  ,LS-3,Cliente ausente,117.39
+R00264,2026-02-11,Callao,CA-1,Pedido equivocado,97.20
+R00265,2026-02-11,Callao,CA-1,Pedido equivocado,196.47
+R00266,2026-02-11,Callao,CA-2,Producto dañado,150.97
+R00267,2026-02-11,Lima Centro,LC-2,Producto dañado,72.47
+R00268,2026-02-11,Lima Centro,LC-3,Pedido equivocado,S/ 386.81
+R00269,2026-02-11,Lima Sur,LS-2,Entrega tardía,189.78
+R00270,2026-02-11,Lima Sur,LS-3,Cliente ausente,68.66
+R00271,2026-02-12,Lima Centro,LC-2,Pedido equivocado,183.56
+R00272,2026-02-12,LIMA ESTE,LE-1,Pedido equivocado,177.34
+R00273,2026-02-12,lima este,LE-2,Entrega tardía,S/ 154.49
+R00274,2026-02-12,lima norte,LN-3,Pedido equivocado,S/ 260.79
+R00275,2026-02-12,LIMA NORTE,LN-3,Producto dañado,S/ 95.53
+R00276,2026-02-12,LIMA NORTE,LN-3,Producto dañado,268.66
+R00277,2026-02-13,Callao,CA-2,Cliente ausente,70.78
+R00278,2026-02-13,Callao,CA-3,Producto dañado,252.82
+R00279,2026-02-13,lima este,LE-1,Entrega tardía,427.84
+R00280,2026-02-13,lima este,LE-1,Cliente ausente,164.44
+R00281,2026-02-13,lima este,LE-1,Cliente ausente,379.34
+R00282,2026-02-13,Lima Este,LE-1,Pedido equivocado,85.51
+R00283,2026-02-13,Lima Este,LE-2,Producto dañado,240.94
+R00284,2026-02-13,Lima Norte,LN-3,Pedido equivocado,163.73
+R00285,2026-02-13,Lima Sur,LS-2,Producto dañado,442.47
+R00286,2026-02-13,lima sur,LS-2,Cliente ausente,130.73
+R00287,2026-02-13,Lima Sur,LS-3,Cliente ausente,S/ 610.61
+R00288,2026-02-14, Callao  ,CA-2,Pedido equivocado,61.08
+R00289,2026-02-14,Callao,CA-2,Cliente ausente,368.28
+R00290,2026-02-14,Callao,CA-3,Producto dañado,224.39
+R00291,2026-02-14,lima centro,LC-1,Entrega tardía,113.47
+R00292,2026-02-14,Lima Este,LE-1,Cliente ausente,240.70
+R00293,2026-02-14,Lima Este,LE-2,Producto dañado,275.76
+R00294,2026-02-14,lima este,LE-3,Cliente ausente,189.89
+R00295,2026-02-14,Lima Norte,LN-1,Producto dañado,93.80
+R00296,2026-02-15,Lima Centro,LC-3,Producto dañado,120.53
+R00297,2026-02-15,Lima Este,LE-1,Pedido equivocado,413.45
+R00298,2026-02-16,Callao,CA-2,Producto dañado,69.08
+R00299,2026-02-16,Callao,CA-2,Pedido equivocado,196.22
+R00300,2026-02-16, Callao  ,CA-3,Cliente ausente,S/ 74.81
+R00301,2026-02-16,Lima Centro,LC-3,Pedido equivocado,454.37
+R00302,2026-02-16,Lima Este,LE-1,Entrega tardía,175.80
+R00303,2026-02-16,Lima Este,LE-2,Entrega tardía,119.96
+R00304,2026-02-17,Lima Este,LE-2,Pedido equivocado,S/ 127.53
+R00305,2026-02-17,Lima Este,LE-3,Entrega tardía,106.45
+R00306,2026-02-17, Lima Norte  ,LN-3,Producto dañado,S/ 30.44
+R00307,2026-02-17,Lima Sur,LS-1,Entrega tardía,49.75
+R00308,2026-02-17,Lima Sur,LS-1,Producto dañado,507.06
+R00309,2026-02-17,Lima Sur,LS-2,Pedido equivocado,S/ 285.28
+R00310,2026-02-18,Callao,CA-1,Producto dañado,670.32
+R00311,2026-02-18,LIMA ESTE,LE-3,Pedido equivocado,243.52
+R00312,2026-02-18,lima norte,LN-2,Pedido equivocado,85.12
+R00313,2026-02-18, Lima Sur  ,LS-1,Producto dañado,123.21
+R00314,2026-02-18,LIMA SUR,LS-2,Pedido equivocado,70.76
+R00315,2026-02-19,Callao,CA-2,Cliente ausente,S/ 178.86
+R00316,2026-02-19,Lima Centro,LC-1,Producto dañado,89.47
+R00317,2026-02-19, Lima Centro  ,LC-3,Producto dañado,S/ 304.93
+R00318,2026-02-19, Lima Este  ,LE-3,Producto dañado,93.53
+R00319,2026-02-19,Lima Norte,LN-1,Pedido equivocado,S/ 330.58
+R00320,2026-02-19, Lima Norte  ,LN-3,Cliente ausente,284.79
+R00321,2026-02-19, Lima Sur  ,LS-1,Pedido equivocado,518.51
+R00322,2026-02-20,Lima Centro,LC-3,Cliente ausente,254.67
+R00323,2026-02-20, Lima Este  ,LE-2,Producto dañado,S/ 145.77
+R00324,2026-02-20,Lima Este,LE-3,Producto dañado,440.18
+R00325,2026-02-20,Lima Este,LE-3,Pedido equivocado,S/ 301.18
+R00326,2026-02-20,Lima Sur,LS-1,Producto dañado,S/ 233.18
+R00327,2026-02-20,lima sur,LS-1,Producto dañado,S/ 112.43
+R00328,2026-02-21, Callao  ,CA-1,Pedido equivocado,252.23
+R00329,2026-02-21,Callao,CA-1,Entrega tardía,208.78
+R00330,2026-02-21,Lima Centro,LC-1,Entrega tardía,119.68
+R00331,2026-02-21,Lima Centro,LC-3,Entrega tardía,144.57
+R00332,2026-02-21,Lima Este,LE-1,Pedido equivocado,S/ 212.26
+R00333,2026-02-21,Lima Norte,LN-2,Producto dañado,S/ 270.32
+R00334,2026-02-21,Lima Norte,LN-2,Cliente ausente,S/ 118.31
+R00335,2026-02-21,Lima Sur,LS-1,Producto dañado,S/ 100.96
+R00336,2026-02-21,Lima Sur,LS-2,Pedido equivocado,339.85
+R00337,2026-02-22,Lima Centro,LC-1,Entrega tardía,69.10
+R00338,2026-02-22,Lima Centro,LC-3,Producto dañado,59.07
+R00339,2026-02-22,Lima Centro,LC-3,Producto dañado,156.52
+R00340,2026-02-22, Lima Este  ,LE-1,Cliente ausente,203.66
+R00341,2026-02-22,LIMA NORTE,LN-3,Pedido equivocado,S/ 141.54
+R00342,2026-02-22,Lima Norte,LN-3,Pedido equivocado,S/ 170.27
+R00343,2026-02-22,Lima Sur,LS-2,Pedido equivocado,40.81
+R00344,2026-02-23,Callao,CA-3,Cliente ausente,200.98
+R00345,2026-02-23,Lima Centro,LC-2,Entrega tardía,S/ 319.21
+R00346,2026-02-23,lima norte,LN-1,Entrega tardía,154.49
+R00347,2026-02-23,Lima Norte,LN-2,Cliente ausente,251.24
+R00348,2026-02-24,Callao,CA-1,Producto dañado,610.66
+R00349,2026-02-24,Lima Centro,LC-2,Cliente ausente,210.08
+R00350,2026-02-24,Lima Este,LE-3,Producto dañado,S/ 94.67
+R00351,2026-02-24,Lima Sur,LS-1,Entrega tardía,294.05
+R00351,2026-02-24,Lima Sur,LS-1,Entrega tardía,294.05
+R00352,2026-02-24,Lima Sur,LS-1,Entrega tardía,S/ 132.86
+R00353,2026-02-24,Lima Sur,LS-2,Entrega tardía,99.96
+R00354,2026-02-25,LIMA ESTE,LE-2,Producto dañado,207.11
+R00355,2026-02-25,Lima Norte,LN-1,Producto dañado,S/ 152.82
+R00356,2026-02-25,Lima Norte,LN-1,Producto dañado,177.25
+R00357,2026-02-25,Lima Norte,LN-2,Cliente ausente,161.55
+R00358,2026-02-25,lima norte,LN-3,Cliente ausente,371.90
+R00359,2026-02-26,CALLAO,CA-2,Producto dañado,78.74
+R00360,2026-02-26,Lima Este,LE-1,Entrega tardía,S/ 148.45
+R00361,2026-02-26,Lima Norte,LN-1,Pedido equivocado,S/ 190.43
+R00362,2026-02-26,Lima Sur,LS-2,Cliente ausente,S/ 302.02
+R00363,2026-02-27,CALLAO,CA-3,Producto dañado,S/ 176.44
+R00364,2026-02-27,Callao,CA-3,Entrega tardía,220.51
+R00365,2026-02-27,Lima Norte,LN-2,Cliente ausente,S/ 300.02
+R00366,2026-02-27,lima norte,LN-2,Cliente ausente,265.50
+R00367,2026-02-28,callao,CA-2,Pedido equivocado,97.00
+R00368,2026-02-28, Lima Centro  ,LC-3,Cliente ausente,S/ 228.97
+R00369,2026-02-28,Lima Este,LE-3,Producto dañado,S/ 394.80
+R00370,2026-02-28,Lima Norte,LN-1,Pedido equivocado,92.15
+R00371,2026-02-28,Lima Norte,LN-2,Producto dañado,149.83
+R00372,2026-02-28,Lima Norte,LN-2,Entrega tardía,202.93
+R00373,2026-02-28,Lima Norte,LN-2,Producto dañado,347.72
+R00374,2026-02-28,Lima Sur,LS-3,Cliente ausente,278.12
+R00375,2026-03-01,Lima Centro,LC-3,Pedido equivocado,283.29
+R00376,2026-03-01,Lima Este,LE-3,Pedido equivocado,S/ 146.15
+R00377,2026-03-01,LIMA ESTE,LE-3,Pedido equivocado,260.68
+R00378,2026-03-01,lima norte,LN-2,Producto dañado,S/ 72.37
+R00379,2026-03-02,Callao,CA-1,Cliente ausente,S/ 314.15
+R00380,2026-03-02,Callao,CA-1,Producto dañado,258.16
+R00381,2026-03-02,Callao,CA-2,Entrega tardía,167.88
+R00381,2026-03-02,Callao,CA-2,Entrega tardía,167.88
+R00382,2026-03-02,Callao,CA-3,Pedido equivocado,S/ 292.09
+R00383,2026-03-02,Lima Centro,LC-2,Producto dañado,426.05
+R00384,2026-03-02,Lima Este,LE-1,Cliente ausente,315.91
+R00385,2026-03-02,Lima Este,LE-2,Pedido equivocado,141.84
+R00386,2026-03-02,Lima Este,LE-2,Producto dañado,262.69
+R00387,2026-03-02,Lima Norte,LN-2,Cliente ausente,90.18
+R00388,2026-03-02, Lima Sur  ,LS-1,Entrega tardía,S/ 170.92
+R00389,2026-03-02,Lima Sur,LS-2,Producto dañado,98.40
+R00390,2026-03-02,LIMA SUR,LS-3,Producto dañado,S/ 218.99
+R00391,2026-03-02,Lima Sur,LS-3,Pedido equivocado,278.96
+R00392,2026-03-03,Callao,CA-1,Producto dañado,106.44
+R00393,2026-03-03,Callao,CA-2,Pedido equivocado,S/ 132.72
+R00394,2026-03-03, Lima Centro  ,LC-1,Producto dañado,168.50
+R00395,2026-03-03,Lima Norte,LN-3,Producto dañado,S/ 90.46
+R00396,2026-03-03, Lima Sur  ,LS-1,Entrega tardía,456.20
+R00397,2026-03-03,lima sur,LS-3,Producto dañado,104.92
+R00397,2026-03-03,lima sur,LS-3,Producto dañado,104.92
+R00398,2026-03-04,Callao,CA-1,Producto dañado,139.40
+R00399,2026-03-04,Callao,CA-1,Cliente ausente,238.17
+R00400,2026-03-04,LIMA CENTRO,LC-1,Entrega tardía,S/ 118.29
+R00401,2026-03-04,LIMA NORTE,LN-1,Producto dañado,110.84
+R00402,2026-03-04,lima norte,LN-1,Entrega tardía,412.05
+R00403,2026-03-04, Lima Norte  ,LN-2,Pedido equivocado,294.28
+R00404,2026-03-04,Lima Sur,LS-2,Pedido equivocado,230.34
+R00405,2026-03-04,Lima Sur,LS-3,Entrega tardía,156.97
+R00406,2026-03-05,Lima Centro,LC-2,Pedido equivocado,256.09
+R00407,2026-03-05,Lima Este,LE-2,Pedido equivocado,137.65
+R00408,2026-03-05,lima norte,LN-1,Entrega tardía,102.03
+R00409,2026-03-05,Lima Norte,LN-2,Producto dañado,S/ 335.08
+R00410,2026-03-05, Lima Norte  ,LN-3,Cliente ausente,180.60
+R00411,2026-03-05,Lima Sur,LS-1,Producto dañado,106.92
+R00412,2026-03-05,Lima Sur,LS-3,Entrega tardía,169.82
+R00413,2026-03-06,Callao,CA-3,Producto dañado,S/ 120.65
+R00414,2026-03-06,LIMA CENTRO,LC-2,Pedido equivocado,318.59
+R00415,2026-03-06, Lima Centro  ,LC-3,Producto dañado,69.27
+R00416,2026-03-06,Lima Norte,LN-3,Producto dañado,S/ 96.78
+R00417,2026-03-06,Lima Norte,LN-3,Pedido equivocado,73.75
+R00418,2026-03-06,Lima Sur,LS-3,Cliente ausente,76.30
+R00419,2026-03-07,Callao,CA-1,Producto dañado,S/ 255.78
+R00420,2026-03-07,Callao,CA-3,Pedido equivocado,S/ 172.95
+R00421,2026-03-07,Lima Centro,LC-1,Producto dañado,86.39
+R00422,2026-03-07,Lima Centro,LC-2,Pedido equivocado,369.05
+R00423,2026-03-07,Lima Centro,LC-2,Pedido equivocado,625.87
+R00424,2026-03-07,Lima Norte,LN-1,Cliente ausente,178.70
+R00425,2026-03-07,LIMA NORTE,LN-3,Cliente ausente,S/ 78.50
+R00426,2026-03-07,Lima Norte,LN-3,Producto dañado,S/ 100.00
+R00427,2026-03-07,Lima Norte,LN-3,Producto dañado,344.94
+R00428,2026-03-07,Lima Sur,LS-3,Entrega tardía,S/ 177.94
+R00429,2026-03-07,Lima Sur,LS-3,Producto dañado,307.77
+R00430,2026-03-08,Lima Centro,LC-1,Entrega tardía,99.38
+R00431,2026-03-08,Lima Sur,LS-2,Producto dañado,191.94
+R00432,2026-03-09, Callao  ,CA-1,Pedido equivocado,324.74
+R00433,2026-03-09,Callao,CA-2,Pedido equivocado,185.82
+R00434,2026-03-09,LIMA ESTE,LE-1,Entrega tardía,163.61
+R00435,2026-03-09,Lima Este,LE-1,Producto dañado,S/ 123.88
+R00436,2026-03-09,Lima Este,LE-3,Producto dañado,230.80
+R00437,2026-03-09, Lima Norte  ,LN-2,Cliente ausente,94.67
+R00438,2026-03-09,Lima Norte,LN-3,Pedido equivocado,285.52
+R00439,2026-03-09, Lima Sur  ,LS-1,Entrega tardía,106.54
+R00440,2026-03-10,Callao,CA-2,Cliente ausente,S/ 133.23
+R00441,2026-03-10,LIMA CENTRO,LC-2,Cliente ausente,S/ 103.67
+R00442,2026-03-10,Lima Este,LE-3,Pedido equivocado,175.97
+R00443,2026-03-10,lima norte,LN-1,Producto dañado,207.40
+R00444,2026-03-10,Lima Norte,LN-2,Entrega tardía,196.72
+R00445,2026-03-10,Lima Sur,LS-3,Producto dañado,S/ 137.22
+R00446,2026-03-11,LIMA SUR,LS-2,Producto dañado,111.36
+R00447,2026-03-11, Lima Sur  ,LS-2,Producto dañado,449.83
+R00448,2026-03-11,Lima Sur,LS-3,Producto dañado,154.17
+R00449,2026-03-12,Callao,CA-1,Cliente ausente,269.62
+R00450,2026-03-12,Callao,CA-3,Producto dañado,268.04
+R00451,2026-03-12,Lima Norte,LN-2,Entrega tardía,S/ 441.20
+R00452,2026-03-13,Lima Centro,LC-3,Pedido equivocado,140.16
+R00453,2026-03-13,Lima Este,LE-1,Cliente ausente,S/ 168.57
+R00454,2026-03-13, Lima Este  ,LE-3,Entrega tardía,S/ 143.19
+R00455,2026-03-13,Lima Este,LE-3,Cliente ausente,S/ 302.69
+R00456,2026-03-13,LIMA NORTE,LN-1,Pedido equivocado,114.10
+R00457,2026-03-13,Lima Norte,LN-2,Cliente ausente,312.71
+R00458,2026-03-13,Lima Sur,LS-3,Pedido equivocado,S/ 124.81
+R00459,2026-03-14,Callao,CA-1,Cliente ausente,S/ 107.46
+R00460,2026-03-14,lima centro,LC-2,Pedido equivocado,195.46
+R00461,2026-03-14,Lima Este,LE-3,Pedido equivocado,241.34
+R00462,2026-03-14,LIMA NORTE,LN-1,Cliente ausente,S/ 492.27
+R00463,2026-03-14,Lima Norte,LN-3,Entrega tardía,367.67
+R00464,2026-03-14,Lima Sur,LS-2,Entrega tardía,274.40
+R00465,2026-03-14,Lima Sur,LS-3,Cliente ausente,352.09
+R00466,2026-03-15, Callao  ,CA-3,Pedido equivocado,74.63
+R00467,2026-03-15,Lima Este,LE-1,Producto dañado,74.81
+R00468,2026-03-15,Lima Norte,LN-3,Producto dañado,99.87
+R00469,2026-03-16,Callao,CA-3,Entrega tardía,245.95
+R00470,2026-03-16,Callao,CA-3,Pedido equivocado,102.17
+R00471,2026-03-16,Lima Centro,LC-2,Cliente ausente,210.60
+R00472,2026-03-16,Lima Centro,LC-3,Cliente ausente,256.89
+R00473,2026-03-16,Lima Este,LE-1,Cliente ausente,206.76
+R00474,2026-03-16,Lima Este,LE-2,Producto dañado,206.10
+R00475,2026-03-16,Lima Este,LE-3,Producto dañado,S/ 130.84
+R00476,2026-03-16, Lima Norte  ,LN-2,Pedido equivocado,606.65
+R00477,2026-03-16,Lima Sur,LS-1,Pedido equivocado,181.32
+R00478,2026-03-17,CALLAO,CA-3,Producto dañado,344.28
+R00479,2026-03-18,Callao,CA-1,Cliente ausente,S/ 206.38
+R00480,2026-03-18,Callao,CA-2,Pedido equivocado,244.58
+R00481,2026-03-18,LIMA CENTRO,LC-2,Pedido equivocado,317.51
+R00482,2026-03-18,Lima Este,LE-1,Pedido equivocado,221.32
+R00483,2026-03-18,Lima Este,LE-2,Entrega tardía,S/ 141.25
+R00484,2026-03-18,Lima Norte,LN-3,Producto dañado,144.11
+R00485,2026-03-18, Lima Sur  ,LS-2,Producto dañado,113.99
+R00486,2026-03-19, Callao  ,CA-1,Entrega tardía,425.27
+R00487,2026-03-19,Lima Centro,LC-2,Entrega tardía,183.46
+R00488,2026-03-19,Lima Este,LE-3,Producto dañado,81.52
+R00489,2026-03-19,Lima Norte,LN-3,Pedido equivocado,189.00
+R00490,2026-03-19,Lima Norte,LN-3,Pedido equivocado,250.29
+R00491,2026-03-20,Callao,CA-1,Pedido equivocado,S/ 308.11
+R00492,2026-03-20,CALLAO,CA-3,Producto dañado,S/ 191.47
+R00493,2026-03-20,Lima Centro,LC-3,Pedido equivocado,210.16
+R00494,2026-03-20,Lima Este,LE-1,Cliente ausente,S/ 352.53
+R00495,2026-03-20,Lima Este,LE-2,Pedido equivocado,165.73
+R00496,2026-03-20,Lima Este,LE-3,Entrega tardía,94.69
+R00497,2026-03-20,Lima Sur,LS-3,Cliente ausente,145.98
+R00498,2026-03-21,CALLAO,CA-1,Producto dañado,234.92
+R00499,2026-03-21,Lima Centro,LC-1,Pedido equivocado,S/ 130.30
+R00500,2026-03-21,lima norte,LN-3,Producto dañado,243.35
+R00501,2026-03-21,Lima Sur,LS-1,Producto dañado,439.01
+R00502,2026-03-21,LIMA SUR,LS-2,Producto dañado,223.22
+R00503,2026-03-21,Lima Sur,LS-3,Cliente ausente,116.94
+R00504,2026-03-22,Lima Centro,LC-1,Producto dañado,225.73
+R00505,2026-03-22,Lima Centro,LC-3,Pedido equivocado,146.53
+R00506,2026-03-22,Lima Sur,LS-1,Cliente ausente,S/ 269.61
+R00507,2026-03-22,Lima Sur,LS-2,Pedido equivocado,363.57
+R00508,2026-03-22,Lima Sur,LS-3,Entrega tardía,121.64
+R00509,2026-03-23,Callao,CA-1,Pedido equivocado,77.72
+R00510,2026-03-23,CALLAO,CA-1,Cliente ausente,S/ 203.13
+R00511,2026-03-23,Callao,CA-3,Pedido equivocado,S/ 206.65
+R00512,2026-03-23,Lima Este,LE-2,Pedido equivocado,72.07
+R00513,2026-03-23,Lima Este,LE-3,Producto dañado,682.07
+R00514,2026-03-23,Lima Norte,LN-2,Pedido equivocado,167.35
+R00515,2026-03-23,Lima Norte,LN-2,Cliente ausente,433.80
+R00516,2026-03-24,Callao,CA-1,Cliente ausente,165.19
+R00517,2026-03-24,Lima Norte,LN-1,Entrega tardía,762.78
+R00518,2026-03-25,Callao,CA-1,Pedido equivocado,364.67
+R00519,2026-03-25,callao,CA-2,Pedido equivocado,213.77
+R00520,2026-03-25,Lima Centro,LC-1,Cliente ausente,S/ 128.75
+R00521,2026-03-25,Lima Centro,LC-1,Pedido equivocado,219.00
+R00522,2026-03-25,Lima Centro,LC-2,Pedido equivocado,122.17
+R00523,2026-03-25,Lima Centro,LC-2,Entrega tardía,81.22
+R00524,2026-03-25,Lima Este,LE-2,Entrega tardía,399.66
+R00525,2026-03-25,LIMA NORTE,LN-1,Cliente ausente,164.49
+R00526,2026-03-25,LIMA NORTE,LN-1,Entrega tardía,95.09
+R00527,2026-03-25, Lima Norte  ,LN-3,Pedido equivocado,383.96
+R00528,2026-03-25,Lima Sur,LS-1,Producto dañado,S/ 86.83
+R00529,2026-03-25,LIMA SUR,LS-3,Pedido equivocado,238.88
+R00530,2026-03-26,Callao,CA-1,Pedido equivocado,202.82
+R00531,2026-03-26,Lima Centro,LC-2,Producto dañado,152.23
+R00532,2026-03-26,lima este,LE-2,Pedido equivocado,92.52
+R00533,2026-03-26,Lima Norte,LN-2,Cliente ausente,97.41
+R00534,2026-03-26, Lima Norte  ,LN-2,Cliente ausente,181.95
+R00535,2026-03-27,Callao,CA-1,Entrega tardía,161.18
+R00536,2026-03-27,Callao,CA-3,Producto dañado,250.91
+R00537,2026-03-27,LIMA CENTRO,LC-1,Pedido equivocado,79.67
+R00538,2026-03-27,Lima Centro,LC-3,Pedido equivocado,393.16
+R00539,2026-03-27,Lima Este,LE-1,Pedido equivocado,207.30
+R00540,2026-03-27,Lima Norte,LN-1,Producto dañado,302.02
+R00541,2026-03-27,Lima Norte,LN-1,Entrega tardía,71.79
+R00542,2026-03-28,Callao,CA-1,Producto dañado,S/ 532.43
+R00543,2026-03-28,Lima Norte,LN-1,Producto dañado,S/ 542.21
+R00544,2026-03-28,Lima Norte,LN-3,Cliente ausente,32.48
+R00545,2026-03-28,Lima Sur,LS-1,Pedido equivocado,114.77
+R00546,2026-03-28,Lima Sur,LS-2,Entrega tardía,S/ 333.09
+R00547,2026-03-28,Lima Sur,LS-3,Entrega tardía,116.99
+R00548,2026-04-01,lima centro,LC-2,Pedido equivocado,121.31
+R00549,2026-04-01,Lima Norte,LN-3,Pedido equivocado,S/ 64.96
+R00550,2026-04-02,Callao,CA-3,Producto dañado,264.45
+R00551,2026-04-02,Callao,CA-3,Producto dañado,172.61
+R00552,2026-04-02, Lima Centro  ,LC-1,Pedido equivocado,158.76
+R00553,2026-04-02,Lima Centro,LC-1,Producto dañado,S/ 155.45
+R00554,2026-04-02,Lima Centro,LC-3,Pedido equivocado,274.70
+R00555,2026-04-02,Lima Este,LE-3,Pedido equivocado,201.22
+R00556,2026-04-02,Lima Norte,LN-1,Pedido equivocado,S/ 327.66
+R00557,2026-04-03,Lima Centro,LC-1,Pedido equivocado,140.52
+R00558,2026-04-03,lima norte,LN-1,Cliente ausente,187.27
+R00559,2026-04-03,Lima Norte,LN-3,Cliente ausente,S/ 222.10
+R00560,2026-04-03,Lima Sur,LS-1,Producto dañado,344.23
+R00561,2026-04-03,Lima Sur,LS-2,Cliente ausente,193.58
+R00562,2026-04-03,Lima Sur,LS-2,Producto dañado,S/ 341.18
+R00563,2026-04-04,Lima Centro,LC-3,Pedido equivocado,145.85
+R00564,2026-04-04,Lima Centro,LC-3,Cliente ausente,198.36
+R00565,2026-04-05,callao,CA-1,Entrega tardía,101.95
+R00566,2026-04-05,Callao,CA-2,Producto dañado,306.72
+R00567,2026-04-05,Callao,CA-2,Cliente ausente,S/ 132.92
+R00568,2026-04-05,Callao,CA-3,Cliente ausente,120.43
+R00569,2026-04-05,Lima Centro,LC-1,Entrega tardía,180.80
+R00570,2026-04-05,Lima Centro,LC-3,Pedido equivocado,S/ 498.58
+R00571,2026-04-05,lima este,LE-2,Producto dañado,93.77
+R00572,2026-04-05,Lima Este,LE-3,Entrega tardía,40.20
+R00573,2026-04-05,LIMA NORTE,LN-1,Producto dañado,S/ 493.68
+R00574,2026-04-06,Callao,CA-2,Cliente ausente,63.72
+R00575,2026-04-06,LIMA CENTRO,LC-1,Producto dañado,306.24
+R00576,2026-04-06,Lima Centro,LC-1,Cliente ausente,165.18
+R00577,2026-04-06,Lima Centro,LC-2,Producto dañado,230.24
+R00578,2026-04-06,Lima Centro,LC-2,Entrega tardía,130.73
+R00579,2026-04-06,Lima Centro,LC-3,Pedido equivocado,S/ 186.96
+R00580,2026-04-06,Lima Este,LE-3,Pedido equivocado,207.69
+R00581,2026-04-06,LIMA NORTE,LN-3,Pedido equivocado,177.75
+R00582,2026-04-06,Lima Sur,LS-1,Entrega tardía,183.83
+R00583,2026-04-07, Callao  ,CA-2,Cliente ausente,S/ 89.53
+R00584,2026-04-07,Lima Centro,LC-1,Producto dañado,S/ 481.93
+R00585,2026-04-07,lima centro,LC-2,Pedido equivocado,100.20
+R00586,2026-04-07,Lima Centro,LC-3,Cliente ausente,91.99
+R00587,2026-04-07,Lima Este,LE-3,Entrega tardía,S/ 180.83
+R00588,2026-04-07,lima norte,LN-1,Entrega tardía,171.53
+R00589,2026-04-08,CALLAO,CA-1,Producto dañado,73.79
+R00590,2026-04-08,Callao,CA-2,Producto dañado,88.24
+R00591,2026-04-08,Lima Centro,LC-1,Cliente ausente,363.31
+R00592,2026-04-08,Lima Centro,LC-2,Entrega tardía,S/ 128.26
+R00593,2026-04-08,Lima Norte,LN-2,Pedido equivocado,S/ 437.13
+R00594,2026-04-08,Lima Norte,LN-2,Producto dañado,350.73
+R00595,2026-04-08,Lima Norte,LN-2,Producto dañado,233.40
+R00596,2026-04-08,LIMA NORTE,LN-3,Entrega tardía,S/ 139.53
+R00596,2026-04-08,LIMA NORTE,LN-3,Entrega tardía,S/ 139.53
+R00597,2026-04-09,Lima Centro,LC-1,Producto dañado,122.73
+R00598,2026-04-09,Lima Centro,LC-2,Pedido equivocado,480.10
+R00599,2026-04-09,Lima Centro,LC-2,Entrega tardía,103.60
+R00600,2026-04-09,Lima Centro,LC-3,Producto dañado,161.49
+R00601,2026-04-10,Lima Este,LE-1,Cliente ausente,617.13
+R00602,2026-04-10,Lima Este,LE-1,Producto dañado,S/ 367.03
+R00603,2026-04-10,Lima Este,LE-2,Pedido equivocado,S/ 95.22
+R00604,2026-04-10,Lima Este,LE-2,Producto dañado,183.30
+R00605,2026-04-10,LIMA NORTE,LN-1,Producto dañado,169.74
+R00606,2026-04-10,Lima Norte,LN-1,Entrega tardía,S/ 261.08
+R00607,2026-04-10,lima sur,LS-1,Producto dañado,141.69
+R00608,2026-04-10,Lima Sur,LS-1,Entrega tardía,111.70
+R00609,2026-04-10,Lima Sur,LS-1,Cliente ausente,83.32
+R00610,2026-04-11,Callao,CA-1,Pedido equivocado,335.07
+R00611,2026-04-11,Callao,CA-1,Cliente ausente,20.16
+R00612,2026-04-11,Lima Centro,LC-1,Producto dañado,171.27
+R00613,2026-04-11,Lima Centro,LC-1,Producto dañado,437.02
+R00614,2026-04-11,Lima Centro,LC-2,Pedido equivocado,S/ 452.27
+R00615,2026-04-11,Lima Este,LE-1,Entrega tardía,107.16
+R00616,2026-04-11,Lima Este,LE-1,Entrega tardía,226.58
+R00617,2026-04-11, Lima Este  ,LE-3,Pedido equivocado,91.09
+R00618,2026-04-11,Lima Norte,LN-1,Entrega tardía,S/ 190.99
+R00619,2026-04-11,Lima Norte,LN-2,Producto dañado,S/ 144.00
+R00620,2026-04-11, Lima Norte  ,LN-2,Pedido equivocado,202.05
+R00621,2026-04-11,Lima Norte,LN-3,Producto dañado,422.79
+R00622,2026-04-11, Lima Sur  ,LS-1,Producto dañado,176.51
+R00623,2026-04-11,lima sur,LS-3,Cliente ausente,99.02
+R00624,2026-04-12,CALLAO,CA-3,Entrega tardía,S/ 171.31
+R00625,2026-04-12,LIMA ESTE,LE-1,Producto dañado,276.55
+R00626,2026-04-12,LIMA ESTE,LE-2,Pedido equivocado,270.83
+R00627,2026-04-12,Lima Este,LE-2,Producto dañado,S/ 427.25
+R00628,2026-04-12, Lima Este  ,LE-3,Cliente ausente,485.89
+R00629,2026-04-12,Lima Norte,LN-3,Pedido equivocado,325.49
+R00630,2026-04-13,Callao,CA-1,Cliente ausente,89.37
+R00631,2026-04-13,Callao,CA-3,Producto dañado,178.13
+R00632,2026-04-13,LIMA ESTE,LE-2,Pedido equivocado,S/ 41.03
+R00633,2026-04-13,lima este,LE-3,Cliente ausente,352.47
+R00634,2026-04-13,Lima Este,LE-3,Producto dañado,S/ 127.90
+R00635,2026-04-13,Lima Norte,LN-1,Producto dañado,67.87
+R00636,2026-04-13,lima norte,LN-1,Cliente ausente,S/ 235.63
+R00637,2026-04-13,Lima Sur,LS-2,Pedido equivocado,380.77
+R00638,2026-04-14,Lima Norte,LN-1,Pedido equivocado,S/ 226.65
+R00639,2026-04-14,Lima Norte,LN-1,Producto dañado,S/ 249.70
+R00640,2026-04-14,Lima Norte,LN-2,Cliente ausente,S/ 162.65
+R00641,2026-04-14,Lima Norte,LN-3,Entrega tardía,152.18
+R00642,2026-04-14,Lima Sur,LS-3,Entrega tardía,171.12
+R00643,2026-04-15, Lima Centro  ,LC-3,Producto dañado,88.95
+R00644,2026-04-15,Lima Este,LE-3,Cliente ausente,722.78
+R00645,2026-04-15, Lima Norte  ,LN-2,Producto dañado,259.35
+R00646,2026-04-15,Lima Norte,LN-2,Pedido equivocado,85.59
+R00647,2026-04-16,Callao,CA-2,Pedido equivocado,143.85
+R00648,2026-04-16,Lima Centro,LC-1,Pedido equivocado,316.52
+R00649,2026-04-16,LIMA CENTRO,LC-3,Cliente ausente,120.58
+R00650,2026-04-16,lima este,LE-1,Pedido equivocado,395.67
+R00651,2026-04-16,LIMA ESTE,LE-2,Entrega tardía,214.90
+R00652,2026-04-16,Lima Este,LE-3,Entrega tardía,S/ 220.61
+R00653,2026-04-16,Lima Norte,LN-2,Producto dañado,246.10
+R00654,2026-04-16,lima norte,LN-3,Cliente ausente,194.35
+R00655,2026-04-16,Lima Sur,LS-1,Cliente ausente,S/ 319.62
+R00656,2026-04-16,Lima Sur,LS-2,Producto dañado,176.35
+R00657,2026-04-16,lima sur,LS-2,Producto dañado,153.29
+R00658,2026-04-16,Lima Sur,LS-2,Pedido equivocado,363.36
+R00659,2026-04-16,Lima Sur,LS-3,Entrega tardía,295.06
+R00660,2026-04-16,LIMA SUR,LS-3,Entrega tardía,S/ 217.73
+R00661,2026-04-17,CALLAO,CA-1,Producto dañado,S/ 135.84
+R00662,2026-04-17,Lima Centro,LC-1,Producto dañado,S/ 211.94
+R00663,2026-04-17,Lima Centro,LC-1,Cliente ausente,131.35
+R00664,2026-04-17,Lima Centro,LC-1,Pedido equivocado,260.95
+R00665,2026-04-17,Lima Centro,LC-2,Producto dañado,S/ 295.86
+R00666,2026-04-17,Lima Centro,LC-3,Entrega tardía,141.08
+R00667,2026-04-17,Lima Este,LE-1,Entrega tardía,575.66
+R00668,2026-04-17, Lima Este  ,LE-3,Pedido equivocado,S/ 102.14
+R00669,2026-04-17,Lima Norte,LN-1,Entrega tardía,205.14
+R00670,2026-04-17, Lima Sur  ,LS-1,Pedido equivocado,441.66
+R00671,2026-04-17,Lima Sur,LS-3,Entrega tardía,172.99
+R00672,2026-04-18,callao,CA-1,Producto dañado,117.80
+R00673,2026-04-18,Callao,CA-1,Producto dañado,52.80
+R00674,2026-04-18,Callao,CA-3,Pedido equivocado,193.08
+R00675,2026-04-18,Lima Centro,LC-1,Cliente ausente,215.08
+R00676,2026-04-18,Lima Centro,LC-2,Cliente ausente,101.99
+R00677,2026-04-18,Lima Este,LE-3,Entrega tardía,359.96
+R00678,2026-04-18,LIMA SUR,LS-2,Producto dañado,S/ 218.72
+R00679,2026-04-19,Callao,CA-1,Producto dañado,319.98
+R00680,2026-04-19,callao,CA-2,Pedido equivocado,121.66
+R00681,2026-04-19,LIMA ESTE,LE-1,Entrega tardía,S/ 225.00
+R00682,2026-04-19,Lima Este,LE-2,Cliente ausente,135.02
+R00683,2026-04-19,Lima Este,LE-2,Producto dañado,206.24
+R00684,2026-04-19,LIMA ESTE,LE-2,Pedido equivocado,S/ 486.53
+R00685,2026-04-19,Lima Sur,LS-2,Pedido equivocado,146.20
+R00686,2026-04-19,Lima Sur,LS-3,Cliente ausente,111.85
+R00687,2026-04-20,CALLAO,CA-3,Cliente ausente,S/ 231.15
+R00688,2026-04-20,callao,CA-3,Pedido equivocado,S/ 272.25
+R00689,2026-04-20,Lima Centro,LC-2,Pedido equivocado,613.12
+R00690,2026-04-20,Lima Norte,LN-3,Producto dañado,S/ 251.05
+R00691,2026-04-20,lima sur,LS-1,Entrega tardía,S/ 107.67
+R00692,2026-04-20,Lima Sur,LS-2,Pedido equivocado,S/ 110.56
+R00693,2026-04-21,Lima Centro,LC-2,Producto dañado,167.00
+R00694,2026-04-21,Lima Centro,LC-3,Producto dañado,103.17
+R00695,2026-04-21,LIMA ESTE,LE-1,Cliente ausente,150.30
+R00696,2026-04-21,Lima Este,LE-2,Cliente ausente,255.41
+R00697,2026-04-21,LIMA ESTE,LE-2,Cliente ausente,221.93
+R00698,2026-04-21,LIMA ESTE,LE-3,Entrega tardía,699.90
+R00699,2026-04-21,Lima Norte,LN-1,Entrega tardía,251.88
+R00700,2026-04-21,Lima Sur,LS-2,Pedido equivocado,146.85
+R00701,2026-04-21,Lima Sur,LS-3,Producto dañado,99.59
+R00702,2026-04-22,Callao,CA-2,Cliente ausente,S/ 247.26
+R00703,2026-04-22,Lima Centro,LC-1,Pedido equivocado,97.79
+R00704,2026-04-22,Lima Este,LE-3,Producto dañado,87.73
+R00705,2026-04-23,LIMA CENTRO,LC-1,Producto dañado,347.81
+R00706,2026-04-23,LIMA ESTE,LE-1,Entrega tardía,130.29
+R00707,2026-04-24,Callao,CA-3,Pedido equivocado,S/ 609.26
+R00708,2026-04-24, Lima Centro  ,LC-2,Pedido equivocado,144.82
+R00709,2026-04-24,LIMA ESTE,LE-2,Pedido equivocado,S/ 86.77
+R00710,2026-04-24,Lima Norte,LN-1,Pedido equivocado,S/ 361.46
+R00711,2026-04-24,Lima Norte,LN-3,Pedido equivocado,S/ 406.25
+R00712,2026-04-25,Lima Centro,LC-2,Producto dañado,150.81
+R00713,2026-04-25,Lima Centro,LC-3,Pedido equivocado,S/ 256.53
+R00714,2026-04-25,Lima Norte,LN-1,Pedido equivocado,S/ 162.81
+R00715,2026-04-25,LIMA NORTE,LN-1,Entrega tardía,162.65
+R00716,2026-04-25,LIMA NORTE,LN-3,Cliente ausente,200.68
+R00717,2026-04-25,Lima Sur,LS-1,Cliente ausente,145.32
+R00718,2026-04-25,Lima Sur,LS-1,Producto dañado,153.03
+R00719,2026-04-25,Lima Sur,LS-2,Pedido equivocado,88.83
+R00720,2026-04-26,Callao,CA-1,Pedido equivocado,124.38
+R00721,2026-04-26,CALLAO,CA-2,Cliente ausente,314.77
+R00722,2026-04-26,Lima Centro,LC-2,Entrega tardía,S/ 190.72
+R00723,2026-04-26,Lima Este,LE-2,Producto dañado,700.77
+R00724,2026-04-26,Lima Este,LE-3,Pedido equivocado,S/ 366.78
+R00725,2026-04-26,Lima Norte,LN-1,Cliente ausente,S/ 230.62
+R00726,2026-04-26,LIMA NORTE,LN-1,Producto dañado,199.33
+R00727,2026-04-26,Lima Sur,LS-1,Cliente ausente,S/ 213.61
+R00728,2026-04-27,Callao,CA-2,Producto dañado,105.46
+R00729,2026-04-27,Callao,CA-3,Cliente ausente,133.13
+R00730,2026-04-27,Lima Sur,LS-1,Pedido equivocado,485.53
+R00731,2026-04-27,Lima Sur,LS-2,Pedido equivocado,61.16
+R00732,2026-04-27,Lima Sur,LS-3,Entrega tardía,154.33
+R00733,2026-04-27,Lima Sur,LS-3,Producto dañado,131.03
+R00734,2026-04-28,Callao,CA-1,Entrega tardía,297.93
+R00735,2026-04-28,callao,CA-2,Cliente ausente,634.54
+R00736,2026-04-28,LIMA CENTRO,LC-2,Producto dañado,42.54
+R00737,2026-04-28,LIMA ESTE,LE-2,Entrega tardía,S/ 341.45
+R00738,2026-04-28,Lima Este,LE-3,Producto dañado,S/ 127.05
+R00739,2026-04-28, Lima Norte  ,LN-1,Producto dañado,S/ 224.54
+R00740,2026-04-28,Lima Norte,LN-1,Cliente ausente,243.69
+R00741,2026-04-28,LIMA SUR,LS-2,Producto dañado,S/ 120.42
+R00742,2026-05-01,CALLAO,CA-1,Pedido equivocado,S/ 93.08
+R00743,2026-05-01, Callao  ,CA-2,Pedido equivocado,168.49
+R00744,2026-05-01,Lima Centro,LC-2,Cliente ausente,345.92
+R00745,2026-05-01,Lima Centro,LC-3,Entrega tardía,185.55
+R00746,2026-05-01,Lima Norte,LN-2,Cliente ausente,496.58
+R00747,2026-05-01,Lima Norte,LN-2,Producto dañado,213.26
+R00748,2026-05-01,Lima Sur,LS-3,Pedido equivocado,112.37
+R00749,2026-05-02, Callao  ,CA-2,Producto dañado,S/ 243.86
+R00750,2026-05-02,Callao,CA-3,Pedido equivocado,117.30
+R00751,2026-05-02,Callao,CA-3,Cliente ausente,144.82
+R00752,2026-05-02, Lima Este  ,LE-3,Pedido equivocado,S/ 192.32
+R00753,2026-05-02,Lima Este,LE-3,Producto dañado,268.70
+R00754,2026-05-02,Lima Norte,LN-3,Producto dañado,394.57
+R00755,2026-05-02,Lima Sur,LS-1,Pedido equivocado,144.63
+R00756,2026-05-03,Lima Este,LE-2,Pedido equivocado,59.44
+R00757,2026-05-03,Lima Norte,LN-3,Entrega tardía,211.54
+R00758,2026-05-04,Callao,CA-2,Entrega tardía,S/ 94.77
+R00759,2026-05-04,Callao,CA-3,Pedido equivocado,153.20
+R00760,2026-05-04,LIMA CENTRO,LC-3,Cliente ausente,229.94
+R00761,2026-05-04,Lima Este,LE-1,Cliente ausente,40.22
+R00762,2026-05-04,Lima Sur,LS-1,Producto dañado,S/ 144.28
+R00763,2026-05-04,Lima Sur,LS-1,Cliente ausente,368.63
+R00764,2026-05-04,Lima Sur,LS-3,Pedido equivocado,425.18
+R00765,2026-05-05, Callao  ,CA-1,Entrega tardía,287.49
+R00766,2026-05-05,Callao,CA-1,Producto dañado,S/ 588.90
+R00767,2026-05-05, Callao  ,CA-3,Pedido equivocado,78.68
+R00768,2026-05-05,Lima Norte,LN-2,Producto dañado,192.18
+R00769,2026-05-05,Lima Norte,LN-3,Cliente ausente,S/ 92.55
+R00770,2026-05-05,lima sur,LS-1,Pedido equivocado,76.84
+R00771,2026-05-05,Lima Sur,LS-3,Cliente ausente,223.27
+R00772,2026-05-06,CALLAO,CA-3,Entrega tardía,206.05
+R00773,2026-05-06,Lima Centro,LC-1,Entrega tardía,S/ 112.55
+R00774,2026-05-06,Lima Centro,LC-2,Pedido equivocado,239.30
+R00775,2026-05-06,Lima Este,LE-2,Producto dañado,114.89
+R00776,2026-05-06,Lima Este,LE-2,Pedido equivocado,196.77
+R00777,2026-05-06,Lima Norte,LN-1,Pedido equivocado,S/ 195.28
+R00778,2026-05-06,Lima Norte,LN-2,Producto dañado,96.68
+R00779,2026-05-06,lima norte,LN-2,Entrega tardía,119.23
+R00780,2026-05-06,Lima Norte,LN-2,Producto dañado,102.31
+R00781,2026-05-06,lima sur,LS-1,Producto dañado,S/ 181.72
+R00782,2026-05-07,Callao,CA-1,Producto dañado,123.93
+R00783,2026-05-07,Callao,CA-1,Producto dañado,276.09
+R00784,2026-05-07,CALLAO,CA-2,Pedido equivocado,388.34
+R00785,2026-05-07,Lima Centro,LC-1,Pedido equivocado,214.98
+R00786,2026-05-07,Lima Centro,LC-1,Entrega tardía,S/ 156.68
+R00787,2026-05-07,Lima Centro,LC-3,Cliente ausente,274.81
+R00788,2026-05-07,Lima Centro,LC-3,Producto dañado,444.85
+R00789,2026-05-07,Lima Este,LE-1,Producto dañado,292.84
+R00790,2026-05-07,Lima Norte,LN-2,Producto dañado,428.12
+R00791,2026-05-08,Callao,CA-1,Cliente ausente,106.41
+R00792,2026-05-08,Callao,CA-2,Entrega tardía,37.58
+R00793,2026-05-08,Lima Este,LE-1,Cliente ausente,297.92
+R00794,2026-05-08, Lima Este  ,LE-2,Cliente ausente,118.78
+R00795,2026-05-08,Lima Sur,LS-1,Entrega tardía,S/ 90.55
+R00796,2026-05-08,Lima Sur,LS-1,Cliente ausente,S/ 242.74
+R00797,2026-05-09,Callao,CA-1,Cliente ausente,487.59
+R00798,2026-05-09,Callao,CA-1,Producto dañado,S/ 295.86
+R00799,2026-05-09, Callao  ,CA-1,Cliente ausente,S/ 234.09
+R00800,2026-05-09,callao,CA-2,Entrega tardía,242.12
+R00801,2026-05-09,Lima Este,LE-2,Producto dañado,S/ 95.07
+R00802,2026-05-09,Lima Este,LE-2,Pedido equivocado,203.84
+R00803,2026-05-09,LIMA ESTE,LE-3,Cliente ausente,164.79
+R00804,2026-05-09,Lima Norte,LN-2,Pedido equivocado,S/ 210.64
+R00805,2026-05-09,lima sur,LS-1,Entrega tardía,483.91
+R00806,2026-05-09, Lima Sur  ,LS-3,Entrega tardía,142.47
+R00807,2026-05-10,Callao,CA-3,Cliente ausente,S/ 196.69
+R00808,2026-05-10,Callao,CA-3,Pedido equivocado,141.77
+R00809,2026-05-10,Lima Centro,LC-3,Producto dañado,151.81
+R00810,2026-05-10,Lima Este,LE-3,Pedido equivocado,S/ 388.74
+R00811,2026-05-10, Lima Norte  ,LN-1,Entrega tardía,425.26
+R00812,2026-05-10,Lima Sur,LS-2,Entrega tardía,S/ 344.11
+R00813,2026-05-11,Callao,CA-1,Entrega tardía,135.64
+R00814,2026-05-11,Lima Centro,LC-3,Entrega tardía,275.12
+R00815,2026-05-11,Lima Este,LE-1,Producto dañado,137.96
+R00816,2026-05-11,Lima Este,LE-2,Cliente ausente,S/ 119.37
+R00817,2026-05-11,Lima Este,LE-3,Producto dañado,321.69
+R00818,2026-05-12,Lima Centro,LC-2,Cliente ausente,120.17
+R00819,2026-05-12,Lima Centro,LC-3,Entrega tardía,142.39
+R00820,2026-05-12,Lima Este,LE-1,Entrega tardía,S/ 435.97
+R00821,2026-05-12,lima este,LE-2,Pedido equivocado,S/ 250.31
+R00822,2026-05-12, Lima Este  ,LE-2,Producto dañado,363.39
+R00823,2026-05-12,Lima Norte,LN-3,Producto dañado,S/ 176.31
+R00824,2026-05-12,Lima Sur,LS-1,Entrega tardía,125.33
+R00825,2026-05-12,Lima Sur,LS-2,Pedido equivocado,176.99
+R00826,2026-05-12,Lima Sur,LS-2,Pedido equivocado,170.98
+R00827,2026-05-12,Lima Sur,LS-2,Producto dañado,236.84
+R00828,2026-05-13, Callao  ,CA-3,Entrega tardía,127.63
+R00829,2026-05-13,LIMA CENTRO,LC-2,Cliente ausente,296.63
+R00830,2026-05-13,Lima Centro,LC-2,Pedido equivocado,139.18
+R00831,2026-05-13,Lima Centro,LC-3,Pedido equivocado,522.99
+R00832,2026-05-13,Lima Este,LE-3,Entrega tardía,139.23
+R00833,2026-05-13,Lima Este,LE-3,Pedido equivocado,231.42
+R00834,2026-05-13,LIMA SUR,LS-3,Cliente ausente,137.94
+R00835,2026-05-14,CALLAO,CA-2,Producto dañado,112.79
+R00836,2026-05-14,lima este,LE-1,Cliente ausente,399.63
+R00837,2026-05-14,Lima Este,LE-3,Cliente ausente,97.29
+R00838,2026-05-14,lima este,LE-3,Pedido equivocado,S/ 129.52
+R00839,2026-05-14,Lima Este,LE-3,Pedido equivocado,115.19
+R00840,2026-05-15,Lima Norte,LN-1,Pedido equivocado,108.43
+R00841,2026-05-15,Lima Norte,LN-3,Producto dañado,78.31
+R00842,2026-05-15,Lima Sur,LS-2,Entrega tardía,S/ 146.27
+R00843,2026-05-15,Lima Sur,LS-2,Entrega tardía,112.25
+R00844,2026-05-15,Lima Sur,LS-3,Pedido equivocado,394.08
+R00845,2026-05-15, Lima Sur  ,LS-3,Cliente ausente,403.87
+R00846,2026-05-16,lima centro,LC-1,Pedido equivocado,82.95
+R00847,2026-05-16,Lima Este,LE-1,Pedido equivocado,275.26
+R00848,2026-05-17,Lima Sur,LS-2,Producto dañado,160.92
+R00849,2026-05-18, Lima Norte  ,LN-3,Producto dañado,97.06
+R00850,2026-05-18,Lima Sur,LS-1,Pedido equivocado,180.00
+R00851,2026-05-18,Lima Sur,LS-1,Entrega tardía,148.44
+R00852,2026-05-18,Lima Sur,LS-1,Producto dañado,262.54
+R00853,2026-05-18,Lima Sur,LS-3,Producto dañado,169.46
+R00854,2026-05-19,callao,CA-1,Pedido equivocado,98.81
+R00855,2026-05-19,Callao,CA-2,Producto dañado,356.54
+R00856,2026-05-19,LIMA ESTE,LE-2,Producto dañado,93.05
+R00857,2026-05-19,Lima Norte,LN-3,Producto dañado,580.99
+R00858,2026-05-19,Lima Sur,LS-1,Entrega tardía,S/ 200.30
+R00859,2026-05-19, Lima Sur  ,LS-2,Entrega tardía,135.69
+R00860,2026-05-20,Callao,CA-3,Pedido equivocado,235.56
+R00861,2026-05-20,Lima Centro,LC-2,Producto dañado,S/ 111.26
+R00862,2026-05-20,Lima Centro,LC-3,Producto dañado,S/ 52.17
+R00863,2026-05-20, Lima Este  ,LE-3,Entrega tardía,149.51
+R00864,2026-05-20,LIMA NORTE,LN-3,Pedido equivocado,177.02
+R00865,2026-05-20,Lima Sur,LS-1,Producto dañado,262.36
+R00865,2026-05-20,Lima Sur,LS-1,Producto dañado,262.36
+R00866,2026-05-21,callao,CA-1,Cliente ausente,S/ 97.64
+R00867,2026-05-21,Lima Centro,LC-2,Entrega tardía,398.68
+R00868,2026-05-21,Lima Este,LE-1,Pedido equivocado,218.35
+R00869,2026-05-21,Lima Este,LE-1,Entrega tardía,486.24
+R00870,2026-05-21,LIMA ESTE,LE-3,Pedido equivocado,125.26
+R00871,2026-05-21,lima norte,LN-1,Pedido equivocado,506.86
+R00872,2026-05-21,LIMA NORTE,LN-3,Producto dañado,S/ 292.64
+R00873,2026-05-21,Lima Sur,LS-1,Producto dañado,142.27
+R00874,2026-05-22,Callao,CA-2,Pedido equivocado,202.80
+R00875,2026-05-22,Callao,CA-2,Producto dañado,S/ 284.37
+R00876,2026-05-22, Callao  ,CA-3,Producto dañado,S/ 112.04
+R00877,2026-05-22,Lima Este,LE-2,Pedido equivocado,165.14
+R00878,2026-05-22,Lima Norte,LN-2,Pedido equivocado,375.34
+R00879,2026-05-22, Lima Sur  ,LS-2,Pedido equivocado,493.59
+R00880,2026-05-22,Lima Sur,LS-3,Entrega tardía,662.59
+R00881,2026-05-23,Callao,CA-2,Entrega tardía,126.37
+R00882,2026-05-23,Callao,CA-2,Entrega tardía,112.48
+R00883,2026-05-23,LIMA CENTRO,LC-2,Producto dañado,S/ 229.73
+R00884,2026-05-23,lima este,LE-1,Pedido equivocado,95.17
+R00885,2026-05-23,Lima Norte,LN-3,Producto dañado,S/ 169.50
+R00886,2026-05-23,lima sur,LS-2,Producto dañado,S/ 169.38
+R00887,2026-05-23, Lima Sur  ,LS-3,Cliente ausente,S/ 325.79
+R00887,2026-05-23, Lima Sur  ,LS-3,Cliente ausente,S/ 325.79
+R00888,2026-05-23,LIMA SUR,LS-3,Entrega tardía,305.69
+R00889,2026-05-23,Lima Sur,LS-3,Pedido equivocado,135.34
+R00890,2026-05-24,CALLAO,CA-1,Pedido equivocado,216.66
+R00891,2026-05-24,Lima Este,LE-2,Pedido equivocado,85.30
+R00892,2026-05-24,Lima Este,LE-3,Pedido equivocado,218.47
+R00893,2026-05-24,Lima Norte,LN-1,Cliente ausente,S/ 368.97
+R00894,2026-05-24,Lima Norte,LN-3,Producto dañado,S/ 173.21
+R00895,2026-05-24,Lima Norte,LN-3,Producto dañado,362.51
+R00896,2026-05-25,Callao,CA-1,Producto dañado,243.07
+R00897,2026-05-25,Lima Centro,LC-1,Pedido equivocado,95.36
+R00898,2026-05-25,Lima Este,LE-1,Producto dañado,78.12
+R00899,2026-05-25,Lima Este,LE-1,Pedido equivocado,166.35
+R00900,2026-05-25,Lima Este,LE-3,Entrega tardía,233.56
+R00901,2026-05-25,Lima Norte,LN-3,Entrega tardía,243.59
+R00902,2026-05-25,Lima Sur,LS-2,Cliente ausente,371.49
+R00903,2026-05-25,Lima Sur,LS-3,Producto dañado,530.79
+R00904,2026-05-26,Callao,CA-1,Producto dañado,84.59
+R00905,2026-05-26,Lima Centro,LC-1,Cliente ausente,146.34
+R00906,2026-05-26, Lima Este  ,LE-1,Entrega tardía,148.99
+R00907,2026-05-26,Lima Este,LE-2,Entrega tardía,74.58
+R00908,2026-05-26,Lima Norte,LN-1,Pedido equivocado,S/ 190.51
+R00909,2026-05-26,Lima Norte,LN-2,Pedido equivocado,S/ 571.68
+R00910,2026-05-26,Lima Sur,LS-2,Producto dañado,192.57
+R00911,2026-05-27,Callao,CA-2,Producto dañado,97.55
+R00912,2026-05-27,lima centro,LC-2,Pedido equivocado,750.38
+R00913,2026-05-27,Lima Este,LE-1,Pedido equivocado,301.41
+R00914,2026-05-27,Lima Sur,LS-2,Pedido equivocado,157.49
+R00915,2026-05-27,Lima Sur,LS-2,Producto dañado,138.52
+R00916,2026-05-28,Callao,CA-2,Producto dañado,114.37
+R00917,2026-05-28,Lima Centro,LC-1,Cliente ausente,S/ 64.93
+R00918,2026-05-28,Lima Centro,LC-3,Cliente ausente,330.61
+R00919,2026-05-28,Lima Centro,LC-3,Producto dañado,S/ 537.83
+R00920,2026-05-28,Lima Este,LE-1,Producto dañado,S/ 79.51
+R00920,2026-05-28,Lima Este,LE-1,Producto dañado,S/ 79.51
+R00921,2026-05-28,Lima Este,LE-2,Producto dañado,S/ 167.96
+R00922,2026-05-28,Lima Este,LE-2,Producto dañado,186.20
+R00923,2026-05-28,Lima Norte,LN-3,Producto dañado,S/ 56.99
+R00924,2026-05-28,Lima Sur,LS-2,Producto dañado,S/ 255.03
+R00925,2026-06-01,Lima Centro,LC-1,Entrega tardía,204.03
+R00926,2026-06-01,LIMA CENTRO,LC-1,Producto dañado,152.22
+R00927,2026-06-01,Lima Centro,LC-3,Cliente ausente,S/ 121.92
+R00928,2026-06-01,Lima Centro,LC-3,Entrega tardía,155.67
+R00929,2026-06-01,Lima Este,LE-2,Cliente ausente,671.70
+R00930,2026-06-01,Lima Este,LE-3,Cliente ausente,212.39
+R00931,2026-06-01,Lima Sur,LS-2,Cliente ausente,108.59
+R00932,2026-06-01,Lima Sur,LS-3,Pedido equivocado,S/ 131.22
+R00933,2026-06-02, Lima Centro  ,LC-1,Pedido equivocado,S/ 126.83
+R00934,2026-06-02,Lima Centro,LC-2,Pedido equivocado,292.17
+R00935,2026-06-02, Lima Centro  ,LC-3,Pedido equivocado,202.15
+R00936,2026-06-02,Lima Este,LE-1,Producto dañado,129.82
+R00937,2026-06-02,Lima Este,LE-3,Cliente ausente,313.90
+R00938,2026-06-02,Lima Este,LE-3,Producto dañado,310.96
+R00939,2026-06-02,Lima Sur,LS-1,Cliente ausente,156.42
+R00940,2026-06-03,Callao,CA-3,Pedido equivocado,S/ 99.77
+R00941,2026-06-03,Callao,CA-3,Producto dañado,96.08
+R00942,2026-06-03,Lima Este,LE-1,Cliente ausente,S/ 191.89
+R00943,2026-06-03,Lima Norte,LN-1,Producto dañado,59.89
+R00944,2026-06-03,Lima Norte,LN-3,Producto dañado,S/ 119.54
+R00945,2026-06-04,Callao,CA-2,Cliente ausente,S/ 389.38
+R00946,2026-06-04, Callao  ,CA-3,Entrega tardía,287.20
+R00947,2026-06-04, Lima Este  ,LE-1,Entrega tardía,464.42
+R00948,2026-06-04,Lima Este,LE-1,Cliente ausente,89.29
+R00949,2026-06-04,Lima Este,LE-3,Entrega tardía,71.37
+R00950,2026-06-04,Lima Norte,LN-1,Entrega tardía,246.93
+R00951,2026-06-04,Lima Norte,LN-2,Pedido equivocado,S/ 341.89
+R00952,2026-06-04,lima sur,LS-1,Producto dañado,93.59
+R00953,2026-06-04, Lima Sur  ,LS-2,Producto dañado,163.19
+R00954,2026-06-05,Callao,CA-2,Producto dañado,S/ 311.25
+R00955,2026-06-05,callao,CA-3,Producto dañado,272.07
+R00956,2026-06-05,Lima Centro,LC-3,Pedido equivocado,S/ 298.73
+R00957,2026-06-05,Lima Este,LE-3,Entrega tardía,86.10
+R00958,2026-06-05,Lima Norte,LN-2,Producto dañado,116.05
+R00959,2026-06-05,LIMA NORTE,LN-2,Producto dañado,S/ 165.43
+R00960,2026-06-05,Lima Norte,LN-3,Cliente ausente,S/ 207.58
+R00961,2026-06-05,Lima Sur,LS-2,Producto dañado,133.21
+R00962,2026-06-06,Callao,CA-2,Producto dañado,289.49
+R00963,2026-06-06,Lima Centro,LC-2,Producto dañado,453.14
+R00964,2026-06-06,LIMA ESTE,LE-1,Producto dañado,S/ 206.96
+R00965,2026-06-07, Callao  ,CA-3,Cliente ausente,S/ 247.78
+R00966,2026-06-07,Lima Centro,LC-1,Producto dañado,S/ 239.50
+R00967,2026-06-07,LIMA CENTRO,LC-3,Producto dañado,583.74
+R00968,2026-06-07,Lima Centro,LC-3,Pedido equivocado,321.00
+R00969,2026-06-07, Lima Centro  ,LC-3,Entrega tardía,165.36
+R00970,2026-06-07,Lima Este,LE-1,Pedido equivocado,S/ 140.82
+R00971,2026-06-07,Lima Norte,LN-2,Entrega tardía,84.27
+R00972,2026-06-07,lima norte,LN-3,Pedido equivocado,163.61
+R00973,2026-06-07,Lima Sur,LS-1,Producto dañado,121.04
+R00974,2026-06-07,lima sur,LS-2,Pedido equivocado,S/ 104.30
+R00975,2026-06-07,Lima Sur,LS-2,Pedido equivocado,280.26
+R00976,2026-06-08,Callao,CA-3,Pedido equivocado,70.01
+R00977,2026-06-08,Lima Centro,LC-1,Producto dañado,670.94
+R00978,2026-06-08,Lima Centro,LC-2,Pedido equivocado,412.63
+R00979,2026-06-08,Lima Norte,LN-2,Producto dañado,689.53
+R00980,2026-06-08,Lima Sur,LS-1,Producto dañado,155.19
+R00981,2026-06-08,Lima Sur,LS-3,Cliente ausente,248.37
+R00981,2026-06-08,Lima Sur,LS-3,Cliente ausente,248.37
+R00982,2026-06-09,Callao,CA-1,Entrega tardía,221.36
+R00983,2026-06-09,lima centro,LC-1,Cliente ausente,S/ 857.78
+R00984,2026-06-09,Lima Centro,LC-3,Cliente ausente,174.77
+R00985,2026-06-09,Lima Centro,LC-3,Producto dañado,128.75
+R00986,2026-06-09,Lima Este,LE-1,Pedido equivocado,S/ 102.04
+R00987,2026-06-09, Lima Este  ,LE-1,Pedido equivocado,267.65
+R00988,2026-06-09,lima este,LE-2,Entrega tardía,102.35
+R00989,2026-06-09,Lima Norte,LN-1,Cliente ausente,S/ 111.96
+R00990,2026-06-09,Lima Sur,LS-1,Pedido equivocado,221.33
+R00991,2026-06-09,Lima Sur,LS-2,Producto dañado,S/ 206.04
+R00992,2026-06-09,Lima Sur,LS-3,Pedido equivocado,135.11
+R00993,2026-06-10,Callao,CA-1,Entrega tardía,480.40
+R00994,2026-06-10,callao,CA-2,Producto dañado,107.30
+R00995,2026-06-10,Lima Centro,LC-2,Producto dañado,259.44
+R00996,2026-06-10,lima centro,LC-2,Producto dañado,S/ 273.99
+R00997,2026-06-10, Lima Centro  ,LC-3,Cliente ausente,254.87
+R00998,2026-06-10,Lima Este,LE-1,Producto dañado,S/ 173.05
+R00999,2026-06-10,Lima Este,LE-2,Pedido equivocado,236.61
+R01000,2026-06-10, Lima Este  ,LE-3,Producto dañado,51.95
+R01001,2026-06-10,Lima Norte,LN-1,Pedido equivocado,243.51
+R01002,2026-06-10,Lima Norte,LN-3,Cliente ausente,128.60
+R01003,2026-06-10,LIMA SUR,LS-1,Producto dañado,131.97
+R01004,2026-06-10,Lima Sur,LS-2,Entrega tardía,227.62
+R01005,2026-06-10,lima sur,LS-3,Cliente ausente,534.17
+R01006,2026-06-11,callao,CA-1,Pedido equivocado,219.24
+R01007,2026-06-11,Lima Este,LE-3,Producto dañado,255.61
+R01008,2026-06-11,Lima Este,LE-3,Entrega tardía,S/ 67.40
+R01009,2026-06-11,Lima Norte,LN-2,Pedido equivocado,253.69
+R01010,2026-06-11,lima norte,LN-2,Producto dañado,S/ 252.83
+R01011,2026-06-12,Callao,CA-2,Entrega tardía,926.00
+R01011,2026-06-12,Callao,CA-2,Entrega tardía,926.00
+R01012,2026-06-12,Callao,CA-2,Producto dañado,305.61
+R01013,2026-06-12,Callao,CA-3,Cliente ausente,164.84
+R01014,2026-06-12, Lima Este  ,LE-2,Pedido equivocado,60.12
+R01015,2026-06-12,Lima Norte,LN-1,Pedido equivocado,S/ 109.10
+R01016,2026-06-12,Lima Sur,LS-2,Pedido equivocado,38.96
+R01017,2026-06-13,Lima Centro,LC-1,Producto dañado,209.35
+R01018,2026-06-13,Lima Este,LE-2,Pedido equivocado,228.65
+R01019,2026-06-13,Lima Este,LE-2,Entrega tardía,S/ 176.33
+R01020,2026-06-13, Lima Norte  ,LN-2,Cliente ausente,324.60
+R01021,2026-06-13,Lima Norte,LN-3,Producto dañado,77.29
+R01022,2026-06-13, Lima Sur  ,LS-1,Cliente ausente,223.62
+R01022,2026-06-13, Lima Sur  ,LS-1,Cliente ausente,223.62
+R01023,2026-06-13,Lima Sur,LS-2,Pedido equivocado,37.35
+R01024,2026-06-14,LIMA CENTRO,LC-3,Entrega tardía,S/ 515.44
+R01025,2026-06-14,Lima Este,LE-1,Entrega tardía,243.53
+R01026,2026-06-14,Lima Sur,LS-3,Producto dañado,S/ 253.81
+R01027,2026-06-15,Callao,CA-1,Cliente ausente,200.73
+R01028,2026-06-15,Lima Centro,LC-3,Cliente ausente,219.05
+R01029,2026-06-15,Lima Norte,LN-1,Producto dañado,S/ 80.86
+R01030,2026-06-15, Lima Norte  ,LN-3,Entrega tardía,277.36
+R01031,2026-06-16, Callao  ,CA-1,Entrega tardía,734.47
+R01032,2026-06-16,CALLAO,CA-2,Pedido equivocado,S/ 131.42
+R01032,2026-06-16,CALLAO,CA-2,Pedido equivocado,S/ 131.42
+R01033,2026-06-16,LIMA CENTRO,LC-2,Producto dañado,1466.93
+R01034,2026-06-16,lima centro,LC-3,Pedido equivocado,S/ 629.43
+R01035,2026-06-16,Lima Centro,LC-3,Entrega tardía,S/ 308.07
+R01036,2026-06-16,Lima Este,LE-1,Producto dañado,186.50
+R01037,2026-06-16,Lima Este,LE-3,Pedido equivocado,S/ 178.39
+R01038,2026-06-16,Lima Norte,LN-2,Pedido equivocado,158.28
+R01039,2026-06-17,LIMA CENTRO,LC-2,Entrega tardía,136.83
+R01040,2026-06-17,Lima Este,LE-3,Pedido equivocado,S/ 65.96
+R01041,2026-06-17,LIMA ESTE,LE-3,Pedido equivocado,166.53
+R01042,2026-06-17,Lima Norte,LN-2,Entrega tardía,S/ 555.15
+R01043,2026-06-18,Lima Centro,LC-3,Producto dañado,188.96
+R01044,2026-06-18,Lima Este,LE-1,Cliente ausente,166.44
+R01045,2026-06-18,Lima Este,LE-1,Pedido equivocado,210.69
+R01046,2026-06-18,Lima Este,LE-3,Entrega tardía,77.25
+R01047,2026-06-18,Lima Sur,LS-1,Producto dañado,187.46
+R01048,2026-06-18,Lima Sur,LS-2,Cliente ausente,120.13
+R01049,2026-06-19,Callao,CA-3,Pedido equivocado,190.32
+R01050,2026-06-19,LIMA NORTE,LN-3,Producto dañado,129.79
+R01051,2026-06-19, Lima Sur  ,LS-1,Pedido equivocado,S/ 635.39
+R01052,2026-06-19,Lima Sur,LS-3,Pedido equivocado,S/ 177.74
+R01053,2026-06-20,callao,CA-2,Producto dañado,231.39
+R01054,2026-06-20,CALLAO,CA-3,Pedido equivocado,120.06
+R01055,2026-06-20,Lima Este,LE-3,Pedido equivocado,237.87
+R01056,2026-06-20,LIMA SUR,LS-1,Cliente ausente,257.28
+R01057,2026-06-20,Lima Sur,LS-2,Entrega tardía,S/ 169.89
+R01058,2026-06-20,Lima Sur,LS-3,Pedido equivocado,178.78
+R01059,2026-06-21, Callao  ,CA-2,Producto dañado,165.62
+R01060,2026-06-21,Lima Centro,LC-2,Entrega tardía,215.00
+R01061,2026-06-21,Lima Norte,LN-2,Pedido equivocado,S/ 278.16
+R01062,2026-06-21,lima sur,LS-1,Entrega tardía,233.14
+R01063,2026-06-22,CALLAO,CA-2,Pedido equivocado,430.62
+R01064,2026-06-22,Callao,CA-2,Producto dañado,469.76
+R01065,2026-06-22,LIMA CENTRO,LC-1,Cliente ausente,S/ 162.47
+R01066,2026-06-22,LIMA CENTRO,LC-3,Producto dañado,101.97
+R01067,2026-06-22,Lima Centro,LC-3,Producto dañado,S/ 138.13
+R01068,2026-06-22,Lima Este,LE-1,Pedido equivocado,S/ 317.63
+R01069,2026-06-22,Lima Este,LE-2,Producto dañado,175.17
+R01070,2026-06-22,Lima Norte,LN-1,Producto dañado,178.67
+R01071,2026-06-22,lima norte,LN-2,Producto dañado,204.65
+R01072,2026-06-22,LIMA NORTE,LN-2,Pedido equivocado,315.18
+R01073,2026-06-23,CALLAO,CA-1,Pedido equivocado,80.05
+R01074,2026-06-23,lima centro,LC-1,Pedido equivocado,126.81
+R01075,2026-06-23,Lima Centro,LC-1,Producto dañado,227.65
+R01076,2026-06-23,Lima Centro,LC-1,Cliente ausente,231.87
+R01077,2026-06-23,Lima Norte,LN-1,Producto dañado,177.98
+R01078,2026-06-23,LIMA NORTE,LN-3,Producto dañado,S/ 137.95
+R01079,2026-06-23, Lima Norte  ,LN-3,Entrega tardía,S/ 571.59
+R01079,2026-06-23, Lima Norte  ,LN-3,Entrega tardía,S/ 571.59
+R01080,2026-06-23,LIMA NORTE,LN-3,Cliente ausente,612.81
+R01081,2026-06-23,Lima Sur,LS-3,Producto dañado,282.67
+R01082,2026-06-24,Callao,CA-2,Entrega tardía,S/ 211.47
+R01083,2026-06-24,Callao,CA-2,Pedido equivocado,76.21
+R01084,2026-06-24,callao,CA-3,Entrega tardía,S/ 324.95
+R01085,2026-06-24,Lima Centro,LC-3,Producto dañado,S/ 169.42
+R01086,2026-06-24,Lima Norte,LN-1,Producto dañado,S/ 69.39
+R01087,2026-06-24,Lima Sur,LS-3,Cliente ausente,261.03
+R01088,2026-06-25,Callao,CA-1,Cliente ausente,63.03
+R01089,2026-06-25,Callao,CA-2,Producto dañado,266.58
+R01090,2026-06-25, Lima Este  ,LE-2,Producto dañado,109.61
+R01091,2026-06-25,lima este,LE-3,Producto dañado,206.86
+R01092,2026-06-25,Lima Este,LE-3,Producto dañado,290.23
+R01093,2026-06-25,LIMA NORTE,LN-2,Entrega tardía,68.88
+R01094,2026-06-25,Lima Norte,LN-3,Producto dañado,38.23
+R01095,2026-06-25,Lima Sur,LS-3,Producto dañado,194.91
+R01096,2026-06-25,Lima Sur,LS-3,Producto dañado,403.14
+R01097,2026-06-26, Lima Centro  ,LC-2,Pedido equivocado,163.93
+R01098,2026-06-26,Lima Centro,LC-3,Pedido equivocado,139.69
+R01099,2026-06-26,LIMA ESTE,LE-1,Cliente ausente,S/ 131.67
+R01100,2026-06-26,Lima Este,LE-2,Producto dañado,S/ 83.35
+R01101,2026-06-26,Lima Este,LE-3,Pedido equivocado,208.58
+R01102,2026-06-26,Lima Norte,LN-1,Pedido equivocado,152.66
+R01103,2026-06-26,Lima Norte,LN-1,Entrega tardía,67.14
+R01104,2026-06-26,Lima Norte,LN-1,Pedido equivocado,266.81
+R01105,2026-06-26,Lima Norte,LN-2,Cliente ausente,247.85
+R01106,2026-06-26, Lima Norte  ,LN-3,Cliente ausente,188.27
+R01107,2026-06-26,Lima Sur,LS-3,Entrega tardía,201.88
+R01108,2026-06-26,Lima Sur,LS-3,Pedido equivocado,S/ 94.55
+R01109,2026-06-27,Callao,CA-2,Cliente ausente,S/ 221.14
+R01110,2026-06-27,Callao,CA-2,Entrega tardía,165.86
+R01111,2026-06-27,LIMA ESTE,LE-3,Producto dañado,S/ 301.09
+R01112,2026-06-27, Lima Este  ,LE-3,Pedido equivocado,183.91
+R01113,2026-06-27,Lima Este,LE-3,Producto dañado,314.85
+R01114,2026-06-27,Lima Norte,LN-2,Producto dañado,S/ 283.93
+R01115,2026-06-27,Lima Norte,LN-2,Pedido equivocado,S/ 282.15
+R01116,2026-06-27,Lima Sur,LS-1,Pedido equivocado,S/ 80.95
+R01117,2026-06-28,Callao,CA-2,Entrega tardía,S/ 74.33
+R01118,2026-06-28,Callao,CA-2,Cliente ausente,S/ 65.91
+R01119,2026-06-28,callao,CA-2,Pedido equivocado,192.14
+R01120,2026-06-28,Lima Centro,LC-2,Entrega tardía,S/ 184.43
+R01121,2026-06-28,LIMA ESTE,LE-2,Producto dañado,105.46
+R01122,2026-06-28,LIMA NORTE,LN-1,Cliente ausente,155.60
+R01123,2026-06-28,Lima Norte,LN-1,Producto dañado,36.27
+R01124,2026-06-28,Lima Sur,LS-3,Producto dañado,208.77
+R01125,2026-06-28,Lima Sur,LS-3,Producto dañado,S/ 322.31
+R01126,2026-07-01,Callao,CA-1,Cliente ausente,107.32
+R01127,2026-07-01,CALLAO,CA-2,Pedido equivocado,93.92
+R01128,2026-07-01,Callao,CA-3,Producto dañado,412.20
+R01129,2026-07-01,LIMA ESTE,LE-2,Cliente ausente,116.44
+R01130,2026-07-01,LIMA NORTE,LN-2,Producto dañado,339.50
+R01131,2026-07-01,Lima Norte,LN-2,Pedido equivocado,S/ 122.98
+R01132,2026-07-01, Lima Norte  ,LN-3,Producto dañado,190.70
+R01133,2026-07-01,LIMA SUR,LS-1,Producto dañado,196.64
+R01134,2026-07-02,Callao,CA-2,Entrega tardía,99.92
+R01135,2026-07-02,Lima Centro,LC-1,Producto dañado,S/ 242.06
+R01136,2026-07-02,Lima Centro,LC-1,Producto dañado,915.05
+R01137,2026-07-02,Lima Centro,LC-3,Cliente ausente,283.22
+R01138,2026-07-02, Lima Centro  ,LC-3,Producto dañado,94.96
+R01139,2026-07-02,lima este,LE-1,Producto dañado,S/ 388.15
+R01140,2026-07-02,LIMA ESTE,LE-3,Producto dañado,S/ 389.49
+R01141,2026-07-02,Lima Norte,LN-1,Pedido equivocado,75.54
+R01142,2026-07-02,Lima Norte,LN-3,Producto dañado,254.06
+R01143,2026-07-02,Lima Sur,LS-2,Entrega tardía,S/ 124.19
+R01144,2026-07-02,LIMA SUR,LS-2,Pedido equivocado,242.77
+R01145,2026-07-02, Lima Sur  ,LS-2,Producto dañado,147.33
+R01146,2026-07-02,LIMA SUR,LS-2,Entrega tardía,S/ 217.59
+R01147,2026-07-02,Lima Sur,LS-2,Entrega tardía,103.51
+R01148,2026-07-02,Lima Sur,LS-2,Entrega tardía,250.02
+R01149,2026-07-02,Lima Sur,LS-3,Entrega tardía,59.86
+R01150,2026-07-03,LIMA CENTRO,LC-1,Pedido equivocado,S/ 505.20
+R01151,2026-07-03,Lima Centro,LC-3,Entrega tardía,154.84
+R01152,2026-07-03,Lima Este,LE-2,Producto dañado,308.38
+R01153,2026-07-03,Lima Sur,LS-2,Producto dañado,174.87
+R01154,2026-07-03,Lima Sur,LS-2,Entrega tardía,271.38
+R01155,2026-07-03,LIMA SUR,LS-3,Entrega tardía,81.47
+R01156,2026-07-03,Lima Sur,LS-3,Entrega tardía,140.76
+R01157,2026-07-03,Lima Sur,LS-3,Entrega tardía,342.05
+R01158,2026-07-04,CALLAO,CA-1,Producto dañado,S/ 270.02
+R01159,2026-07-04,Lima Centro,LC-2,Entrega tardía,642.99
+R01160,2026-07-04, Lima Este  ,LE-2,Producto dañado,81.22
+R01161,2026-07-04,lima este,LE-2,Pedido equivocado,120.63
+R01162,2026-07-04, Lima Sur  ,LS-1,Producto dañado,242.81
+R01163,2026-07-04,Lima Sur,LS-1,Producto dañado,386.03
+R01164,2026-07-04,Lima Sur,LS-2,Entrega tardía,190.14
+R01165,2026-07-04,Lima Sur,LS-2,Producto dañado,129.00
+R01166,2026-07-04,Lima Sur,LS-3,Entrega tardía,152.49
+R01167,2026-07-05,Callao,CA-3,Cliente ausente,S/ 210.17
+R01168,2026-07-05,Lima Centro,LC-2,Producto dañado,204.94
+R01169,2026-07-05,Lima Norte,LN-3,Pedido equivocado,S/ 27.60
+R01170,2026-07-05,Lima Norte,LN-3,Cliente ausente,S/ 434.09
+R01171,2026-07-05,lima norte,LN-3,Pedido equivocado,50.96
+R01172,2026-07-05,Lima Sur,LS-1,Entrega tardía,45.59
+R01173,2026-07-05,Lima Sur,LS-2,Pedido equivocado,S/ 114.59
+R01174,2026-07-05,lima sur,LS-2,Entrega tardía,143.71
+R01175,2026-07-05,Lima Sur,LS-2,Entrega tardía,54.72
+R01176,2026-07-06,Lima Este,LE-2,Producto dañado,405.43
+R01177,2026-07-06,LIMA ESTE,LE-3,Cliente ausente,S/ 158.92
+R01178,2026-07-06,Lima Sur,LS-1,Entrega tardía,S/ 179.83
+R01179,2026-07-06,Lima Sur,LS-2,Entrega tardía,232.36
+R01180,2026-07-06,Lima Sur,LS-3,Producto dañado,S/ 127.18
+R01181,2026-07-07,CALLAO,CA-1,Pedido equivocado,S/ 282.88
+R01182,2026-07-07,Callao,CA-3,Producto dañado,176.52
+R01183,2026-07-07,Lima Centro,LC-3,Pedido equivocado,S/ 114.52
+R01184,2026-07-07,Lima Sur,LS-2,Entrega tardía,202.19
+R01185,2026-07-07,Lima Sur,LS-3,Entrega tardía,91.75
+R01186,2026-07-07,LIMA SUR,LS-3,Entrega tardía,227.19
+R01187,2026-07-07,Lima Sur,LS-3,Entrega tardía,94.10
+R01188,2026-07-08,Callao,CA-2,Pedido equivocado,367.91
+R01189,2026-07-08,Lima Centro,LC-1,Producto dañado,S/ 184.08
+R01190,2026-07-08,Lima Centro,LC-2,Producto dañado,1447.31
+R01191,2026-07-08, Lima Centro  ,LC-3,Producto dañado,54.07
+R01192,2026-07-08,Lima Este,LE-1,Cliente ausente,S/ 211.85
+R01193,2026-07-08,Lima Norte,LN-2,Producto dañado,303.62
+R01194,2026-07-08, Lima Sur  ,LS-2,Pedido equivocado,477.69
+R01195,2026-07-08,Lima Sur,LS-2,Producto dañado,310.45
+R01196,2026-07-09,Callao,CA-3,Pedido equivocado,247.17
+R01197,2026-07-09,LIMA CENTRO,LC-2,Producto dañado,S/ 124.18
+R01198,2026-07-09,Lima Este,LE-2,Pedido equivocado,144.52
+R01199,2026-07-09,Lima Norte,LN-2,Pedido equivocado,193.34
+R01200,2026-07-09,Lima Sur,LS-1,Pedido equivocado,S/ 180.32
+R01201,2026-07-09,LIMA SUR,LS-2,Producto dañado,57.14
+R01202,2026-07-09,LIMA SUR,LS-3,Producto dañado,143.27
+R01203,2026-07-09,Lima Sur,LS-3,Entrega tardía,S/ 141.41
+R01204,2026-07-10,Callao,CA-3,Pedido equivocado,90.48
+R01205,2026-07-10,Lima Centro,LC-1,Producto dañado,S/ 477.00
+R01206,2026-07-10, Lima Centro  ,LC-3,Entrega tardía,273.19
+R01207,2026-07-10,Lima Este,LE-2,Cliente ausente,S/ 56.19
+R01208,2026-07-10,Lima Norte,LN-1,Pedido equivocado,152.92
+R01209,2026-07-10,Lima Norte,LN-2,Producto dañado,S/ 185.12
+R01210,2026-07-10,Lima Sur,LS-1,Entrega tardía,S/ 160.81
+R01211,2026-07-10,LIMA SUR,LS-2,Entrega tardía,161.19
+R01212,2026-07-10,Lima Sur,LS-3,Producto dañado,132.20
+R01213,2026-07-10,Lima Sur,LS-3,Producto dañado,354.77
+R01214,2026-07-11,CALLAO,CA-2,Producto dañado,349.53
+R01215,2026-07-11,Lima Centro,LC-1,Producto dañado,243.55
+R01216,2026-07-11,Lima Centro,LC-3,Producto dañado,222.61
+R01217,2026-07-11,lima este,LE-1,Cliente ausente,278.35
+R01218,2026-07-11,Lima Este,LE-1,Pedido equivocado,409.43
+R01219,2026-07-11,Lima Norte,LN-1,Pedido equivocado,S/ 102.74
+R01220,2026-07-11,Lima Norte,LN-3,Cliente ausente,147.87
+R01221,2026-07-11,Lima Sur,LS-1,Cliente ausente,50.01
+R01222,2026-07-11,Lima Sur,LS-3,Pedido equivocado,S/ 265.09
+R01223,2026-07-11,LIMA SUR,LS-3,Entrega tardía,S/ 292.38
+R01224,2026-07-11,Lima Sur,LS-3,Cliente ausente,S/ 159.72
+R01225,2026-07-12,Callao,CA-3,Pedido equivocado,S/ 175.06
+R01226,2026-07-12, Lima Centro  ,LC-1,Cliente ausente,159.39
+R01227,2026-07-12,Lima Centro,LC-2,Producto dañado,149.60
+R01228,2026-07-12,Lima Centro,LC-2,Producto dañado,291.96
+R01229,2026-07-12,Lima Sur,LS-2,Entrega tardía,145.09
+R01230,2026-07-12,LIMA SUR,LS-2,Entrega tardía,S/ 215.67
+R01231,2026-07-12,Lima Sur,LS-3,Entrega tardía,132.34
+R01232,2026-07-13,CALLAO,CA-1,Cliente ausente,258.36
+R01233,2026-07-13,CALLAO,CA-3,Producto dañado,93.88
+R01234,2026-07-13,LIMA CENTRO,LC-2,Pedido equivocado,78.86
+R01235,2026-07-13,Lima Este,LE-2,Producto dañado,138.01
+R01236,2026-07-13,Lima Este,LE-3,Pedido equivocado,S/ 69.74
+R01237,2026-07-13, Lima Norte  ,LN-2,Entrega tardía,247.49
+R01238,2026-07-13,LIMA SUR,LS-1,Producto dañado,178.09
+R01239,2026-07-13, Lima Sur  ,LS-2,Cliente ausente,295.87
+R01240,2026-07-13,Lima Sur,LS-2,Entrega tardía,440.27
+R01241,2026-07-13,lima sur,LS-3,Cliente ausente,313.77
+R01242,2026-07-13,Lima Sur,LS-3,Entrega tardía,177.05
+R01243,2026-07-14,Callao,CA-2,Pedido equivocado,S/ 161.38
+R01244,2026-07-14,Lima Centro,LC-3,Producto dañado,S/ 267.28
+R01245,2026-07-14,Lima Centro,LC-3,Entrega tardía,64.18
+R01246,2026-07-14,Lima Este,LE-1,Entrega tardía,363.60
+R01247,2026-07-14,LIMA ESTE,LE-1,Cliente ausente,S/ 151.14
+R01248,2026-07-14,LIMA NORTE,LN-1,Pedido equivocado,S/ 112.86
+R01249,2026-07-14,lima norte,LN-1,Producto dañado,58.91
+R01250,2026-07-14,Lima Norte,LN-3,Pedido equivocado,S/ 172.47
+R01251,2026-07-14,Lima Sur,LS-2,Cliente ausente,S/ 370.60
+R01252,2026-07-14,Lima Sur,LS-3,Pedido equivocado,S/ 260.21
+R01253,2026-07-14,Lima Sur,LS-3,Entrega tardía,S/ 116.55
+R01254,2026-07-15,Callao,CA-2,Producto dañado,118.67
+R01255,2026-07-15,Callao,CA-3,Producto dañado,163.38
+R01256,2026-07-15, Lima Centro  ,LC-1,Pedido equivocado,220.83
+R01257,2026-07-15,Lima Este,LE-1,Pedido equivocado,235.94
+R01258,2026-07-15,LIMA ESTE,LE-3,Cliente ausente,163.64
+R01259,2026-07-15,lima norte,LN-1,Entrega tardía,S/ 290.28
+R01260,2026-07-15,Lima Sur,LS-1,Cliente ausente,118.94
+R01261,2026-07-15,Lima Sur,LS-2,Entrega tardía,S/ 292.09
+R01262,2026-07-15,Lima Sur,LS-2,Entrega tardía,S/ 115.60
+R01263,2026-07-15,LIMA SUR,LS-3,Entrega tardía,149.86
+R01264,2026-07-15,Lima Sur,LS-3,Producto dañado,120.02
+R01265,2026-07-16,Lima Centro,LC-3,Producto dañado,S/ 251.58
+R01266,2026-07-16,Lima Este,LE-1,Entrega tardía,395.61
+R01267,2026-07-16,Lima Este,LE-2,Entrega tardía,S/ 181.91
+R01268,2026-07-16, Lima Sur  ,LS-2,Entrega tardía,S/ 253.50
+R01269,2026-07-16,LIMA SUR,LS-2,Entrega tardía,S/ 678.32
+R01270,2026-07-16,Lima Sur,LS-3,Entrega tardía,129.46
+R01271,2026-07-16,lima sur,LS-3,Entrega tardía,S/ 368.48
+R01272,2026-07-17,lima centro,LC-1,Cliente ausente,154.29
+R01273,2026-07-17,Lima Este,LE-2,Pedido equivocado,86.69
+R01274,2026-07-17,Lima Norte,LN-3,Producto dañado,322.59
+R01275,2026-07-17,lima sur,LS-1,Entrega tardía,111.24
+R01276,2026-07-17,Lima Sur,LS-3,Entrega tardía,110.68
+R01277,2026-07-17,LIMA SUR,LS-3,Entrega tardía,S/ 365.49
+R01278,2026-07-17,Lima Sur,LS-3,Entrega tardía,S/ 74.67
+R01279,2026-07-18,callao,CA-3,Producto dañado,S/ 193.77
+R01280,2026-07-18,Lima Centro,LC-2,Producto dañado,249.14
+R01281,2026-07-18, Lima Centro  ,LC-3,Producto dañado,S/ 154.30
+R01282,2026-07-18,Lima Norte,LN-1,Pedido equivocado,S/ 343.24
+R01283,2026-07-18,Lima Norte,LN-2,Pedido equivocado,S/ 85.24
+R01284,2026-07-18,Lima Norte,LN-2,Producto dañado,117.34
+R01285,2026-07-18,Lima Sur,LS-1,Producto dañado,279.40
+R01286,2026-07-18,Lima Sur,LS-2,Entrega tardía,67.97
+R01287,2026-07-18,Lima Sur,LS-2,Entrega tardía,255.64
+R01288,2026-07-18,Lima Sur,LS-3,Pedido equivocado,S/ 389.52
+R01289,2026-07-19,Callao,CA-2,Pedido equivocado,S/ 242.15
+R01290,2026-07-19,Callao,CA-3,Producto dañado,102.54
+R01291,2026-07-19,Lima Centro,LC-1,Entrega tardía,S/ 43.04
+R01292,2026-07-19, Lima Centro  ,LC-3,Pedido equivocado,143.49
+R01293,2026-07-19,LIMA ESTE,LE-3,Entrega tardía,S/ 41.81
+R01294,2026-07-19,Lima Norte,LN-3,Pedido equivocado,S/ 71.97
+R01295,2026-07-19,LIMA SUR,LS-2,Entrega tardía,49.80
+R01296,2026-07-19,Lima Sur,LS-2,Entrega tardía,307.38
+R01297,2026-07-19,Lima Sur,LS-2,Entrega tardía,S/ 115.29
+R01298,2026-07-19,Lima Sur,LS-3,Entrega tardía,110.44
+R01299,2026-07-20,Lima Centro,LC-1,Pedido equivocado,S/ 234.90
+R01300,2026-07-20, Lima Centro  ,LC-2,Pedido equivocado,201.77
+R01301,2026-07-20,Lima Centro,LC-3,Producto dañado,266.15
+R01302,2026-07-20,lima este,LE-1,Pedido equivocado,S/ 216.66
+R01303,2026-07-20,Lima Norte,LN-2,Pedido equivocado,S/ 82.40
+R01304,2026-07-20,Lima Norte,LN-3,Cliente ausente,400.02
+R01305,2026-07-20,Lima Sur,LS-1,Entrega tardía,215.62
+R01306,2026-07-20,Lima Sur,LS-3,Entrega tardía,212.92
+R01307,2026-07-20,Lima Sur,LS-3,Entrega tardía,138.24
+R01308,2026-07-21,Callao,CA-2,Producto dañado,194.40
+R01309,2026-07-21,Lima Centro,LC-1,Producto dañado,241.55
+R01310,2026-07-21,lima centro,LC-2,Pedido equivocado,144.90
+R01310,2026-07-21,lima centro,LC-2,Pedido equivocado,144.90
+R01311,2026-07-21, Lima Este  ,LE-3,Entrega tardía,100.56
+R01312,2026-07-21, Lima Norte  ,LN-1,Entrega tardía,229.81
+R01313,2026-07-21,Lima Norte,LN-2,Producto dañado,168.29
+R01314,2026-07-21,Lima Sur,LS-2,Entrega tardía,S/ 213.24
+R01315,2026-07-22,callao,CA-2,Producto dañado,139.51
+R01316,2026-07-22,Callao,CA-2,Entrega tardía,804.88
+R01317,2026-07-22,Callao,CA-2,Entrega tardía,99.22
+R01318,2026-07-22,CALLAO,CA-3,Producto dañado,S/ 572.51
+R01319,2026-07-22,lima centro,LC-1,Producto dañado,360.19
+R01320,2026-07-22,Lima Centro,LC-3,Producto dañado,158.20
+R01321,2026-07-22, Lima Este  ,LE-2,Producto dañado,S/ 486.29
+R01322,2026-07-22,lima norte,LN-1,Producto dañado,107.90
+R01323,2026-07-22,Lima Norte,LN-1,Producto dañado,83.74
+R01324,2026-07-22,Lima Norte,LN-2,Pedido equivocado,419.77
+R01325,2026-07-22,Lima Sur,LS-1,Cliente ausente,160.61
+R01326,2026-07-22,Lima Sur,LS-2,Entrega tardía,475.38
+R01327,2026-07-22,LIMA SUR,LS-3,Entrega tardía,97.48
+R01328,2026-07-22,lima sur,LS-3,Entrega tardía,155.60
+R01329,2026-07-22, Lima Sur  ,LS-3,Cliente ausente,130.77
+R01330,2026-07-22,Lima Sur,LS-3,Entrega tardía,192.52
+R01331,2026-07-23,callao,CA-1,Cliente ausente,159.28
+R01332,2026-07-23,LIMA CENTRO,LC-1,Pedido equivocado,114.15
+R01333,2026-07-23,Lima Este,LE-2,Entrega tardía,287.79
+R01334,2026-07-23,Lima Este,LE-3,Pedido equivocado,486.37
+R01335,2026-07-23,Lima Norte,LN-2,Cliente ausente,106.04
+R01336,2026-07-23,Lima Norte,LN-2,Cliente ausente,109.09
+R01337,2026-07-23,Lima Norte,LN-3,Cliente ausente,S/ 114.55
+R01338,2026-07-23,Lima Norte,LN-3,Entrega tardía,164.22
+R01339,2026-07-23,Lima Sur,LS-2,Producto dañado,264.45
+R01340,2026-07-23,Lima Sur,LS-3,Entrega tardía,S/ 123.75
+R01341,2026-07-24,Callao,CA-1,Pedido equivocado,98.52
+R01342,2026-07-24,Callao,CA-2,Producto dañado,79.41
+R01343,2026-07-24,Callao,CA-3,Producto dañado,301.80
+R01344,2026-07-24,LIMA CENTRO,LC-3,Cliente ausente,103.68
+R01345,2026-07-24,lima centro,LC-3,Entrega tardía,186.22
+R01346,2026-07-24,Lima Centro,LC-3,Pedido equivocado,72.79
+R01347,2026-07-24,Lima Este,LE-1,Pedido equivocado,247.61
+R01348,2026-07-24,Lima Este,LE-1,Producto dañado,S/ 75.03
+R01349,2026-07-24, Lima Norte  ,LN-1,Cliente ausente,334.83
+R01350,2026-07-24,Lima Norte,LN-3,Cliente ausente,116.94
+R01351,2026-07-24, Lima Sur  ,LS-2,Entrega tardía,S/ 102.46
+R01352,2026-07-24,Lima Sur,LS-3,Entrega tardía,S/ 119.05
+R01353,2026-07-25, Lima Centro  ,LC-1,Producto dañado,227.53
+R01354,2026-07-25, Lima Centro  ,LC-3,Pedido equivocado,411.10
+R01355,2026-07-25,Lima Este,LE-1,Pedido equivocado,248.95
+R01356,2026-07-25,Lima Este,LE-2,Pedido equivocado,S/ 142.84
+R01357,2026-07-25,Lima Norte,LN-1,Entrega tardía,S/ 170.63
+R01358,2026-07-25,LIMA NORTE,LN-2,Pedido equivocado,256.33
+R01359,2026-07-25,lima norte,LN-3,Pedido equivocado,225.52
+R01360,2026-07-25,LIMA SUR,LS-1,Cliente ausente,S/ 123.17
+R01361,2026-07-25,Lima Sur,LS-2,Entrega tardía,S/ 145.42
+R01362,2026-07-25,LIMA SUR,LS-3,Pedido equivocado,S/ 90.96
+R01363,2026-07-26,Lima Centro,LC-1,Cliente ausente,S/ 213.01
+R01364,2026-07-26,Lima Este,LE-3,Entrega tardía,391.41
+R01365,2026-07-26,Lima Norte,LN-1,Pedido equivocado,77.79
+R01366,2026-07-26, Lima Sur  ,LS-2,Producto dañado,220.90
+R01367,2026-07-26,Lima Sur,LS-2,Cliente ausente,91.76
+R01368,2026-07-27,Lima Este,LE-2,Pedido equivocado,348.13
+R01369,2026-07-27,Lima Este,LE-2,Entrega tardía,172.19
+R01370,2026-07-27, Lima Norte  ,LN-1,Producto dañado,176.66
+R01371,2026-07-27,Lima Sur,LS-2,Entrega tardía,S/ 137.48
+R01372,2026-07-27,LIMA SUR,LS-2,Entrega tardía,383.16
+R01373,2026-07-28,Lima Centro,LC-1,Producto dañado,83.17
+R01374,2026-07-28,Lima Centro,LC-2,Pedido equivocado,108.57
+R01375,2026-07-28,Lima Este,LE-1,Producto dañado,101.09
+R01376,2026-07-28,Lima Este,LE-1,Cliente ausente,451.58
+R01377,2026-07-28,Lima Este,LE-1,Producto dañado,410.54
+R01378,2026-07-28, Lima Este  ,LE-2,Producto dañado,S/ 76.26
+R01379,2026-07-28, Lima Norte  ,LN-2,Producto dañado,696.63
+R01380,2026-07-28, Lima Sur  ,LS-2,Pedido equivocado,189.14
+R01381,2026-07-28,Lima Sur,LS-2,Entrega tardía,S/ 154.98
+R01382,2026-07-28,lima sur,LS-3,Entrega tardía,59.86
+R01383,2026-07-28,LIMA SUR,LS-3,Entrega tardía,S/ 126.29
+R01384,2026-08-01,Callao,CA-2,Cliente ausente,S/ 678.65
+R01385,2026-08-01,Lima Centro,LC-3,Entrega tardía,78.83
+R01386,2026-08-01,Lima Centro,LC-3,Producto dañado,184.14
+R01387,2026-08-01,Lima Este,LE-1,Cliente ausente,S/ 180.05
+R01388,2026-08-01,Lima Este,LE-3,Producto dañado,186.30
+R01389,2026-08-01,Lima Norte,LN-1,Producto dañado,342.17
+R01390,2026-08-01,Lima Sur,LS-2,Entrega tardía,44.49
+R01391,2026-08-01,Lima Sur,LS-2,Cliente ausente,48.54
+R01392,2026-08-01,lima sur,LS-2,Entrega tardía,230.60
+R01393,2026-08-01,LIMA SUR,LS-3,Entrega tardía,81.85
+R01394,2026-08-02,Lima Este,LE-2,Entrega tardía,218.17
+R01395,2026-08-02, Lima Este  ,LE-3,Producto dañado,221.02
+R01396,2026-08-02,LIMA ESTE,LE-3,Entrega tardía,78.93
+R01397,2026-08-02,Lima Norte,LN-2,Cliente ausente,S/ 97.35
+R01398,2026-08-02,Lima Norte,LN-3,Entrega tardía,602.80
+R01399,2026-08-02,lima norte,LN-3,Entrega tardía,262.83
+R01400,2026-08-02,Lima Sur,LS-1,Pedido equivocado,S/ 187.46
+R01401,2026-08-02,Lima Sur,LS-2,Entrega tardía,104.91
+R01402,2026-08-03,Callao,CA-2,Pedido equivocado,S/ 124.75
+R01403,2026-08-03,Callao,CA-2,Pedido equivocado,113.86
+R01404,2026-08-03,lima centro,LC-1,Pedido equivocado,116.54
+R01405,2026-08-03, Lima Centro  ,LC-3,Entrega tardía,S/ 198.65
+R01406,2026-08-03,Lima Este,LE-1,Pedido equivocado,S/ 114.78
+R01407,2026-08-03,Lima Este,LE-1,Pedido equivocado,481.04
+R01408,2026-08-03,Lima Este,LE-2,Cliente ausente,126.76
+R01409,2026-08-03,lima este,LE-3,Pedido equivocado,188.96
+R01410,2026-08-03,Lima Norte,LN-1,Pedido equivocado,113.19
+R01411,2026-08-03,LIMA NORTE,LN-1,Cliente ausente,92.28
+R01412,2026-08-03,Lima Norte,LN-2,Pedido equivocado,S/ 543.08
+R01413,2026-08-03,Lima Norte,LN-3,Pedido equivocado,S/ 408.81
+R01414,2026-08-03,Lima Sur,LS-2,Pedido equivocado,160.41
+R01415,2026-08-03, Lima Sur  ,LS-2,Pedido equivocado,S/ 63.53
+R01416,2026-08-04,Callao,CA-2,Cliente ausente,144.27
+R01417,2026-08-04,Lima Centro,LC-1,Pedido equivocado,141.55
+R01418,2026-08-04,Lima Norte,LN-2,Pedido equivocado,S/ 167.64
+R01419,2026-08-04,Lima Sur,LS-2,Entrega tardía,211.02
+R01420,2026-08-04,LIMA SUR,LS-2,Entrega tardía,198.37
+R01421,2026-08-05, Callao  ,CA-2,Entrega tardía,419.74
+R01422,2026-08-05,lima centro,LC-1,Cliente ausente,348.93
+R01423,2026-08-05,lima este,LE-1,Producto dañado,392.72
+R01424,2026-08-05,Lima Sur,LS-3,Producto dañado,288.46
+R01425,2026-08-06,Callao,CA-2,Pedido equivocado,S/ 103.55
+R01426,2026-08-06,Lima Centro,LC-3,Producto dañado,202.92
+R01427,2026-08-06,LIMA ESTE,LE-1,Producto dañado,43.40
+R01428,2026-08-06,lima norte,LN-1,Pedido equivocado,S/ 116.40
+R01429,2026-08-06,Lima Norte,LN-2,Cliente ausente,S/ 380.56
+R01429,2026-08-06,Lima Norte,LN-2,Cliente ausente,S/ 380.56
+R01430,2026-08-06,Lima Norte,LN-3,Pedido equivocado,S/ 368.71
+R01431,2026-08-06,Lima Sur,LS-2,Entrega tardía,201.37
+R01432,2026-08-06,lima sur,LS-3,Entrega tardía,167.67
+R01433,2026-08-07,LIMA CENTRO,LC-2,Producto dañado,335.63
+R01434,2026-08-07, Lima Este  ,LE-3,Pedido equivocado,79.01
+R01435,2026-08-07,Lima Norte,LN-3,Producto dañado,299.14
+R01436,2026-08-07,lima sur,LS-2,Entrega tardía,309.43
+R01437,2026-08-07, Lima Sur  ,LS-2,Cliente ausente,288.23
+R01438,2026-08-07,Lima Sur,LS-3,Entrega tardía,101.30
+R01439,2026-08-08,Callao,CA-1,Producto dañado,107.20
+R01440,2026-08-08,Lima Centro,LC-2,Pedido equivocado,537.92
+R01441,2026-08-09, Callao  ,CA-3,Pedido equivocado,S/ 161.09
+R01442,2026-08-09,Callao,CA-3,Producto dañado,101.45
+R01443,2026-08-09,Lima Centro,LC-1,Producto dañado,216.25
+R01444,2026-08-09,lima este,LE-1,Pedido equivocado,325.48
+R01445,2026-08-09,Lima Este,LE-1,Entrega tardía,S/ 141.10
+R01446,2026-08-09,Lima Norte,LN-1,Cliente ausente,142.11
+R01447,2026-08-09,Lima Norte,LN-3,Pedido equivocado,424.89
+R01448,2026-08-09,Lima Sur,LS-1,Producto dañado,71.76
+R01449,2026-08-09,Lima Sur,LS-2,Entrega tardía,S/ 108.83
+R01450,2026-08-09,Lima Sur,LS-2,Entrega tardía,240.98
+R01451,2026-08-10,Callao,CA-2,Producto dañado,76.91
+R01452,2026-08-10,Callao,CA-2,Entrega tardía,99.40
+R01453,2026-08-10,Lima Este,LE-1,Producto dañado,152.80
+R01454,2026-08-10,lima norte,LN-3,Cliente ausente,S/ 419.19
+R01455,2026-08-10,LIMA SUR,LS-2,Pedido equivocado,103.07
+R01456,2026-08-10, Lima Sur  ,LS-2,Entrega tardía,298.31
+R01457,2026-08-11,Lima Centro,LC-3,Cliente ausente,213.84
+R01458,2026-08-11,Lima Este,LE-2,Entrega tardía,216.85
+R01459,2026-08-11,Lima Sur,LS-2,Entrega tardía,S/ 249.60
+R01460,2026-08-11,lima sur,LS-3,Cliente ausente,170.76
+R01461,2026-08-12,Lima Este,LE-3,Entrega tardía,260.95
+R01462,2026-08-12,Lima Sur,LS-1,Producto dañado,86.84
+R01463,2026-08-12,Lima Sur,LS-2,Cliente ausente,252.48
+R01464,2026-08-12,lima sur,LS-2,Entrega tardía,S/ 66.55
+R01465,2026-08-12,Lima Sur,LS-3,Cliente ausente,471.92
+R01465,2026-08-12,Lima Sur,LS-3,Cliente ausente,471.92
+R01466,2026-08-13,Callao,CA-1,Entrega tardía,87.27
+R01467,2026-08-13,Callao,CA-1,Cliente ausente,423.32
+R01468,2026-08-13,Callao,CA-2,Producto dañado,181.57
+R01469,2026-08-13,Lima Centro,LC-1,Entrega tardía,S/ 128.38
+R01470,2026-08-13,Lima Este,LE-2,Producto dañado,98.63
+R01471,2026-08-13,Lima Sur,LS-2,Cliente ausente,S/ 327.90
+R01472,2026-08-13,lima sur,LS-3,Pedido equivocado,126.99
+R01473,2026-08-14,callao,CA-2,Pedido equivocado,358.21
+R01474,2026-08-14,Callao,CA-2,Pedido equivocado,140.50
+R01475,2026-08-14,Lima Centro,LC-3,Pedido equivocado,136.48
+R01476,2026-08-14,Lima Norte,LN-1,Producto dañado,242.52
+R01477,2026-08-14, Lima Norte  ,LN-1,Entrega tardía,102.25
+R01478,2026-08-14,Lima Norte,LN-2,Cliente ausente,375.92
+R01479,2026-08-14, Lima Sur  ,LS-1,Cliente ausente,107.35
+R01480,2026-08-14,Lima Sur,LS-1,Entrega tardía,S/ 128.22
+R01481,2026-08-15, Callao  ,CA-1,Producto dañado,95.99
+R01482,2026-08-15,Callao,CA-2,Cliente ausente,S/ 300.70
+R01483,2026-08-15, Lima Centro  ,LC-1,Producto dañado,153.66
+R01484,2026-08-15,Lima Este,LE-3,Producto dañado,186.39
+R01485,2026-08-15, Lima Norte  ,LN-2,Producto dañado,S/ 220.03
+R01486,2026-08-15,Lima Sur,LS-3,Entrega tardía,255.30
+R01487,2026-08-15,Lima Sur,LS-3,Pedido equivocado,113.07
+R01488,2026-08-15,Lima Sur,LS-3,Entrega tardía,S/ 275.51
+R01489,2026-08-16,Lima Centro,LC-1,Pedido equivocado,156.04
+R01490,2026-08-16, Lima Este  ,LE-2,Pedido equivocado,248.49
+R01491,2026-08-16,LIMA ESTE,LE-3,Producto dañado,S/ 143.59
+R01492,2026-08-16,Lima Este,LE-3,Pedido equivocado,270.97
+R01493,2026-08-16,Lima Este,LE-3,Producto dañado,399.69
+R01494,2026-08-16,Lima Este,LE-3,Entrega tardía,S/ 102.95
+R01495,2026-08-16,Lima Norte,LN-1,Producto dañado,S/ 115.53
+R01496,2026-08-16,lima norte,LN-2,Cliente ausente,194.14
+R01497,2026-08-16,LIMA SUR,LS-1,Producto dañado,37.79
+R01498,2026-08-16,Lima Sur,LS-2,Cliente ausente,58.47
+R01499,2026-08-16,Lima Sur,LS-3,Pedido equivocado,S/ 81.18
+R01500,2026-08-16,Lima Sur,LS-3,Entrega tardía,395.15
+R01501,2026-08-17,Callao,CA-1,Entrega tardía,209.59
+R01502,2026-08-17,Callao,CA-2,Producto dañado,212.39
+R01503,2026-08-17,lima centro,LC-1,Producto dañado,S/ 216.43
+R01504,2026-08-17,Lima Centro,LC-1,Entrega tardía,S/ 304.33
+R01505,2026-08-17,Lima Centro,LC-2,Entrega tardía,449.17
+R01506,2026-08-17,Lima Centro,LC-3,Pedido equivocado,S/ 231.58
+R01507,2026-08-17,Lima Norte,LN-1,Pedido equivocado,S/ 87.14
+R01508,2026-08-17,Lima Sur,LS-2,Entrega tardía,251.40
+R01509,2026-08-17,Lima Sur,LS-3,Entrega tardía,309.74
+R01510,2026-08-17,LIMA SUR,LS-3,Entrega tardía,S/ 267.23
+R01511,2026-08-18,Lima Este,LE-3,Cliente ausente,S/ 180.11
+R01512,2026-08-18,Lima Norte,LN-1,Entrega tardía,68.34
+R01513,2026-08-18,Lima Norte,LN-3,Pedido equivocado,230.21
+R01514,2026-08-18,Lima Sur,LS-2,Entrega tardía,166.33
+R01515,2026-08-18,Lima Sur,LS-3,Entrega tardía,576.45
+R01516,2026-08-19,Lima Centro,LC-2,Producto dañado,258.13
+R01517,2026-08-19,Lima Centro,LC-3,Entrega tardía,526.70
+R01518,2026-08-19,Lima Este,LE-2,Pedido equivocado,S/ 345.68
+R01519,2026-08-19,Lima Sur,LS-1,Pedido equivocado,S/ 150.33
+R01520,2026-08-19,Lima Sur,LS-2,Entrega tardía,125.66
+R01521,2026-08-19,Lima Sur,LS-3,Entrega tardía,117.74
+R01522,2026-08-20,Callao,CA-2,Cliente ausente,124.63
+R01523,2026-08-20,Callao,CA-3,Producto dañado,369.82
+R01524,2026-08-20,Lima Sur,LS-1,Pedido equivocado,202.63
+R01525,2026-08-20,Lima Sur,LS-3,Entrega tardía,252.81
+R01526,2026-08-21,Callao,CA-1,Producto dañado,S/ 118.78
+R01527,2026-08-21,Callao,CA-1,Cliente ausente,290.37
+R01528,2026-08-21,CALLAO,CA-2,Pedido equivocado,S/ 388.17
+R01529,2026-08-21,Callao,CA-3,Cliente ausente,112.02
+R01530,2026-08-21,Lima Centro,LC-2,Producto dañado,S/ 223.09
+R01531,2026-08-21,Lima Centro,LC-2,Producto dañado,182.70
+R01532,2026-08-21,Lima Centro,LC-3,Producto dañado,S/ 176.68
+R01533,2026-08-21,lima este,LE-2,Pedido equivocado,124.84
+R01534,2026-08-21,Lima Este,LE-3,Entrega tardía,315.70
+R01535,2026-08-21,lima norte,LN-1,Pedido equivocado,186.66
+R01536,2026-08-21,Lima Norte,LN-2,Pedido equivocado,274.54
+R01537,2026-08-21,Lima Norte,LN-3,Producto dañado,157.96
+R01538,2026-08-21,Lima Sur,LS-1,Cliente ausente,74.39
+R01539,2026-08-21,Lima Sur,LS-1,Cliente ausente,120.69
+R01540,2026-08-21,Lima Sur,LS-2,Cliente ausente,S/ 138.42
+R01541,2026-08-22,Callao,CA-1,Cliente ausente,S/ 118.09
+R01542,2026-08-22,Lima Este,LE-2,Cliente ausente,275.03
+R01543,2026-08-22,Lima Este,LE-3,Producto dañado,512.57
+R01544,2026-08-22,lima sur,LS-1,Producto dañado,137.95
+R01545,2026-08-22,Lima Sur,LS-3,Entrega tardía,S/ 179.45
+R01546,2026-08-23,Callao,CA-2,Pedido equivocado,317.76
+R01547,2026-08-23,Lima Centro,LC-3,Entrega tardía,215.86
+R01548,2026-08-23, Lima Norte  ,LN-1,Pedido equivocado,158.33
+R01549,2026-08-23,Lima Norte,LN-1,Producto dañado,151.08
+R01550,2026-08-23,Lima Sur,LS-2,Entrega tardía,28.75
+R01551,2026-08-23,Lima Sur,LS-3,Entrega tardía,93.86
+R01552,2026-08-24,callao,CA-1,Pedido equivocado,124.41
+R01553,2026-08-24,Callao,CA-2,Cliente ausente,156.95
+R01554,2026-08-24,Lima Sur,LS-1,Producto dañado,S/ 157.79
+R01555,2026-08-24,Lima Sur,LS-2,Cliente ausente,283.84
+R01556,2026-08-24,Lima Sur,LS-2,Cliente ausente,329.57
+R01557,2026-08-24,Lima Sur,LS-3,Cliente ausente,S/ 303.74
+R01558,2026-08-25,Callao,CA-2,Cliente ausente,187.83
+R01559,2026-08-25,Callao,CA-3,Cliente ausente,S/ 143.18
+R01560,2026-08-25,Lima Centro,LC-3,Pedido equivocado,S/ 147.49
+R01561,2026-08-25,Lima Centro,LC-3,Producto dañado,167.20
+R01562,2026-08-25,lima centro,LC-3,Cliente ausente,S/ 198.76
+R01563,2026-08-25,Lima Este,LE-1,Producto dañado,609.04
+R01564,2026-08-25,lima este,LE-2,Entrega tardía,331.08
+R01565,2026-08-25,Lima Este,LE-3,Entrega tardía,310.57
+R01566,2026-08-25,Lima Norte,LN-1,Pedido equivocado,S/ 288.93
+R01567,2026-08-25,LIMA SUR,LS-2,Entrega tardía,190.70
+R01568,2026-08-25,LIMA SUR,LS-3,Entrega tardía,78.59
+R01569,2026-08-26,Callao,CA-1,Producto dañado,141.95
+R01570,2026-08-26,Callao,CA-3,Entrega tardía,402.25
+R01571,2026-08-26,Lima Centro,LC-1,Producto dañado,115.48
+R01572,2026-08-26, Lima Centro  ,LC-1,Cliente ausente,88.79
+R01573,2026-08-26,LIMA CENTRO,LC-1,Producto dañado,431.87
+R01574,2026-08-26,lima norte,LN-1,Producto dañado,122.49
+R01575,2026-08-27,Lima Centro,LC-1,Producto dañado,253.15
+R01576,2026-08-27,Lima Centro,LC-1,Entrega tardía,407.29
+R01577,2026-08-27,Lima Este,LE-1,Cliente ausente,S/ 157.08
+R01578,2026-08-27,Lima Este,LE-2,Producto dañado,S/ 312.50
+R01579,2026-08-27,LIMA NORTE,LN-3,Cliente ausente,208.26
+R01580,2026-08-27,LIMA SUR,LS-2,Entrega tardía,125.13
+R01581,2026-08-27,Lima Sur,LS-3,Entrega tardía,S/ 180.86
+R01582,2026-08-27,LIMA SUR,LS-3,Entrega tardía,S/ 256.53
+R01583,2026-08-28,Callao,CA-1,Producto dañado,168.75
+R01584,2026-08-28,Callao,CA-2,Producto dañado,165.12
+R01585,2026-08-28,Lima Centro,LC-2,Pedido equivocado,109.89
+R01586,2026-08-28,Lima Este,LE-2,Cliente ausente,139.77
+R01587,2026-08-28,Lima Este,LE-3,Producto dañado,270.65
+R01588,2026-08-28, Lima Este  ,LE-3,Pedido equivocado,272.83
+R01589,2026-08-28,Lima Sur,LS-1,Producto dañado,S/ 490.12
+R01590,2026-08-28,LIMA SUR,LS-2,Producto dañado,237.94
+R01591,2026-08-28,LIMA SUR,LS-2,Entrega tardía,S/ 607.29
+R01592,2026-08-28,Lima Sur,LS-3,Entrega tardía,S/ 180.20
+R01593,2026-09-01,LIMA CENTRO,LC-3,Producto dañado,243.22
+R01594,2026-09-01,Lima Norte,LN-2,Pedido equivocado,125.14
+R01595,2026-09-01, Lima Sur  ,LS-2,Entrega tardía,291.05
+R01596,2026-09-02, Callao  ,CA-1,Producto dañado,204.07
+R01597,2026-09-02,Lima Centro,LC-1,Pedido equivocado,S/ 176.09
+R01598,2026-09-02, Lima Centro  ,LC-1,Cliente ausente,S/ 187.92
+R01599,2026-09-02,lima centro,LC-3,Producto dañado,289.75
+R01600,2026-09-02,Lima Centro,LC-3,Producto dañado,S/ 164.58
+R01601,2026-09-02,Lima Norte,LN-2,Pedido equivocado,262.14
+R01602,2026-09-02,Lima Norte,LN-3,Pedido equivocado,S/ 158.92
+R01603,2026-09-02,Lima Sur,LS-1,Entrega tardía,S/ 215.15
+R01604,2026-09-02,LIMA SUR,LS-3,Producto dañado,133.41
+R01605,2026-09-03,Callao,CA-2,Pedido equivocado,206.20
+R01606,2026-09-03,Lima Centro,LC-1,Entrega tardía,337.34
+R01607,2026-09-03, Lima Centro  ,LC-1,Pedido equivocado,133.95
+R01608,2026-09-03,Lima Centro,LC-3,Cliente ausente,S/ 70.38
+R01609,2026-09-03,Lima Sur,LS-1,Producto dañado,151.33
+R01610,2026-09-03,Lima Sur,LS-1,Cliente ausente,S/ 234.12
+R01611,2026-09-03,Lima Sur,LS-2,Cliente ausente,S/ 147.34
+R01612,2026-09-03,Lima Sur,LS-3,Producto dañado,S/ 328.48
+R01613,2026-09-03,Lima Sur,LS-3,Producto dañado,189.72
+R01614,2026-09-04,Lima Centro,LC-1,Producto dañado,319.14
+R01615,2026-09-04,Lima Norte,LN-2,Producto dañado,S/ 218.09
+R01616,2026-09-04,lima sur,LS-1,Pedido equivocado,242.86
+R01617,2026-09-04,lima sur,LS-3,Entrega tardía,S/ 91.17
+R01618,2026-09-05,callao,CA-2,Pedido equivocado,445.10
+R01619,2026-09-05,Lima Este,LE-1,Entrega tardía,S/ 52.27
+R01620,2026-09-05,lima este,LE-2,Producto dañado,149.80
+R01621,2026-09-05,Lima Norte,LN-1,Producto dañado,84.95
+R01622,2026-09-05,Lima Sur,LS-1,Producto dañado,194.64
+R01623,2026-09-05,LIMA SUR,LS-2,Entrega tardía,S/ 148.85
+R01624,2026-09-05,LIMA SUR,LS-3,Cliente ausente,251.25
+R01625,2026-09-05,lima sur,LS-3,Entrega tardía,130.20
+R01626,2026-09-05,LIMA SUR,LS-3,Producto dañado,276.58
+R01627,2026-09-05,Lima Sur,LS-3,Cliente ausente,S/ 198.10
+R01628,2026-09-05,Lima Sur,LS-3,Entrega tardía,S/ 64.06
+R01629,2026-09-06,CALLAO,CA-3,Pedido equivocado,S/ 87.13
+R01630,2026-09-06,Lima Centro,LC-3,Producto dañado,S/ 158.53
+R01631,2026-09-06, Lima Este  ,LE-3,Cliente ausente,151.08
+R01632,2026-09-06,Lima Norte,LN-2,Producto dañado,S/ 204.76
+R01633,2026-09-06, Lima Sur  ,LS-2,Entrega tardía,S/ 169.18
+R01634,2026-09-07,Lima Centro,LC-2,Producto dañado,S/ 391.68
+R01635,2026-09-07,Lima Centro,LC-2,Entrega tardía,S/ 49.08
+R01636,2026-09-07,LIMA CENTRO,LC-3,Cliente ausente,S/ 189.52
+R01637,2026-09-07,Lima Este,LE-1,Pedido equivocado,182.77
+R01638,2026-09-07,Lima Este,LE-1,Pedido equivocado,188.99
+R01639,2026-09-07,Lima Norte,LN-1,Pedido equivocado,544.43
+R01639,2026-09-07,Lima Norte,LN-1,Pedido equivocado,544.43
+R01640,2026-09-07,Lima Sur,LS-2,Entrega tardía,259.14
+R01641,2026-09-07,Lima Sur,LS-3,Cliente ausente,198.80
+R01642,2026-09-08,Lima Centro,LC-3,Pedido equivocado,324.91
+R01643,2026-09-08,Lima Este,LE-3,Pedido equivocado,S/ 133.09
+R01644,2026-09-08,Lima Sur,LS-3,Entrega tardía,119.26
+R01645,2026-09-09,Callao,CA-2,Entrega tardía,192.50
+R01646,2026-09-09,Lima Centro,LC-1,Cliente ausente,S/ 244.59
+R01647,2026-09-09,Lima Norte,LN-1,Cliente ausente,67.46
+R01648,2026-09-09,Lima Norte,LN-1,Producto dañado,S/ 353.80
+R01649,2026-09-09,lima norte,LN-2,Producto dañado,196.38
+R01650,2026-09-09,Lima Norte,LN-2,Producto dañado,S/ 185.23
+R01651,2026-09-09,Lima Sur,LS-2,Entrega tardía,S/ 176.12
+R01652,2026-09-09,Lima Sur,LS-3,Entrega tardía,S/ 141.38
+R01653,2026-09-09,Lima Sur,LS-3,Entrega tardía,141.75
+R01654,2026-09-09, Lima Sur  ,LS-3,Producto dañado,175.28
+R01655,2026-09-10,Callao,CA-1,Cliente ausente,S/ 127.43
+R01656,2026-09-10,callao,CA-2,Pedido equivocado,S/ 230.18
+R01657,2026-09-10,Callao,CA-3,Producto dañado,100.22
+R01658,2026-09-10,Lima Este,LE-1,Producto dañado,304.68
+R01659,2026-09-10,Lima Norte,LN-1,Entrega tardía,81.75
+R01660,2026-09-10,Lima Norte,LN-1,Cliente ausente,S/ 92.94
+R01661,2026-09-10,Lima Norte,LN-1,Pedido equivocado,S/ 131.17
+R01661,2026-09-10,Lima Norte,LN-1,Pedido equivocado,S/ 131.17
+R01662,2026-09-10, Lima Norte  ,LN-2,Pedido equivocado,667.12
+R01663,2026-09-10, Lima Norte  ,LN-3,Producto dañado,304.23
+R01664,2026-09-10,Lima Norte,LN-3,Cliente ausente,175.42
+R01665,2026-09-10,Lima Sur,LS-2,Cliente ausente,64.06
+R01666,2026-09-10,LIMA SUR,LS-3,Entrega tardía,86.55
+R01667,2026-09-10,Lima Sur,LS-3,Cliente ausente,197.65
+R01668,2026-09-11,Callao,CA-1,Cliente ausente,S/ 150.71
+R01669,2026-09-11,LIMA NORTE,LN-3,Producto dañado,381.83
+R01670,2026-09-11,Lima Sur,LS-1,Cliente ausente,S/ 148.08
+R01671,2026-09-11,Lima Sur,LS-2,Producto dañado,67.23
+R01672,2026-09-11, Lima Sur  ,LS-2,Entrega tardía,148.71
+R01673,2026-09-11,LIMA SUR,LS-3,Entrega tardía,S/ 12.65
+R01674,2026-09-12,CALLAO,CA-3,Pedido equivocado,171.99
+R01675,2026-09-12,Lima Este,LE-2,Entrega tardía,107.03
+R01676,2026-09-12,Lima Norte,LN-1,Cliente ausente,S/ 167.22
+R01677,2026-09-12,Lima Norte,LN-1,Cliente ausente,237.81
+R01678,2026-09-12,Lima Norte,LN-2,Cliente ausente,38.74
+R01679,2026-09-12,Lima Norte,LN-3,Producto dañado,209.84
+R01680,2026-09-12,Lima Norte,LN-3,Producto dañado,97.73
+R01681,2026-09-12,Lima Sur,LS-1,Pedido equivocado,298.00
+R01682,2026-09-12,Lima Sur,LS-2,Entrega tardía,338.59
+R01683,2026-09-13, Callao  ,CA-1,Producto dañado,250.80
+R01684,2026-09-13,Callao,CA-3,Producto dañado,155.99
+R01685,2026-09-13,Lima Este,LE-2,Cliente ausente,94.30
+R01686,2026-09-13,Lima Norte,LN-2,Producto dañado,72.52
+R01687,2026-09-13,Lima Sur,LS-2,Cliente ausente,146.77
+R01688,2026-09-13,lima sur,LS-2,Entrega tardía,86.43
+R01689,2026-09-14,Callao,CA-2,Entrega tardía,267.83
+R01690,2026-09-14,lima centro,LC-2,Pedido equivocado,388.08
+R01691,2026-09-14,LIMA ESTE,LE-1,Pedido equivocado,S/ 267.57
+R01692,2026-09-14,Lima Norte,LN-1,Producto dañado,480.77
+R01693,2026-09-14,lima norte,LN-2,Pedido equivocado,215.92
+R01694,2026-09-14,Lima Norte,LN-3,Pedido equivocado,S/ 82.93
+R01695,2026-09-14,Lima Sur,LS-3,Cliente ausente,S/ 447.59
+R01696,2026-09-15, Callao  ,CA-2,Producto dañado,S/ 245.53
+R01697,2026-09-15,Lima Centro,LC-1,Cliente ausente,S/ 256.94
+R01698,2026-09-15,lima este,LE-2,Producto dañado,66.05
+R01699,2026-09-15,Lima Norte,LN-2,Entrega tardía,127.09
+R01700,2026-09-15,LIMA SUR,LS-3,Cliente ausente,651.57
+R01701,2026-09-16,CALLAO,CA-1,Pedido equivocado,196.57
+R01702,2026-09-16,Callao,CA-1,Cliente ausente,280.57
+R01703,2026-09-16,Callao,CA-2,Pedido equivocado,80.74
+R01704,2026-09-16,Lima Centro,LC-3,Entrega tardía,224.90
+R01705,2026-09-16,Lima Norte,LN-2,Entrega tardía,S/ 143.42
+R01706,2026-09-16,Lima Sur,LS-2,Entrega tardía,239.99
+R01707,2026-09-16,Lima Sur,LS-3,Entrega tardía,S/ 210.74
+R01708,2026-09-16,Lima Sur,LS-3,Entrega tardía,S/ 237.24
+R01709,2026-09-17,Lima Norte,LN-3,Pedido equivocado,94.70
+R01710,2026-09-17, Lima Sur  ,LS-2,Pedido equivocado,404.83
+R01711,2026-09-17,Lima Sur,LS-3,Cliente ausente,S/ 215.38
+R01712,2026-09-18,Callao,CA-3,Pedido equivocado,S/ 74.07
+R01713,2026-09-18,CALLAO,CA-3,Cliente ausente,264.58
+R01714,2026-09-18,lima centro,LC-1,Producto dañado,201.77
+R01715,2026-09-18,Lima Este,LE-1,Cliente ausente,S/ 116.84
+R01716,2026-09-18,Lima Este,LE-1,Entrega tardía,S/ 551.25
+R01717,2026-09-18,Lima Este,LE-2,Cliente ausente,S/ 100.88
+R01718,2026-09-18, Lima Norte  ,LN-1,Producto dañado,S/ 309.99
+R01719,2026-09-18,lima norte,LN-2,Cliente ausente,355.05
+R01720,2026-09-18, Lima Norte  ,LN-2,Producto dañado,358.31
+R01721,2026-09-18,LIMA NORTE,LN-3,Entrega tardía,109.56
+R01722,2026-09-18,Lima Sur,LS-2,Entrega tardía,197.48
+R01723,2026-09-19, Lima Centro  ,LC-2,Cliente ausente,S/ 324.02
+R01724,2026-09-19,Lima Este,LE-1,Producto dañado,344.78
+R01725,2026-09-19,Lima Este,LE-1,Pedido equivocado,S/ 140.80
+R01726,2026-09-19,Lima Este,LE-2,Producto dañado,119.93
+R01727,2026-09-19,Lima Norte,LN-3,Producto dañado,410.41
+R01728,2026-09-19,Lima Sur,LS-3,Producto dañado,321.39
+R01729,2026-09-20,Callao,CA-2,Pedido equivocado,346.56
+R01730,2026-09-20,Callao,CA-2,Pedido equivocado,98.97
+R01731,2026-09-20,Callao,CA-3,Pedido equivocado,104.79
+R01732,2026-09-20,Lima Centro,LC-2,Producto dañado,117.17
+R01733,2026-09-20,Lima Centro,LC-2,Producto dañado,S/ 462.30
+R01734,2026-09-20,Lima Centro,LC-2,Entrega tardía,59.09
+R01734,2026-09-20,Lima Centro,LC-2,Entrega tardía,59.09
+R01735,2026-09-20,Lima Norte,LN-1,Pedido equivocado,S/ 100.90
+R01736,2026-09-20,Lima Sur,LS-1,Entrega tardía,S/ 227.74
+R01737,2026-09-20,lima sur,LS-2,Entrega tardía,280.37
+R01738,2026-09-20,LIMA SUR,LS-2,Producto dañado,95.98
+R01739,2026-09-20,Lima Sur,LS-2,Entrega tardía,S/ 220.27
+R01740,2026-09-20,Lima Sur,LS-3,Entrega tardía,S/ 68.20
+R01741,2026-09-21,callao,CA-3,Pedido equivocado,S/ 203.40
+R01742,2026-09-21, Lima Centro  ,LC-1,Entrega tardía,223.88
+R01743,2026-09-21,Lima Centro,LC-1,Cliente ausente,199.85
+R01744,2026-09-21,Lima Centro,LC-3,Entrega tardía,S/ 159.19
+R01745,2026-09-21,Lima Norte,LN-2,Entrega tardía,S/ 260.51
+R01746,2026-09-21, Lima Sur  ,LS-2,Producto dañado,134.26
+R01747,2026-09-22,Lima Centro,LC-2,Producto dañado,S/ 210.13
+R01748,2026-09-22,lima norte,LN-2,Pedido equivocado,S/ 268.39
+R01749,2026-09-22,Lima Norte,LN-3,Entrega tardía,58.38
+R01750,2026-09-22,Lima Sur,LS-2,Entrega tardía,55.67
+R01751,2026-09-22,Lima Sur,LS-2,Producto dañado,90.35
+R01752,2026-09-22,Lima Sur,LS-3,Entrega tardía,S/ 181.80
+R01753,2026-09-23,Lima Este,LE-3,Producto dañado,S/ 317.53
+R01754,2026-09-23,Lima Norte,LN-2,Pedido equivocado,S/ 221.30
+R01755,2026-09-23,Lima Norte,LN-2,Cliente ausente,174.49
+R01756,2026-09-23,Lima Sur,LS-2,Entrega tardía,152.55
+R01757,2026-09-23,Lima Sur,LS-2,Entrega tardía,163.21
+R01758,2026-09-23,LIMA SUR,LS-2,Pedido equivocado,142.63
+R01759,2026-09-23,Lima Sur,LS-3,Producto dañado,194.83
+R01760,2026-09-23,Lima Sur,LS-3,Entrega tardía,98.83
+R01761,2026-09-24,Lima Este,LE-3,Pedido equivocado,S/ 79.55
+R01762,2026-09-25,Callao,CA-3,Pedido equivocado,S/ 151.92
+R01763,2026-09-25,Lima Centro,LC-1,Cliente ausente,61.01
+R01764,2026-09-25,lima centro,LC-3,Cliente ausente,S/ 305.86
+R01765,2026-09-25,Lima Este,LE-1,Entrega tardía,268.13
+R01766,2026-09-25,Lima Este,LE-3,Entrega tardía,S/ 304.40
+R01767,2026-09-25,Lima Este,LE-3,Pedido equivocado,110.28
+R01768,2026-09-25,Lima Norte,LN-2,Producto dañado,240.14
+R01769,2026-09-25,lima sur,LS-1,Pedido equivocado,S/ 154.24
+R01770,2026-09-25,Lima Sur,LS-2,Cliente ausente,S/ 676.42
+R01771,2026-09-25, Lima Sur  ,LS-2,Cliente ausente,488.20
+R01772,2026-09-25, Lima Sur  ,LS-3,Cliente ausente,123.50
+R01773,2026-09-26,Callao,CA-3,Pedido equivocado,112.67
+R01774,2026-09-26,Lima Centro,LC-2,Cliente ausente,138.64
+R01775,2026-09-26,Lima Centro,LC-3,Producto dañado,150.38
+R01776,2026-09-26,Lima Norte,LN-1,Producto dañado,158.17
+R01777,2026-09-26,lima norte,LN-1,Pedido equivocado,S/ 194.85
+R01778,2026-09-26, Lima Norte  ,LN-3,Pedido equivocado,S/ 268.30
+R01779,2026-09-26,Lima Norte,LN-3,Pedido equivocado,230.63
+R01779,2026-09-26,Lima Norte,LN-3,Pedido equivocado,230.63
+R01780,2026-09-26,Lima Sur,LS-3,Cliente ausente,272.92
+R01781,2026-09-26,Lima Sur,LS-3,Entrega tardía,108.59
+R01782,2026-09-27, Callao  ,CA-3,Producto dañado,271.67
+R01783,2026-09-27,callao,CA-3,Cliente ausente,135.54
+R01784,2026-09-27,Lima Centro,LC-3,Producto dañado,216.76
+R01785,2026-09-27,Lima Este,LE-1,Producto dañado,212.97
+R01786,2026-09-27,Lima Este,LE-1,Pedido equivocado,78.20
+R01787,2026-09-27,LIMA NORTE,LN-2,Producto dañado,215.91
+R01787,2026-09-27,LIMA NORTE,LN-2,Producto dañado,215.91
+R01788,2026-09-27,LIMA NORTE,LN-3,Producto dañado,86.75
+R01789,2026-09-27,Lima Sur,LS-1,Pedido equivocado,S/ 205.36
+R01790,2026-09-27,Lima Sur,LS-2,Cliente ausente,S/ 146.94
+R01791,2026-09-27,Lima Sur,LS-3,Pedido equivocado,263.07
+R01792,2026-09-28,Callao,CA-2,Producto dañado,244.46
+R01793,2026-09-28,Lima Este,LE-3,Cliente ausente,S/ 112.22
+R01794,2026-09-28,Lima Sur,LS-2,Entrega tardía,335.51
+R01795,2026-09-28,Lima Sur,LS-3,Cliente ausente,253.42
+R01796,2026-09-28, Lima Sur  ,LS-3,Entrega tardía,S/ 102.59
+R01797,2026-10-01,Callao,CA-3,Entrega tardía,78.00
+R01798,2026-10-01,Lima Sur,LS-2,Cliente ausente,102.55
+R01799,2026-10-01,LIMA SUR,LS-3,Pedido equivocado,S/ 96.13
+R01800,2026-10-02,CALLAO,CA-2,Producto dañado,S/ 184.94
+R01801,2026-10-02,Lima Este,LE-1,Cliente ausente,224.75
+R01802,2026-10-02, Lima Norte  ,LN-1,Producto dañado,S/ 103.98
+R01803,2026-10-02,Lima Norte,LN-3,Cliente ausente,S/ 198.77
+R01804,2026-10-02,Lima Sur,LS-2,Cliente ausente,142.11
+R01805,2026-10-02,Lima Sur,LS-2,Entrega tardía,193.59
+R01806,2026-10-02,Lima Sur,LS-3,Entrega tardía,S/ 404.76
+R01807,2026-10-02, Lima Sur  ,LS-3,Producto dañado,118.98
+R01808,2026-10-03,CALLAO,CA-3,Producto dañado,81.94
+R01809,2026-10-03,Lima Este,LE-2,Cliente ausente,S/ 346.95
+R01810,2026-10-03,Lima Este,LE-2,Entrega tardía,94.01
+R01811,2026-10-03,LIMA NORTE,LN-1,Cliente ausente,136.34
+R01812,2026-10-03,Lima Norte,LN-1,Cliente ausente,S/ 157.82
+R01813,2026-10-03,Lima Norte,LN-2,Producto dañado,S/ 296.98
+R01814,2026-10-03,Lima Norte,LN-3,Producto dañado,195.03
+R01815,2026-10-03,LIMA SUR,LS-2,Pedido equivocado,471.08
+R01816,2026-10-03,Lima Sur,LS-3,Producto dañado,191.51
+R01817,2026-10-04,callao,CA-2,Entrega tardía,117.98
+R01818,2026-10-04,Callao,CA-2,Producto dañado,169.23
+R01819,2026-10-04,LIMA CENTRO,LC-3,Cliente ausente,546.63
+R01820,2026-10-04,Lima Este,LE-1,Entrega tardía,S/ 116.51
+R01821,2026-10-04, Lima Este  ,LE-2,Producto dañado,88.08
+R01822,2026-10-04,Lima Norte,LN-3,Cliente ausente,201.06
+R01823,2026-10-04,lima sur,LS-2,Producto dañado,135.98
+R01824,2026-10-04, Lima Sur  ,LS-2,Pedido equivocado,S/ 437.04
+R01825,2026-10-04,Lima Sur,LS-2,Entrega tardía,124.73
+R01826,2026-10-04,Lima Sur,LS-3,Pedido equivocado,71.19
+R01827,2026-10-05,LIMA CENTRO,LC-1,Entrega tardía,1207.25
+R01828,2026-10-05,Lima Este,LE-1,Pedido equivocado,S/ 309.23
+R01829,2026-10-05, Lima Sur  ,LS-2,Cliente ausente,308.33
+R01830,2026-10-05,Lima Sur,LS-3,Entrega tardía,153.14
+R01831,2026-10-06,Callao,CA-2,Pedido equivocado,97.78
+R01832,2026-10-06,Lima Centro,LC-1,Cliente ausente,110.19
+R01833,2026-10-06, Lima Este  ,LE-2,Producto dañado,439.02
+R01834,2026-10-06,lima norte,LN-2,Producto dañado,148.34
+R01835,2026-10-06,Lima Norte,LN-3,Cliente ausente,151.86
+R01836,2026-10-06,Lima Sur,LS-3,Cliente ausente,S/ 137.55
+R01837,2026-10-06,lima sur,LS-3,Cliente ausente,159.23
+R01838,2026-10-07,Lima Centro,LC-1,Cliente ausente,314.06
+R01839,2026-10-07,Lima Centro,LC-3,Cliente ausente,99.43
+R01840,2026-10-07,Lima Este,LE-2,Producto dañado,S/ 74.80
+R01841,2026-10-07,Lima Norte,LN-1,Pedido equivocado,S/ 259.60
+R01842,2026-10-07,Lima Sur,LS-1,Entrega tardía,169.79
+R01843,2026-10-07,lima sur,LS-2,Entrega tardía,67.35
+R01844,2026-10-07,Lima Sur,LS-3,Entrega tardía,316.24
+R01845,2026-10-07, Lima Sur  ,LS-3,Cliente ausente,156.98
+R01846,2026-10-07,lima sur,LS-3,Entrega tardía,S/ 644.36
+R01847,2026-10-08,Callao,CA-1,Pedido equivocado,452.76
+R01848,2026-10-08,Callao,CA-1,Entrega tardía,57.45
+R01849,2026-10-08,CALLAO,CA-3,Pedido equivocado,194.37
+R01850,2026-10-08,Lima Centro,LC-3,Entrega tardía,225.51
+R01851,2026-10-08,Lima Este,LE-1,Pedido equivocado,211.32
+R01852,2026-10-08,Lima Este,LE-1,Cliente ausente,S/ 145.82
+R01853,2026-10-08,Lima Este,LE-2,Producto dañado,422.17
+R01854,2026-10-08,Lima Este,LE-2,Pedido equivocado,338.50
+R01855,2026-10-08,Lima Norte,LN-1,Producto dañado,232.31
+R01856,2026-10-08,Lima Sur,LS-2,Entrega tardía,252.14
+R01857,2026-10-08,Lima Sur,LS-2,Cliente ausente,238.48
+R01858,2026-10-08,Lima Sur,LS-2,Producto dañado,87.51
+R01859,2026-10-09,Callao,CA-1,Entrega tardía,179.44
+R01860,2026-10-09,Callao,CA-2,Pedido equivocado,143.84
+R01861,2026-10-09,CALLAO,CA-3,Cliente ausente,S/ 157.65
+R01862,2026-10-09,lima centro,LC-2,Producto dañado,188.99
+R01863,2026-10-09,Lima Este,LE-2,Cliente ausente,56.52
+R01864,2026-10-09,Lima Sur,LS-2,Entrega tardía,S/ 105.18
+R01865,2026-10-09,Lima Sur,LS-3,Cliente ausente,262.70
+R01866,2026-10-09,Lima Sur,LS-3,Entrega tardía,213.13
+R01867,2026-10-09,Lima Sur,LS-3,Entrega tardía,106.11
+R01868,2026-10-10,Callao,CA-3,Cliente ausente,213.25
+R01869,2026-10-10,Lima Este,LE-2,Pedido equivocado,306.61
+R01870,2026-10-10,Lima Norte,LN-1,Cliente ausente,S/ 268.53
+R01871,2026-10-10, Lima Norte  ,LN-2,Pedido equivocado,98.67
+R01872,2026-10-10,LIMA SUR,LS-2,Entrega tardía,101.31
+R01873,2026-10-10,Lima Sur,LS-2,Entrega tardía,107.83
+R01874,2026-10-10,Lima Sur,LS-2,Pedido equivocado,S/ 159.73
+R01875,2026-10-10,Lima Sur,LS-3,Producto dañado,S/ 140.02
+R01876,2026-10-10,Lima Sur,LS-3,Entrega tardía,S/ 155.15
+R01877,2026-10-10,Lima Sur,LS-3,Entrega tardía,120.57
+R01878,2026-10-11,Lima Centro,LC-2,Entrega tardía,83.99
+R01879,2026-10-11,Lima Norte,LN-2,Pedido equivocado,S/ 88.20
+R01880,2026-10-11, Lima Norte  ,LN-3,Pedido equivocado,337.15
+R01881,2026-10-11,LIMA SUR,LS-2,Entrega tardía,89.32
+R01882,2026-10-11,LIMA SUR,LS-2,Entrega tardía,S/ 224.39
+R01883,2026-10-11,Lima Sur,LS-3,Pedido equivocado,221.51
+R01884,2026-10-11,Lima Sur,LS-3,Entrega tardía,79.96
+R01885,2026-10-12,CALLAO,CA-2,Cliente ausente,245.41
+R01886,2026-10-12,Callao,CA-2,Cliente ausente,68.31
+R01887,2026-10-12,LIMA ESTE,LE-2,Pedido equivocado,S/ 133.89
+R01888,2026-10-12,LIMA ESTE,LE-3,Producto dañado,159.50
+R01889,2026-10-12,Lima Norte,LN-1,Entrega tardía,S/ 670.28
+R01890,2026-10-12,Lima Sur,LS-2,Cliente ausente,S/ 87.48
+R01891,2026-10-12, Lima Sur  ,LS-3,Entrega tardía,393.81
+R01892,2026-10-12,Lima Sur,LS-3,Entrega tardía,85.01
+R01892,2026-10-12,Lima Sur,LS-3,Entrega tardía,85.01
+R01893,2026-10-13,Callao,CA-1,Cliente ausente,S/ 168.57
+R01894,2026-10-13,CALLAO,CA-2,Entrega tardía,132.13
+R01895,2026-10-13,Lima Centro,LC-2,Producto dañado,166.48
+R01896,2026-10-13,Lima Centro,LC-2,Producto dañado,S/ 135.92
+R01897,2026-10-13,Lima Este,LE-2,Entrega tardía,203.53
+R01898,2026-10-13,Lima Norte,LN-1,Pedido equivocado,S/ 207.79
+R01899,2026-10-13,Lima Norte,LN-2,Producto dañado,347.89
+R01900,2026-10-13,Lima Norte,LN-2,Pedido equivocado,S/ 463.12
+R01901,2026-10-13,Lima Norte,LN-3,Producto dañado,S/ 95.42
+R01902,2026-10-13,Lima Sur,LS-1,Pedido equivocado,S/ 165.14
+R01903,2026-10-13,Lima Sur,LS-1,Pedido equivocado,S/ 183.14
+R01903,2026-10-13,Lima Sur,LS-1,Pedido equivocado,S/ 183.14
+R01904,2026-10-13,LIMA SUR,LS-1,Entrega tardía,S/ 221.91
+R01905,2026-10-13, Lima Sur  ,LS-2,Entrega tardía,79.46
+R01906,2026-10-14,CALLAO,CA-1,Pedido equivocado,332.17
+R01907,2026-10-14,Callao,CA-2,Producto dañado,S/ 223.84
+R01908,2026-10-14,CALLAO,CA-2,Producto dañado,459.25
+R01909,2026-10-14,Callao,CA-3,Producto dañado,111.18
+R01910,2026-10-14,Lima Centro,LC-1,Producto dañado,298.92
+R01911,2026-10-14,Lima Centro,LC-1,Entrega tardía,S/ 245.68
+R01912,2026-10-14,Lima Norte,LN-1,Pedido equivocado,S/ 148.48
+R01913,2026-10-14,Lima Norte,LN-2,Producto dañado,284.25
+R01914,2026-10-14,Lima Norte,LN-2,Pedido equivocado,74.31
+R01915,2026-10-14,Lima Norte,LN-3,Producto dañado,S/ 130.69
+R01916,2026-10-14,Lima Sur,LS-2,Producto dañado,S/ 174.93
+R01917,2026-10-15, Callao  ,CA-1,Pedido equivocado,103.82
+R01918,2026-10-15,callao,CA-2,Cliente ausente,100.30
+R01919,2026-10-15,Lima Centro,LC-1,Producto dañado,137.59
+R01920,2026-10-15,Lima Centro,LC-2,Producto dañado,S/ 557.19
+R01921,2026-10-15,Lima Centro,LC-3,Cliente ausente,S/ 203.85
+R01922,2026-10-15,Lima Centro,LC-3,Pedido equivocado,55.16
+R01923,2026-10-15,Lima Centro,LC-3,Cliente ausente,93.23
+R01924,2026-10-15,Lima Centro,LC-3,Pedido equivocado,S/ 118.77
+R01925,2026-10-15,Lima Norte,LN-2,Pedido equivocado,115.10
+R01926,2026-10-15,Lima Norte,LN-3,Producto dañado,S/ 476.25
+R01927,2026-10-15, Lima Sur  ,LS-2,Entrega tardía,492.19
+R01928,2026-10-16,Callao,CA-3,Producto dañado,S/ 217.87
+R01929,2026-10-16,lima centro,LC-3,Pedido equivocado,443.07
+R01930,2026-10-16, Lima Este  ,LE-3,Pedido equivocado,131.72
+R01931,2026-10-16,Lima Este,LE-3,Producto dañado,204.22
+R01932,2026-10-16,Lima Norte,LN-1,Cliente ausente,150.32
+R01933,2026-10-16,Lima Norte,LN-1,Cliente ausente,323.10
+R01934,2026-10-16,Lima Norte,LN-2,Cliente ausente,S/ 298.88
+R01935,2026-10-16,Lima Norte,LN-3,Entrega tardía,S/ 205.08
+R01936,2026-10-16,Lima Sur,LS-3,Entrega tardía,180.79
+R01937,2026-10-17,Callao,CA-3,Producto dañado,S/ 44.17
+R01938,2026-10-17,LIMA CENTRO,LC-1,Pedido equivocado,S/ 269.34
+R01939,2026-10-17,Lima Este,LE-1,Entrega tardía,306.20
+R01940,2026-10-17,Lima Este,LE-1,Cliente ausente,290.17
+R01941,2026-10-17,Lima Este,LE-3,Pedido equivocado,S/ 197.94
+R01942,2026-10-17,Lima Norte,LN-3,Pedido equivocado,85.17
+R01943,2026-10-17,Lima Sur,LS-1,Pedido equivocado,S/ 78.58
+R01944,2026-10-18,Callao,CA-2,Pedido equivocado,210.80
+R01945,2026-10-18,Callao,CA-3,Pedido equivocado,S/ 517.03
+R01946,2026-10-18,lima centro,LC-2,Entrega tardía,170.64
+R01947,2026-10-18,Lima Centro,LC-3,Cliente ausente,S/ 143.12
+R01948,2026-10-18,Lima Este,LE-1,Producto dañado,124.10
+R01948,2026-10-18,Lima Este,LE-1,Producto dañado,124.10
+R01949,2026-10-18,Lima Este,LE-1,Pedido equivocado,590.95
+R01950,2026-10-18, Lima Este  ,LE-2,Entrega tardía,238.17
+R01951,2026-10-18,Lima Este,LE-2,Producto dañado,482.17
+R01952,2026-10-18,Lima Este,LE-3,Producto dañado,215.74
+R01953,2026-10-18,Lima Norte,LN-2,Producto dañado,267.09
+R01954,2026-10-18,Lima Sur,LS-2,Entrega tardía,192.05
+R01955,2026-10-18,Lima Sur,LS-2,Entrega tardía,S/ 186.97
+R01956,2026-10-18,Lima Sur,LS-3,Cliente ausente,S/ 110.29
+R01957,2026-10-19,callao,CA-2,Pedido equivocado,S/ 203.46
+R01958,2026-10-19,Callao,CA-2,Pedido equivocado,450.97
+R01959,2026-10-19, Lima Centro  ,LC-1,Pedido equivocado,S/ 299.67
+R01960,2026-10-19, Lima Centro  ,LC-2,Producto dañado,S/ 270.06
+R01961,2026-10-19,Lima Centro,LC-2,Entrega tardía,499.15
+R01962,2026-10-19,LIMA SUR,LS-3,Entrega tardía,191.07
+R01963,2026-10-19,LIMA SUR,LS-3,Producto dañado,S/ 251.77
+R01964,2026-10-19,Lima Sur,LS-3,Pedido equivocado,181.65
+R01965,2026-10-19,Lima Sur,LS-3,Entrega tardía,101.08
+R01966,2026-10-20,Callao,CA-3,Cliente ausente,293.71
+R01967,2026-10-20,lima centro,LC-2,Cliente ausente,S/ 72.14
+R01968,2026-10-20, Lima Centro  ,LC-3,Producto dañado,48.70
+R01969,2026-10-20,Lima Centro,LC-3,Producto dañado,S/ 63.86
+R01970,2026-10-20,Lima Norte,LN-1,Pedido equivocado,S/ 66.52
+R01971,2026-10-20,Lima Norte,LN-2,Cliente ausente,63.09
+R01972,2026-10-20,Lima Sur,LS-1,Pedido equivocado,167.01
+R01973,2026-10-20,Lima Sur,LS-2,Cliente ausente,78.50
+R01974,2026-10-20,Lima Sur,LS-3,Entrega tardía,296.92
+R01974,2026-10-20,Lima Sur,LS-3,Entrega tardía,296.92
+R01975,2026-10-20,LIMA SUR,LS-3,Entrega tardía,144.73
+R01976,2026-10-21, Callao  ,CA-1,Producto dañado,13.92
+R01977,2026-10-21,Lima Centro,LC-1,Pedido equivocado,S/ 118.56
+R01978,2026-10-21,Lima Este,LE-2,Producto dañado,271.95
+R01979,2026-10-21,Lima Norte,LN-3,Cliente ausente,S/ 272.31
+R01980,2026-10-21,Lima Norte,LN-3,Producto dañado,S/ 72.94
+R01981,2026-10-21,LIMA SUR,LS-1,Cliente ausente,S/ 180.64
+R01982,2026-10-21,Lima Sur,LS-3,Entrega tardía,S/ 470.42
+R01983,2026-10-22,Callao,CA-1,Cliente ausente,S/ 79.44
+R01984,2026-10-22,Lima Centro,LC-1,Producto dañado,507.94
+R01985,2026-10-22,Lima Este,LE-1,Pedido equivocado,110.26
+R01986,2026-10-22,LIMA ESTE,LE-2,Producto dañado,163.36
+R01987,2026-10-22,LIMA SUR,LS-1,Cliente ausente,S/ 257.66
+R01988,2026-10-22,lima sur,LS-2,Entrega tardía,S/ 127.63
+R01988,2026-10-22,lima sur,LS-2,Entrega tardía,S/ 127.63
+R01989,2026-10-22,Lima Sur,LS-2,Entrega tardía,633.14
+R01990,2026-10-22,Lima Sur,LS-2,Entrega tardía,S/ 153.33
+R01991,2026-10-22,LIMA SUR,LS-2,Cliente ausente,S/ 229.06
+R01992,2026-10-22,Lima Sur,LS-3,Entrega tardía,S/ 190.39
+R01993,2026-10-22,Lima Sur,LS-3,Entrega tardía,352.86
+R01994,2026-10-23,Lima Centro,LC-2,Pedido equivocado,507.32
+R01995,2026-10-23,Lima Centro,LC-3,Producto dañado,S/ 210.66
+R01996,2026-10-23,Lima Centro,LC-3,Producto dañado,163.30
+R01997,2026-10-23,Lima Este,LE-1,Producto dañado,S/ 310.57
+R01998,2026-10-23,Lima Sur,LS-1,Entrega tardía,S/ 332.62
+R01999,2026-10-23,lima sur,LS-1,Entrega tardía,S/ 102.66
+R02000,2026-10-23, Lima Sur  ,LS-2,Entrega tardía,169.48
+R02001,2026-10-23, Lima Sur  ,LS-3,Entrega tardía,S/ 81.21
+R02002,2026-10-23,LIMA SUR,LS-3,Entrega tardía,105.86
+R02003,2026-10-23,Lima Sur,LS-3,Producto dañado,142.99
+R02004,2026-10-23,lima sur,LS-3,Entrega tardía,99.25
+R02005,2026-10-24,Callao,CA-3,Cliente ausente,38.62
+R02006,2026-10-24,LIMA ESTE,LE-2,Producto dañado,190.97
+R02007,2026-10-24,LIMA NORTE,LN-3,Pedido equivocado,125.51
+R02008,2026-10-24, Lima Sur  ,LS-1,Entrega tardía,320.24
+R02009,2026-10-24, Lima Sur  ,LS-2,Cliente ausente,426.70
+R02010,2026-10-24, Lima Sur  ,LS-3,Cliente ausente,S/ 130.27
+R02011,2026-10-25,lima centro,LC-1,Entrega tardía,81.98
+R02012,2026-10-25,Lima Centro,LC-2,Producto dañado,226.39
+R02013,2026-10-25,Lima Centro,LC-2,Pedido equivocado,124.35
+R02014,2026-10-25,Lima Centro,LC-3,Pedido equivocado,188.86
+R02015,2026-10-25,Lima Centro,LC-3,Producto dañado,S/ 218.20
+R02016,2026-10-25,Lima Norte,LN-1,Producto dañado,S/ 308.43
+R02017,2026-10-25,Lima Sur,LS-2,Entrega tardía,171.97
+R02018,2026-10-25,Lima Sur,LS-3,Entrega tardía,267.64
+R02019,2026-10-26, Lima Centro  ,LC-1,Pedido equivocado,249.98
+R02020,2026-10-26,Lima Norte,LN-2,Producto dañado,S/ 159.66
+R02021,2026-10-26,Lima Norte,LN-3,Entrega tardía,62.53
+R02022,2026-10-26,Lima Sur,LS-2,Entrega tardía,127.85
+R02023,2026-10-27,CALLAO,CA-1,Producto dañado,233.59
+R02024,2026-10-27,Callao,CA-3,Producto dañado,S/ 195.51
+R02025,2026-10-27,Callao,CA-3,Producto dañado,S/ 92.30
+R02026,2026-10-27,lima este,LE-2,Pedido equivocado,204.27
+R02027,2026-10-27,Lima Este,LE-3,Producto dañado,S/ 70.02
+R02028,2026-10-27,Lima Sur,LS-2,Cliente ausente,450.12
+R02029,2026-10-27,Lima Sur,LS-2,Entrega tardía,342.97
+R02030,2026-10-27,Lima Sur,LS-3,Producto dañado,120.96
+R02031,2026-10-28,Callao,CA-1,Producto dañado,51.23
+R02031,2026-10-28,Callao,CA-1,Producto dañado,51.23
+R02032,2026-10-28,Callao,CA-2,Producto dañado,294.35
+R02033,2026-10-28,Callao,CA-2,Entrega tardía,325.40
+R02034,2026-10-28,callao,CA-3,Producto dañado,S/ 223.43
+R02035,2026-10-28, Lima Centro  ,LC-3,Producto dañado,S/ 98.20
+R02036,2026-10-28,Lima Este,LE-3,Cliente ausente,215.20
+R02037,2026-10-28, Lima Norte  ,LN-1,Producto dañado,S/ 205.36
+R02038,2026-10-28,Lima Norte,LN-2,Pedido equivocado,S/ 320.71
+R02039,2026-10-28,LIMA NORTE,LN-2,Entrega tardía,144.83
+R02040,2026-10-28,LIMA SUR,LS-1,Entrega tardía,S/ 334.56
+R02041,2026-10-28,Lima Sur,LS-2,Cliente ausente,444.32
+R02042,2026-10-28, Lima Sur  ,LS-2,Entrega tardía,S/ 177.53
