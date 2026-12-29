@@ -6,8 +6,8 @@ Una institución educativa vive de que sus estudiantes **se queden** y **paguen*
 |---|---|---|
 | **A · Deserción** | ¿Quiénes abandonan la carrera y qué señal aparece antes? | 4.424 estudiantes universitarios |
 | **B · Morosidad estudiantil** | ¿Quiénes se atrasan en la matrícula y el atraso anticipa la deserción? | Los mismos 4.424 estudiantes |
-| **C · Riesgo de no pago** | ¿Quién no va a pagar el próximo mes? | 30.000 clientes de crédito |
-| **D · Churn (retención de clientes)** | ¿Quiénes se van y cuánto ingreso se pierde? | 7.043 clientes de una empresa de servicios |
+| **C · Churn en cursos en línea** | ¿Quiénes se dan de baja de un curso y en qué semana? | Unas 32.000 matrículas en cursos en línea de una universidad |
+| **D · Alerta temprana** | Con la primera evaluación, ¿podemos saber quién va a abandonar o reprobar? | Los mismos cursos en línea, con las notas de cada evaluación |
 
 ---
 
@@ -70,45 +70,53 @@ df = pd.read_csv("datos/crudos/data.csv", sep=";")   # el archivo usa punto y co
 
 ---
 
-## C · Riesgo de no pago
+## C · Churn en cursos en línea
 
-**Datos:** *Default of Credit Card Clients*, UCI Machine Learning Repository. 30.000 clientes de tarjetas de crédito de Taiwán, de abril a septiembre de 2005. Licencia CC BY 4.0.
-Descarga sin cuenta: https://archive.ics.uci.edu/dataset/350/default+of+credit+card+clients → **Download** → `default of credit card clients.xls` (5,3 MB).
+**Datos:** *Open University Learning Analytics Dataset (OULAD)*, UCI Machine Learning Repository. Cursos en línea de la Open University (Reino Unido): 7 cursos, más de 30.000 estudiantes. Licencia CC BY 4.0.
+Descarga sin cuenta: https://archive.ics.uci.edu/dataset/349/open+university+learning+analytics+dataset → **Download** (zip de 44,6 MB). Usa solo `studentInfo.csv` y `studentRegistration.csv`. **No abras `studentVle.csv`**: pesa 433 MB y no lo necesitas.
 
 ```python
-# Es Excel antiguo (.xls). Si pandas pide xlrd, instálalo una vez: pip install xlrd
-df = pd.read_excel("datos/crudos/default of credit card clients.xls", header=1)   # los nombres están en la fila 2
+info = pd.read_csv("datos/crudos/studentInfo.csv")
+registro = pd.read_csv("datos/crudos/studentRegistration.csv")
+llave = ["code_module", "code_presentation", "id_student"]   # una fila = un estudiante en un curso
+matriculas = info.merge(registro, on=llave, how="left")
 ```
 
-**Columnas clave:** `default payment next month` (1 = no pagó), `PAY_0` (estado de pago en septiembre: -1 = pagó a tiempo, 1 = un mes de atraso, 2 = dos meses…), `LIMIT_BAL` (límite de crédito), `AGE`, `EDUCATION`, `BILL_AMT1` (lo facturado en septiembre), `PAY_AMT1` (lo pagado).
+**Columnas clave:** `final_result` (Distinction, Pass, Fail o Withdrawn = se retiró), `date_unregistration` (el día de la baja, contado desde el inicio del curso; vacío si no se dio de baja), `code_module` (el curso), `num_of_prev_attempts` (veces que ya lo intentó), `studied_credits` (créditos que lleva a la vez), `age_band`, `highest_education`, `imd_band` (nivel de pobreza de la zona donde vive).
 
 **Preguntas guía:**
-1. ¿Qué porcentaje no paga?
-2. ¿Cómo cambia el impago según los meses de atraso en septiembre (`PAY_0`)?
-3. ¿Y según el límite de crédito (en tramos) y la edad?
-4. ¿Los que pagan menos de lo facturado (`PAY_AMT1` menor que `BILL_AMT1`) dejan de pagar más?
+1. ¿Qué porcentaje se retira? ¿En qué curso es más alto?
+2. **¿Cuándo se van?** Pasa `date_unregistration` a semanas (`// 7`) y cuenta las bajas por semana. ¿Cuántas ocurren antes de empezar el curso y cuántas en el primer mes?
+3. ¿Se retiran más los que repiten el curso o los que llevan muchos créditos a la vez?
+4. ¿Cambia el retiro con el nivel de pobreza de la zona (`imd_band`) o con la educación previa?
 
-**Ojo:** revisa `value_counts()` de `PAY_0`, `EDUCATION` y `MARRIAGE`: aparecen códigos que la documentación no explica. Decide qué hacer con ellos y escríbelo.
+**Ojo:** `date_unregistration` tiene muchos vacíos, y ahí el vacío **significa algo** (no se dio de baja). Antes de aplicar las 4 balas, cuenta los vacíos y decide. Revisa también que el `merge` no cambie la cantidad de filas.
 
-**Cierre:** un semáforo de riesgo (verde, amarillo, rojo) con reglas simples, la tasa de impago real de cada color y cuántos clientes hay en cada uno.
+**Cierre:** la semana crítica (cuándo se va la mayoría) y el perfil a contactar antes de esa semana, con cuántos estudiantes son.
 
 ---
 
-## D · Churn: clientes que se van
+## D · Alerta temprana: la primera evaluación
 
-**Datos:** *Telco Customer Churn* (datos de muestra de IBM), en Kaggle: https://www.kaggle.com/datasets/blastchar/telco-customer-churn. 7.043 clientes, 21 columnas. Para descargar necesitas una cuenta gratuita de Kaggle. Archivo: `WA_Fn-UseC_-Telco-Customer-Churn.csv`.
+**Datos:** los mismos del proyecto C (OULAD). Usa `studentInfo.csv`, `assessments.csv` y `studentAssessment.csv`.
 
-**Columnas clave:** `Churn` (Yes = se fue), `Contract`, `tenure` (meses como cliente), `PaymentMethod`, `MonthlyCharges`, `TotalCharges`, `InternetService`, `TechSupport`.
+```python
+info = pd.read_csv("datos/crudos/studentInfo.csv")
+evaluaciones = pd.read_csv("datos/crudos/assessments.csv")
+notas = pd.read_csv("datos/crudos/studentAssessment.csv")
+```
+
+**Columnas clave:** en `evaluaciones`, `assessment_type` (TMA = tarea corregida por un tutor, CMA = corregida por computadora, Exam = examen final) y `date` (el día límite); en `notas`, `score` (de 0 a 100) y `date_submitted`; en `info`, `final_result`.
 
 **Preguntas guía:**
-1. ¿Qué porcentaje se fue?
-2. ¿Cómo cambia el churn por tipo de contrato y por antigüedad (`tenure` en tramos)?
-3. ¿Y por medio de pago?
-4. ¿Cuánto ingreso mensual (`MonthlyCharges`) se perdió con los que se fueron?
+1. Para cada curso, ¿cuál es la primera TMA (la de `date` más chica)?
+2. Une la nota de esa primera TMA a cada estudiante. Los que no aparecen **no la entregaron**: usa `how="left"` y no los borres, son el grupo más importante.
+3. Arma tramos: no entregó, menos de 40 (desaprobado), 40 a 69, 70 o más. ¿Qué porcentaje de cada tramo termina en Withdrawn o en Fail?
+4. ¿Cuántas semanas después de esa primera tarea se van, en promedio, los que se retiran? Es el tiempo que hay para actuar.
 
-**Ojo:** `TotalCharges` llega como texto y tiene celdas en blanco. Conviértelo con `pd.to_numeric()` como en la clase 3 y decide qué hacer con los vacíos (4 balas).
+**Ojo:** un estudiante puede estar en más de un curso. La llave es `code_module` + `code_presentation` + `id_student`, no solo `id_student`. Muestra las filas antes y después de cada `merge`.
 
-**Cierre:** 3 acciones de retención, cada una con su segmento, cuántos clientes son y el ingreso mensual en juego.
+**Cierre:** una regla de alerta («si no entrega la primera tarea, llamarlo esa semana») con cuántos estudiantes activaría y qué porcentaje de ellos termina abandonando.
 
 ---
 
@@ -116,6 +124,6 @@ df = pd.read_excel("datos/crudos/default of credit card clients.xls", header=1) 
 
 Pega en el chat tu **tabla resumen** (no los datos de cada persona) y pide:
 
-> Esta tabla muestra la tasa de [deserción / atraso / impago / churn] por segmento. Dime los 3 segmentos de mayor riesgo y cuántas personas tiene cada uno. Usa solo los números de la tabla.
+> Esta tabla muestra la tasa de [deserción / atraso / retiro] por segmento. Dime los 3 segmentos de mayor riesgo y cuántas personas tiene cada uno. Usa solo los números de la tabla.
 
 Después comprueba cada número con pandas y anota en `docs/registro_de_prompts.md` qué acertó y qué no.
